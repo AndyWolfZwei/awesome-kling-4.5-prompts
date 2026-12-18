@@ -1,37 +1,45 @@
-> 🌐 **Language**: [简体中文](./README.md) | **English (Current)** · [⬅ Back to Home](../../README.en.md)
+> 🌐 **语言切换**: [English](./README.md) | **简体中文 (当前)** · [⬅ 返回首页](../../README.zh-CN.md)
 
-# 03 · Visual Styles & Medium Aesthetics Gallery
+# 03 · 多元画风与美学质感图鉴 (Visual Styles & Aesthetics)
 
-Curated **Kling 4.5 Preview** prompts across distinct visual mediums: Chinese ink-wash (`shuimo`), high-end 3D xianxia CG, exaggerated TV anime slapstick, 16mm found footage, cosmic megastructures, and manga-to-anime pipelines.
+本目录按视觉媒介分类收录 **Kling 4.5 Preview** 的风格化标杆案例：中国传统水墨（Shuimo）、高规格 3D 仙侠 CG、日式夸张搞笑颜艺、16mm 复古伪纪录片胶片、克苏鲁科幻巨物与漫画页动态化。
+
+> **画风锁定技巧**：不要写 `"8K, masterpiece, hyperrealistic"` 这类无效废词；直接指定媒介物理特征（如 *"hand-painted Chinese ink-wash on absorbent xuan paper, dry-brush flying-white strokes"* 或 *"16mm documentary film grain, gate weave, natural overcast exposure"*）。
 
 ---
 
-## Contents
+## 目录
 
-1. [S01 · Traditional Chinese Ink-Wash (`Shuimo`) Sword Duel (AI追光 · 45s)](#s01)
-2. [S02 · High-End 3D Xianxia CG Feature Duel (AI追光 · 45s)](#s02)
-3. [S03 · Japanese TV Anime Slapstick Expression Chase: Midnight Courier (AI追光 · 45s)](#s03)
-4. [S04 · 16mm Salem Found-Footage Witch (@techhalla)](#s04)
-5. [S05 · Subterranean Colossal Alien Organism & Lone Astronaut (@Alin_Reaper05)](#s05)
-6. [S06 · Child Pruning Sapling & Giant Tree Shadow Poetic Experiment (@umesh_ai · 15s)](#s06)
-7. [S07 · Manga-to-Anime Workflow: Dancer Fighting Her Mirror Reflection (@madmadhere)](#s07)
-8. [S08 · Manga-to-Anime Workflow: Water Mage vs. Light Mage (@axultan)](#s08)
-9. [S09 · 15s iPhone Vertical Single-Take AI UGC Product Review Ad (@heyitskevinai · Dual Reference + MP4)](#s09)
-10. [S10 · 360° Amber Perfume Macro + Magnetic Box Click + Model English Lip-Sync Spot (APIModels)](#s10)
-11. [S11 · Sunset Skate Plaza Canvas Sneaker 10s 3-Cut Documentary Ad (Kling / Runware Official)](#s11)
-12. [S12 · Minimalist Concrete Studio Frosted Serum Droplet & 360° Orbit Ad (Runware)](#s12)
-13. [S13 · Stationary Cobalt Perfume Bottle Sweeping Light-Strip Macro (DomoAI I2V)](#s13)
-14. [S14 · Dusk Rain-Streaked Pottery Workshop Wheel-Throwing Intimate Short (15s)](#s14)
+1. [S01 · 中国传统水墨动画：留白意境与墨韵比剑（AI 追光 · 45s）](#s01)
+2. [S02 · 高规格 3D 仙侠 CG 电影：2D 原画重绘升维玄幻对决（AI 追光 · 45s）](#s02)
+3. [S03 · 日式 TV 搞笑颜艺：午夜快递崩坏表情追车喜剧（AI 追光 · 45s）](#s03)
+4. [S04 · 16mm 复古伪纪录片胶片：塞勒姆田野女巫实测（@techhalla）](#s04)
+5. [S05 · 异星地下巨型生物与渺小宇航员：克苏鲁尺度压迫（@Alin_Reaper05）](#s05)
+6. [S06 · 庭院孩童剪枝与参天树影：15 秒极简诗意光影实验（@umesh_ai · 15s）](#s06)
+7. [S07 · 漫画页转动画工作流：舞者与镜中自我对打（@madmadhere）](#s07)
+8. [S08 · 漫画页转动画工作流：水法师对决光法师（@axultan）](#s08)
+9. [S09 · 15 秒 iPhone 竖屏一镜到底 AI UGC 真实带货测评完整工作流（@heyitskevinai · 双图锁人与商品）](#s09)
+10. [S10 · 360° 琥珀香水微距 + 磁吸盒卡扣音 + 模特英文口型三段式奢品广告（APIModels 电商基准）](#s10)
+11. [S11 · 夕阳滑板广场帆布鞋街头纪录片风 10 秒三切运动广告（Kling / Runware 官方基准）](#s11)
+12. [S12 · 极简水泥影棚磨砂精华液水珠第 4 秒滑落 360° 环绕护肤广告（Runware 实测）](#s12)
+13. [S13 · 黑石钴蓝棱角香水瓶单束窄白光扫掠微距：静止商品纯光影运动控制（DomoAI I2V）](#s13)
+14. [S14 · 黄昏雨窗手工陶艺坊拉坯微距治愈短片：胶片颗粒与原声吉他（15s 质感基准）](#s14)
 
 ---
 
 <a id="s01"></a>
-## S01 · Traditional Chinese Ink-Wash (`Shuimo`) Sword Duel
+## S01 · 中国传统水墨动画：留白意境与墨韵比剑
 
-- **Creator**: AI追光 · `45s` · `21:9` · [Watch on YouTube](https://www.youtube.com/watch?v=wURrECZFMF4)
+- **原作者 / 来源**：AI 追光
+- **模式与规格**：`Image-to-Video (单首帧)` · `45s` · `21:9` · `#中国水墨` `#宣纸晕染` `#留白剑战`
+- **原片播放**：[YouTube 原片直链](https://www.youtube.com/watch?v=wURrECZFMF4)
 
-![Shuimo Start Frame](../../assets/cases/zhui_shuimo_ink.webp)
+![水墨比剑首帧](../../assets/cases/zhui_shuimo_ink.webp)
 
+### 导演拆解
+- 首帧在两位剑客中间留出大片宣纸空白，把整个中景留给浓淡墨迹的挥洒与高速交锋运动。
+
+### 完整可复制 Prompt
 ```text
 SCENE CONTEXT
 45-second hand-painted Chinese ink-wash (shuimo) animated sword duel on a mountain ridge above a sea of clouds at dawn. Fierce, fast, close fighting where every move IS painted ink: each swing leaves a wet brush stroke in the air, each clash blooms into spreading ink on rice paper, each impact splashes and bleeds outward. Ink and action are one. Two fighters only: BAI QING and HEI YAN. Tone: elegant, explosive, poetic, ending with respect.
@@ -94,10 +102,16 @@ Both fighters keep their faces, hair, robes, weapons and red accents from first 
 ---
 
 <a id="s02"></a>
-## S02 · High-End 3D Xianxia CG Feature Duel
+## S02 · 高规格 3D 仙侠 CG 电影：玄幻法术对决
 
-- **Creator**: AI追光 · `45s` · `21:9` · [Watch on YouTube](https://www.youtube.com/watch?v=r9FhYTeFJdw)
+- **原作者 / 来源**：AI 追光
+- **模式与规格**：`Image-to-Video (单首帧)` · `45s` · `21:9` · `#3D国漫仙侠` `#粒子法术` `#体积光`
+- **原片播放**：[YouTube 原片直链](https://www.youtube.com/watch?v=r9FhYTeFJdw)
 
+### 导演拆解
+- 先用生图模型将一张 2D 构图草稿彻底重渲染为高精度 3D 仙侠电影静帧，再送入 Kling 4.5 驱动长镜头法术碰撞，兼顾 2D 构图张力与 3D 材质光影。
+
+### 完整可复制 Prompt
 ```text
 SCENE CONTEXT
 45-second premium 3D Chinese xianxia CG feature-film duel (ray-traced, semi-realistic digital humans) high above a ruined floating temple in a thunderstorm. A fire cultivator and an ice cultivator clash in mid-air: phoenix fire against crystal ice. Brutal close-range spell combat, wide aerial chases and one final elemental collision. Anime-style action language inside a 3D CG film: smear-like motion blur streaks, after-images and impact frames, with dense, physically believable particle effects: embers, sparks, ice shards, frost mist, rain, lightning and shockwaves. Tone: epic, fierce, operatic.
@@ -157,12 +171,18 @@ Stable faces, hair, outfits and colours from first to last frame; CHI YAN screen
 ---
 
 <a id="s03"></a>
-## S03 · Japanese TV Anime Slapstick Expression Chase: Midnight Courier
+## S03 · 日式 TV 搞笑颜艺：午夜快递崩坏表情追车喜剧
 
-- **Creator**: AI追光 · `45s` · `21:9` · [Watch on YouTube](https://www.youtube.com/watch?v=q73eUaca49w)
+- **原作者 / 来源**：AI 追光
+- **模式与规格**：`Image-to-Video (单首帧)` · `45s` · `21:9` · `#搞笑颜艺` `#夸张五官变形` `#追车喜剧`
+- **原片播放**：[YouTube 原片直链](https://www.youtube.com/watch?v=q73eUaca49w)
 
-![Slapstick Start Frame](../../assets/cases/zhui_gag_start.webp)
+![午夜快递颜艺首帧](../../assets/cases/zhui_gag_start.webp)
 
+### 导演拆解
+- **避坑要点**：首帧汽车上的真实车标/招牌文字会被模型带进视频甚至变形串字，务必先在生图阶段把品牌 Logo 抹干净再投喂视频模型。
+
+### 完整可复制 Prompt
 ```text
 SCENE CONTEXT
 45-second Japanese TV anime slapstick comedy chase at night in a rainy neon city. Normal clean anime drawing most of the time, but at every hit, crash or shock the characters' faces and bodies snap into extreme GAG STYLE for a beat, then snap back to normal. A cool motorcycle courier, AKI, keeps escaping while two clumsy henchmen get wrecked again and again in increasingly ridiculous ways. Tone: fast, silly, cartoon-violent with no injuries, every beat a punchline.
@@ -217,10 +237,13 @@ Each character keeps the same face, hair and outfit outside the gag moments; AKI
 ---
 
 <a id="s04"></a>
-## S04 · 16mm Salem Found-Footage Witch
+## S04 · 16mm 复古伪纪录片胶片：塞勒姆田野女巫实测
 
-- **Creator**: [@techhalla](https://x.com/techhalla/status/2131864794600812605) · [Watch on X](https://x.com/techhalla/status/2131864794600812605)
+- **原作者 / 来源**：[@techhalla](https://x.com/techhalla/status/2131864794600812605)
+- **模式与规格**：`#16mm胶片` `#FoundFootage` `#伪纪录片惊悚`
+- **原片播放**：[X 原帖视频](https://x.com/techhalla/status/2131864794600812605)
 
+### 完整可复制 Prompt
 ```text
 [WORLD]
 Found footage. A real 16mm documentary camera recovered from the fields outside Salem, Massachusetts: heavy grain, scratches, dust, flicker, light leaks, washed-out teal dusk turning to night, autofocus and exposure hunting, the zoom lens breathing. Operated by a terrified amateur filmmaker in a tall, wet, rust-coloured meadow with low smoke drifting across it and a dark tree line beyond. One continuous take, no cuts: the camera keeps running the whole time, shaking, whipping, dropping. Real-time motion, no slow motion. Everything is already moving in the very first second.
@@ -232,10 +255,13 @@ Found footage. A real 16mm documentary camera recovered from the fields outside 
 ---
 
 <a id="s05"></a>
-## S05 · Subterranean Colossal Alien Organism & Lone Astronaut
+## S05 · 异星地下巨型生物与渺小宇航员：克苏鲁尺度压迫
 
-- **Creator**: [@Alin_Reaper05](https://x.com/Alin_Reaper05/status/2131407100454768841) · [Watch on X](https://x.com/Alin_Reaper05/status/2131407100454768841)
+- **原作者 / 来源**：[@Alin_Reaper05](https://x.com/Alin_Reaper05/status/2131407100454768841)
+- **模式与规格**：`#科幻克苏鲁` `#巨物尺度` `#地底微光`
+- **原片播放**：[X 原帖视频](https://x.com/Alin_Reaper05/status/2131407100454768841)
 
+### 完整可复制 Prompt
 ```text
 A lone astronaut standing before an incomprehensibly vast alien organism inside a subterranean chamber, enormous organic arches, intricate translucent membranes and unfamiliar sensory structures, delicate helmet illumination emphasizing the overwhelming darkness, realistic biological textures, profound existential fear, cinematic cosmic horror masterpiece.
 ```
@@ -243,10 +269,13 @@ A lone astronaut standing before an incomprehensibly vast alien organism inside 
 ---
 
 <a id="s06"></a>
-## S06 · Child Pruning Sapling & Giant Tree Shadow Poetic Experiment
+## S06 · 庭院孩童剪枝与参天树影：15 秒极简诗意光影实验
 
-- **Creator**: [@umesh_ai](https://x.com/umesh_ai/status/2131292990962549182) · `15s` · [Watch on X](https://x.com/umesh_ai/status/2131292990962549182)
+- **原作者 / 来源**：[@umesh_ai](https://x.com/umesh_ai/status/2131292990962549182)
+- **模式与规格**：`15s` · `#诗意短片` `#光影隐喻` `#极简叙事`
+- **原片播放**：[X 原帖视频](https://x.com/umesh_ai/status/2131292990962549182)
 
+### 完整可复制 Prompt
 ```text
 15-second poetic experiment in a bare courtyard. A child approaches a tiny sapling with pruning scissors. Its shadow is impossibly large: a mature tree filled with moving bird silhouettes.  0–5s: The child raises the scissors toward one small branch. 5–10s: Before the blades close, the corresponding shadow branch falls away. Its birds scatter across the wall. The child freezes. 10–15s: The child lowers the scissors and waters the sapling. The missing shadow branch grows back. One bird lifts off the wall as a real bird and lands on the tiny tree.  Locked composition, clear sunlight, precise shadow animation. No text
 ```
@@ -254,10 +283,13 @@ A lone astronaut standing before an incomprehensibly vast alien organism inside 
 ---
 
 <a id="s07"></a>
-## S07 · Manga-to-Anime Workflow: Dancer vs. Mirror Reflection
+## S07 · 漫画页转动画工作流：舞者与镜中自我对打
 
-- **Creator**: [@madmadhere](https://x.com/madmadhere/status/2132277503318462803) · [Watch on X](https://x.com/madmadhere/status/2132277503318462803)
+- **原作者 / 来源**：[@madmadhere](https://x.com/madmadhere/status/2132277503318462803)
+- **模式与规格**：`#漫画转动画` `#Higgsfield工作流`
+- **原片播放**：[X 原帖视频](https://x.com/madmadhere/status/2132277503318462803)
 
+### 工作流指令
 ```text
 Use Higgsfield plugin to create manga pages about a dancer fighting her own reflection, then animate them with Kling
 ```
@@ -265,23 +297,32 @@ Use Higgsfield plugin to create manga pages about a dancer fighting her own refl
 ---
 
 <a id="s08"></a>
-## S08 · Manga-to-Anime Workflow: Water Mage vs. Light Mage
+## S08 · 漫画页转动画工作流：水法师对决光法师
 
-- **Creator**: [@axultan](https://x.com/axultan/status/2132538020817711615) · [Watch on X](https://x.com/axultan/status/2132538020817711615)
+- **原作者 / 来源**：[@axultan](https://x.com/axultan/status/2132538020817711615)
+- **模式与规格**：`#漫画转动画` `#元素魔法对决`
+- **原片播放**：[X 原帖视频](https://x.com/axultan/status/2132538020817711615)
 
+### 工作流指令
 ```text
 Use Higgsfield plugin to draw a manga fight between a water mage and a light mage, then animate it with Kling
 ```
 ---
 
 <a id="s09"></a>
-## S09 · 15s iPhone Vertical Single-Take AI UGC Product Review Ad
+## S09 · 15 秒 iPhone 竖屏一镜到底 AI UGC 真实带货测评完整工作流
 
-- **Creator**: [@heyitskevinai](https://x.com/heyitskevinai/status/2132504916359102539) · `Dual Reference (Character + Product)` · `15s` · `9:16` · [X Post](https://x.com/heyitskevinai/status/2132504916359102539) | [Direct MP4 Preview](https://video.twimg.com/amplify_video/2132503422750564352/vid/avc1/1668x1112/P7qGeElswVBjEgKO.mp4?tag=29)
+- **原作者 / 来源**：[@heyitskevinai](https://x.com/heyitskevinai/status/2132504916359102539)
+- **模式与规格**：`Dual-Image Reference (角色图 + 商品图)` · `15s` · `9:16 Vertical` · `#AI带货UGC` `#iPhone实拍感` `#一镜到底`
+- **原片播放**：[X 原帖](https://x.com/heyitskevinai/status/2132504916359102539) ｜ [直连原片 MP4](https://video.twimg.com/amplify_video/2132503422750564352/vid/avc1/1668x1112/P7qGeElswVBjEgKO.mp4?tag=29)
 
-[![▶ Click to watch full HD video with audio (S09)](../../assets/cases/previews/s09_iphone_ai_ugc.webp)](https://video.twimg.com/amplify_video/2132503422750564352/vid/avc1/1668x1112/P7qGeElswVBjEgKO.mp4?tag=29)
-> 🎬 **Direct Video Stream**: [Watch Full MP4 with Audio](https://video.twimg.com/amplify_video/2132503422750564352/vid/avc1/1668x1112/P7qGeElswVBjEgKO.mp4?tag=29)
+[![▶ 点击画面播放带原生音效高清完整原片 (S09)](../../assets/cases/previews/s09_iphone_ai_ugc.webp)](https://video.twimg.com/amplify_video/2132503422750564352/vid/avc1/1668x1112/P7qGeElswVBjEgKO.mp4?tag=29)
+> 🎬 **原片有声视频流**：[点击直接播放完整高清 MP4](https://video.twimg.com/amplify_video/2132503422750564352/vid/avc1/1668x1112/P7qGeElswVBjEgKO.mp4?tag=29)
 
+### 导演拆解
+- **电商不畸变秘诀**：`Image 1` 锁网红人脸与穿搭，`Image 2` 锁商品瓶身与印刷字样；指定“iPhone 竖屏手持轻微自然呼吸晃动 + 真实卧室自然窗光”，彻底去除传统 CG 广告假感。
+
+### 完整可复制工作流与 Prompt（3,353 字符未删改原稿）
 ```text
 f*ck it, i'm dropping the exact workflow behind this ai ugc ad for FREE
 
@@ -345,12 +386,15 @@ OUTPUT:
 15 seconds, 3:4 aspect ratio, 720p.
 ```
 
+---
+
+<a id="s10"></a>
 ## S10 · 360° 琥珀香水微距 + 磁吸盒卡扣音 + 模特英文口型三段式奢品广告
 
-- **Source**：APIModels Commercial & Product Prompt Benchmark (`10s`)
-- **Key Highlight**：单次生成同时搞定「商品玻璃折射烫金字零畸变 → 磁吸开盒清脆卡扣拟音 → 真人模特近景精准英文口型收尾」。
+- **来源**：APIModels Commercial & Product Prompt Benchmark (`10s`)
+- **核心看点**：单次生成同时搞定「商品玻璃折射烫金字零畸变 → 磁吸开盒清脆卡扣拟音 → 真人模特近景精准英文口型收尾」。
 
-### Complete Copy-Ready Prompt
+### 完整可复制 Prompt
 ```text
 10-second high-end luxury perfume commercial, 16:9 widescreen, crisp commercial studio cinematography, zero text overlays.
 [00:00-00:04] Smooth 360-degree macro orbit around an amber glass perfume bottle resting on a dark mirror water surface; gold-foil embossed lettering on the glass remains razor-sharp without distortion through warm rim-light refraction.
@@ -364,9 +408,9 @@ Audio: Subtle luxury room tone, crisp magnetic box click, fine mist spray, warm 
 <a id="s11"></a>
 ## S11 · 夕阳滑板广场帆布鞋街头纪录片风 10 秒三切运动广告
 
-- **Source**：Kling 4.5 / Runware Official Commercial Showcase (`10s`)
+- **来源**：Kling 4.5 / Runware Official Commercial Showcase (`10s`)
 
-### Complete Copy-Ready Prompt
+### 完整可复制 Prompt
 ```text
 Overall Settings: A 10-second sneaker ad at a concrete skate plaza in late afternoon sun, natural warm low light, 35mm documentary energy, 16:9. No on-screen text.
 0–3 s: Low-angle close-up of a skater's worn white canvas sneakers as he pops his board up off a concrete curb, dark grip tape scraping sharply under his rubber sole.
@@ -380,9 +424,9 @@ Audio: Crisp skate-deck pop and grip-tape scrape at 1.5s, rolling wheel rumble o
 <a id="s12"></a>
 ## S12 · 极简水泥影棚磨砂精华液水珠第 4 秒滑落 360° 环绕护肤广告
 
-- **Source**：Runware Kling 4.5 Product Macro Benchmark (`10s`)
+- **来源**：Runware Kling 4.5 Product Macro Benchmark (`10s`)
 
-### Complete Copy-Ready Prompt
+### 完整可复制 Prompt
 ```text
 Overall Settings: 10-second luxury skincare commercial in a minimalist raw-concrete studio, morning softbox diffusion lighting, clean editorial aesthetic, 16:9. No burned-in text.
 0–3 s: Macro extreme close-up of a frosted glass serum dropper bottle on wet slate. Locked camera. A single crystal-clear water droplet slides slowly down the frosted glass shoulder.
@@ -396,10 +440,10 @@ Audio: Ultra-clean low ambient studio hum, a single crisp water droplet plink sy
 <a id="s13"></a>
 ## S13 · 黑石钴蓝棱角香水瓶单束窄白光扫掠微距（I2V 纯光影运动法）
 
-- **Source**：DomoAI / Kling 4.5 Reference-Locked Studio Benchmark (`6s`)
+- **来源**：DomoAI / Kling 4.5 Reference-Locked Studio Benchmark (`6s`)
 - **技巧**：商品首帧完全静止不动，提示词**只驱动窄条柔光箱高光从左至右扫过切面**，可做到商品几何结构 100% 零变形。
 
-### Complete Copy-Ready Prompt
+### 完整可复制 Prompt
 ```text
 6-second macro studio product shot starting from the uploaded first frame. Stationary cobalt-blue beveled glass perfume bottle on wet black stone; camera locked.
 0–6 s: A narrow vertical strip of bright white studio softbox light sweeps slowly and continuously from left to right across the beveled glass facets. Reflections travel smoothly across the deep blue glass, catching a sharp white glint on the round silver cap at 3.0 seconds before settling into moody high-contrast navy shadow. No cuts, no text overlays.
@@ -411,9 +455,9 @@ Audio: Subtle high-end studio room air tone and a faint crystalline glass resona
 <a id="s14"></a>
 ## S14 · 黄昏雨窗手工陶艺坊拉坯微距治愈短片
 
-- **Source**：Higgsfield / Krea Kling 4.5 Narrative Texture Benchmark (`15s`)
+- **来源**：Higgsfield / Krea Kling 4.5 Narrative Texture Benchmark (`15s`)
 
-### Complete Copy-Ready Prompt
+### 完整可复制 Prompt
 ```text
 [Overall Settings] A cozy, rain-streaked artisan pottery workshop at dusk, glowing amber overhead pendant lamps, natural 35mm film grain, intimate narrative style, 16:9. No subtitles.
 0–5 s: Close-up of a middle-aged woman's clay-coated hands gracefully centering wet gray clay on a spinning pottery wheel, slip glistening under warm tungsten light.

@@ -1,30 +1,35 @@
-> 🌐 **Language**: [简体中文](./README.md) | **English (Current)** · [⬅ Back to Home](../../README.en.md)
+> 🌐 **语言切换**: [English](./README.md) | **简体中文 (当前)** · [⬅ 返回首页](../../README.zh-CN.md)
 
-# 04 · Micro-Acting, Lip-Sync Dialogue & Native Singing Gallery
+# 04 · 微演技、口型对白与原生唱跳图鉴 (Acting, Lip-Sync & Native Music)
 
-**Kling 4.5 Preview** synthesizes `44.1 kHz` stereo dialogue, room foley, and vocals in the same pass as video frames. This gallery covers face-locked dialogue, dramatic two-handers, Victorian comedy, underground beatbox rap, and native idol concert MVs.
+**Kling 4.5 Preview** 默认全片同步生成 `44.1 kHz` 立体声音轨（含角色口型同步语音、环境拟音 Foley 与原生歌声）。本目录收录写实文戏对手戏、年代喜剧对白、地下说唱 Beatbox 与动漫偶像原生唱跳案例。
+
+> **口型同步与防乱切黄金法则**：
+> 1. 所有需要角色念出的台词必须放在引号内，并明确标注说话人的性别、年龄与情绪音色；
+> 2. **防意外切特写陷阱（The Cutaway Trap）**：Blubiu 实测发现，若在说话时间段写了 *"0–1.2s: 用戴手套的手推下发光节流阀"*，Kling 4.5 会自动把它当成分镜切去拍手部特写，导致前半句看不到嘴型！**若要全程锁脸讲完台词，说话窗口内只写面部微表情与视线，省去手部/道具子动作**。
 
 ---
 
-## Contents
+## 目录
 
-1. [Universal Template: Unbroken Face-Locked Anime Dialogue Formula (4s)](#tpl-dialogue)
-2. [D01 · Auto-Shop Brothers: 45s Photoreal Dramatic Two-Hander (AI追光 · 45s)](#d01)
-3. [D02 · 1888 Victorian London Comedy `Separate Honeymoons` (@IamEmily2050 · 45s JSON)](#d02)
-4. [D03 · Neon Idol Group: Native Singing & Choreography from Text Lyrics Alone (AI追光 · 45s)](#d03)
-5. [D04 · Underground Graffiti Tunnel: 45s Beatbox & Freestyle Rap (@plasm0 · 45s)](#d04)
-6. [D05–D07 · 45s Lyrics-in-Prompt Lip-Sync Benchmarks (@miilesus / @ClaraOnAI / @WanderingC76)](#d05-d07)
-7. [D08 · Seoul Penthouse Midnight Couple Argument to Tearful Laugh & Exit: 45s Korean Drama Single Take (@IamEmily2050 · 9,773-Char JSON + MP4)](#d08)
-8. [D09 · Twilight Rooftop Observatory Astronomer Comet Lip-Sync (Blubiu · Direct MP4 Link)](#d09)
-9. [D10 · Dawn Bakery 3-Hard-Cut Croissant & Welcome Line Benchmark (Reddit / X · 15s)](#d10)
-10. [D11 · Rainy Midnight Convenience-Store Oden Tear-to-Relief Micro-Acting Montage (45s CJK Benchmark)](#d11)
+1. [通用标准模板：不断切锁脸动漫口型对白公式（Blubiu 实测 · 4s）](#tpl-dialogue)
+2. [D01 · 修车铺兄弟：45 秒写实电影双人感情对手戏（AI 追光 · 45s）](#d01)
+3. [D02 · 1888 伦敦客厅喜剧 `Separate Honeymoons`：JSON 精准台词对手戏（@IamEmily2050 · 45s）](#d02)
+4. [D03 · 霓虹舞团：不喂音频，纯提示词歌词驱动动漫女团自唱自跳（AI 追光 · 45s）](#d03)
+5. [D04 · 地下涂鸦隧道：45 秒写实街头口技 Beatbox 与高速说唱（@plasm0 · 45s）](#d04)
+6. [D05–D07 · 歌词直嵌提示词的 45 秒原生唱段口型实测记录（@miilesus / @ClaraOnAI / @WanderingC76）](#d05-d07)
+7. [D08 · 首尔豪宅午夜情侣争吵、破涕为笑到转身离去：45 秒首尾双帧写实韩剧一镜到底（@IamEmily2050 · 9,773 字 JSON + MP4）](#d08)
+8. [D09 · 黄昏露天天文台观星学者彗星口型对白（Blubiu 实测 · 附原片 MP4 直链）](#d09)
+9. [D10 · 黎明烘焙店三硬切撒糖粉迎客口型短片：跨切角色锁定与开口时机（Reddit / X 15s 基准）](#d10)
+10. [D11 · 深夜雨窗便利店女孩关东煮落泪到释怀抹泪：45 秒无台词微表情蒙太奇（中文实测基准）](#d11)
 
 ---
 
 <a id="tpl-dialogue"></a>
-## Universal Template: Unbroken Face-Locked Anime Dialogue Formula
+## 通用标准模板：不断切锁脸动漫口型对白公式
 
-- **Key Rule**: Omit hand/prop sub-actions during speech so Kling 4.5 never cuts away from the character's mouth, and end with `Audio: ..., no background music`.
+- **来源**：Blubiu Benchmark (`Spoken dialogue & lip-sync prompting`)
+- **关键点**：末尾用显式的 `Audio:` 行锁死说话音色、环境底噪并声明 `no background music`，防止模型自行铺设喧宾夺主的背景乐。
 
 ```text
 Unbroken face-locked anime dialogue template (4 s)2D cel-shaded Japanese anime medium close-up, crisp ink lineart, expressive eye highlights.
@@ -37,12 +42,15 @@ Audio: clear energetic young female anime voice speaking the exact quoted line i
 ---
 
 <a id="d01"></a>
-## D01 · Auto-Shop Brothers: 45s Photoreal Dramatic Two-Hander
+## D01 · 修车铺兄弟：45 秒写实电影双人感情对手戏
 
-- **Creator**: AI追光 · `45s` · `21:9` · [Watch on YouTube](https://www.youtube.com/watch?v=WuOeYE48WVE)
+- **原作者 / 来源**：AI 追光
+- **模式与规格**：`Image-to-Video (单首帧)` · `45s` · `21:9` · `#写实电影文戏` `#微表情对手戏` `#ARRI质感`
+- **原片播放**：[YouTube 原片直链](https://www.youtube.com/watch?v=WuOeYE48WVE)
 
-![Auto-Shop Start Frame](../../assets/cases/zhui_garage_drama.webp)
+![修车铺兄弟首帧](../../assets/cases/zhui_garage_drama.webp)
 
+### 完整可复制 Prompt
 ```text
 SCENE CONTEXT
 45-second photoreal cinematic drama, one location, two people. Late at night after their father's funeral, two brothers argue in the old family car-repair workshop. The younger brother wants to sell the workshop; the older brother has spent his life working here. The argument escalates from cold to explosive, then breaks into grief. Real, raw acting with precise micro-expressions; no melodrama, no violence beyond a shove and a thrown wrench into the floor.
@@ -95,10 +103,13 @@ Photoreal arthouse cinema, natural desaturated colour, real skin with pores, stu
 ---
 
 <a id="d02"></a>
-## D02 · 1888 Victorian London Comedy `Separate Honeymoons`
+## D02 · 1888 伦敦客厅喜剧 `Separate Honeymoons`
 
-- **Creator**: [@IamEmily2050](https://x.com/IamEmily2050/status/2132455644225749331) · `45s` · `16:9` · [Watch on X](https://x.com/IamEmily2050/status/2132455644225749331)
+- **原作者 / 来源**：[@IamEmily2050](https://x.com/IamEmily2050/status/2132455644225749331)
+- **模式与规格**：`45s` · `16:9` · `24fps` · `#年代戏剧` `#英文台词交锋` `#JSON剧本`
+- **原片播放**：[X 原帖视频](https://x.com/IamEmily2050/status/2132455644225749331)
 
+### 完整可复制 Prompt
 ```json
 {
      "title": "Separate Honeymoons",
@@ -364,10 +375,16 @@ Photoreal arthouse cinema, natural desaturated colour, real skin with pores, stu
 ---
 
 <a id="d03"></a>
-## D03 · Neon Idol Group: Native Singing & Choreography from Text Lyrics Alone
+## D03 · 霓虹舞团：纯提示词歌词驱动动漫女团自唱自跳
 
-- **Creator**: AI追光 · `45s` · `21:9` · [Watch on YouTube](https://www.youtube.com/watch?v=ZNdBKi9rBks)
+- **原作者 / 来源**：AI 追光
+- **模式与规格**：`Image-to-Video (单首帧)` · `45s` · `21:9` · `#原生唱歌` `#女团唱跳MV` `#舞台灯光`
+- **原片播放**：[YouTube 原片直链](https://www.youtube.com/watch?v=ZNdBKi9rBks)
 
+### 导演拆解
+- 完全不需要上传外部音乐音频，直接在 Prompt 中写明曲风、BPM 与分段歌词，Kling 4.5 即可原生合成匹配卡点舞蹈与口型的完整女团唱跳视频。
+
+### 完整可复制 Prompt
 ```text
 SCENE CONTEXT
 45-second anime idol concert music video, one continuous live performance. An original five-member adult female idol group sings and dances a fast, high-energy song on a huge rotating circular stage in a packed arena at night. The lead singer sings every line live into her headset microphone with clear lip-sync; the four dancers sing the group chants and backing vocals. Bright candy-coloured lights, lasers and strobes flash on every beat. Tone: young, sexy, confident, explosive, fun.
@@ -427,13 +444,16 @@ Stable faces, hair and outfits from first frame to last, five-finger hands, long
 ---
 
 <a id="d04"></a>
-## D04 · Underground Graffiti Tunnel: 45s Beatbox & Freestyle Rap
+## D04 · 地下涂鸦隧道：45 秒写实街头口技 Beatbox 与高速说唱
 
-- **Creator**: [@plasm0](https://x.com/plasm0/status/2132137848446804431) · `45s` · `16:9` · [Watch on X](https://x.com/plasm0/status/2132137848446804431)
+- **原作者 / 来源**：[@plasm0](https://x.com/plasm0/status/2132137848446804431)
+- **模式与规格**：`45s` · `16:9` · `#Beatbox` `#街头说唱` `#极限唇齿同步`
+- **原片播放**：[X 原帖视频](https://x.com/plasm0/status/2132137848446804431)
 
-[![▶ Click to watch full HD video with audio (D04)](../../assets/cases/previews/d04_subway_beatbox.webp)](https://video.twimg.com/amplify_video/2132135894735900672/vid/avc1/1888x1072/swkzqDrGKpHX49cL.mp4?tag=29)
-> 🎬 **Direct Video Stream**: [Watch Full MP4 with Audio](https://video.twimg.com/amplify_video/2132135894735900672/vid/avc1/1888x1072/swkzqDrGKpHX49cL.mp4?tag=29)
+[![▶ 点击画面播放带原生音效高清完整原片 (D04)](../../assets/cases/previews/d04_subway_beatbox.webp)](https://video.twimg.com/amplify_video/2132135894735900672/vid/avc1/1888x1072/swkzqDrGKpHX49cL.mp4?tag=29)
+> 🎬 **原片有声视频流**：[点击直接播放完整高清 MP4](https://video.twimg.com/amplify_video/2132135894735900672/vid/avc1/1888x1072/swkzqDrGKpHX49cL.mp4?tag=29)
 
+### 完整可复制 Prompt
 ```text
 Kling 4.5 FREESTYLING?
 
@@ -470,24 +490,33 @@ Audio priorities: the beatbox must sound like a real human mouth through a singl
 ---
 
 <a id="d05-d07"></a>
-## D05–D07 · 45s Lyrics-in-Prompt Lip-Sync Benchmarks
+## D05–D07 · 歌词直嵌提示词的 45 秒原生唱段口型实测记录
 
-| ID | Creator | Duration | Verified Stack |
+社区创作者在 `Image-to-Video` 模式下验证的高成功率音乐 MV 组合栈（Midjourney 首帧 + GPT-6.3 Astra 含歌词分镜脚本 + Kling 4.5 45s 原生演唱）：
+
+| 编号 | 创作者 | 时长 | 核心工作流配方与原帖链接 |
 | :--- | :--- | :---: | :--- |
-| **D05** | `@miilesus` | `45s` | `Midjourney V9 First Frame` + `Full Song Lyrics in Prompt` → Native Kling 4.5 singing lip-sync |
-| **D06** | `@ClaraOnAI` | `45s` | Cross-character vocal timbre & breath-sync verification over 45s single pass |
-| **D07** | `@WanderingC76` | `45s` | Long-phrase lyric phrasing paired with smooth camera push-ins |
+| **D05** | `@miilesus` | `45s` | `Midjourney V9 首帧` + `Prompt 内直接写入完整歌词段落` → Kling 4.5 原生高贴合度唱歌口型（收编自 APIModels I2V 实测档案） |
+| **D06** | `@ClaraOnAI` | `45s` | 同配方跨角色声线与歌唱呼吸感验证（45s 单次直出，无需后期对口型插件） |
+| **D07** | `@WanderingC76` | `45s` | 长句歌词换气与镜头推拉同步实测 |
+
+> **进阶中文多角色配音秒表控制**：关于中文急吼（`≤ 4.0 字/秒`）、哽咽慢叙（`2.9–3.7 字/秒`）、濒死漏气（`1.45 字/秒`）及“严禁给拟声词加双引号”的完整量化公式，请阅读 [`docs/02-audio-visual-1to1-timeline.md`](../../docs/02-audio-visual-1to1-timeline.zh-CN.md)。
 ---
 
 <a id="d08"></a>
-## D08 · Seoul Penthouse Midnight Couple Argument: 45s Korean Drama Single Take
+## D08 · 首尔豪宅午夜情侣争吵到转身离去：45 秒首尾双帧写实韩剧一镜到底
 
-- **Creator**: [@IamEmily2050](https://x.com/IamEmily2050/status/2131738668889247793) · `First + Last Frame` · `45s` · `16:9` · [X Post](https://x.com/IamEmily2050/status/2131738668889247793) | [Direct MP4 Preview](https://video.twimg.com/amplify_video/2131738264117891073/vid/avc1/1920x1080/6x1r-4r-CW-LFAmt.mp4?tag=29)
-- **Why It Works**: Masterclass emotional arc inside one unbroken 45s take—`1.0s` held breath → `3.6s` clipped defensiveness → `7.0s` raw argument eruption → `21.5s` sobbing silence turning into bittersweet laughter → `38.0s` steady farewell and walk-out.
+- **原作者 / 来源**：[@IamEmily2050](https://x.com/IamEmily2050/status/2131738668889247793)
+- **模式与规格**：`First Frame + Last Frame` · `45s` · `16:9` · `#写实韩剧文戏` `#45秒一镜到底吵架` `#哭转笑微演技`
+- **原片播放**：[X 原帖](https://x.com/IamEmily2050/status/2131738668889247793) ｜ [直连原片 MP4](https://video.twimg.com/amplify_video/2131738264117891073/vid/avc1/1920x1080/6x1r-4r-CW-LFAmt.mp4?tag=29)
 
-[![▶ Click to watch full HD video with audio (D08)](../../assets/cases/previews/d08_seoul_couple_drama.webp)](https://video.twimg.com/amplify_video/2131738264117891073/vid/avc1/1920x1080/6x1r-4r-CW-LFAmt.mp4?tag=29)
-> 🎬 **Direct Video Stream**: [Watch Full MP4 with Audio](https://video.twimg.com/amplify_video/2131738264117891073/vid/avc1/1920x1080/6x1r-4r-CW-LFAmt.mp4?tag=29)
+[![▶ 点击画面播放带原生音效高清完整原片 (D08)](../../assets/cases/previews/d08_seoul_couple_drama.webp)](https://video.twimg.com/amplify_video/2131738264117891073/vid/avc1/1920x1080/6x1r-4r-CW-LFAmt.mp4?tag=29)
+> 🎬 **原片有声视频流**：[点击直接播放完整高清 MP4](https://video.twimg.com/amplify_video/2131738264117891073/vid/avc1/1920x1080/6x1r-4r-CW-LFAmt.mp4?tag=29)
 
+### 导演拆解
+- 目前公开社区中**真人微演技情绪层次最丰富的 45s 一镜到底 JSON 剧本**：精确规划了 `1.0s 屏息起口` → `3.6s 克制防御` → `7.0s 情绪决堤爆发` → `21.5s 男方哭喊峰值后的长沉默与抽泣转苦笑` → `38.0s 女方声线恢复平静` → `最后4秒转身离开留男方独自呆立`。
+
+### 完整可复制 Prompt（9,773 字符未删改 JSON 原稿）
 ```json
 {
   "pacing": "45s, 16:9, photoreal live-action Korean drama. One continuous take from First Frame to Last Frame. A tense breath before the first word at 1.0s. Clipped restraint turns defensive by 3.6s, then erupts at 7.0s. The argument peaks on his last cry at 21.5s. Let the silence between words last until a sob turns into laughter. They briefly sound like a couple again. Her voice steadies at 38.0s. Leave the last four seconds to her departure and his reaction.",
@@ -622,12 +651,15 @@ Audio priorities: the beatbox must sound like a real human mouth through a singl
 }
 ```
 
+---
+
+<a id="d09"></a>
 ## D09 · 黄昏露天天文台观星学者彗星口型对白（附实测 MP4 直链）
 
-- **Source**：Blubiu Official Lip-Sync Benchmark
-- **Direct MP4**：[Watch 480p Stereo MP4](https://blubiu.ai/examples/models/kling-4-5-preview-dialogue-480p.mp4)
+- **来源**：Blubiu Official Lip-Sync Benchmark
+- **原片直链**：[点击观看实测 480p 有声成片 MP4](https://blubiu.ai/examples/models/kling-4-5-preview-dialogue-480p.mp4)
 
-### Complete Copy-Ready Prompt
+### 完整可复制 Prompt
 ```text
 One continuous 2D hand-painted anime medium close-up on an open-air rooftop observatory at indigo twilight, 5 seconds, 16:9, no subtitles:
 0–1.5 s: A young astronomer in round spectacles and a navy wool coat leans beside a brass telescope, wind gently lifting her short chestnut hair as starlight reflects in her eyes.
@@ -641,10 +673,10 @@ Audio: Calm clear young female English anime voice speaking the exact quoted lin
 <a id="d10"></a>
 ## D10 · 黎明烘焙店三硬切撒糖粉迎客口型短片（15s 多切一致性基准）
 
-- **Source**：Reddit `r/KlingAI_Videos` & X Multi-Shot Testing Thread (`15s · 3 Hard Cuts`)
+- **来源**：Reddit `r/KlingAI_Videos` & X Multi-Shot Testing Thread (`15s · 3 Hard Cuts`)
 - **技巧**：把说话安排在 `Shot 3 (10–15s)` 中景正脸镜头，前两镜专注开门与撒糖粉手部特写，跨镜角色头巾围裙与面容 100% 稳定且零串嘴。
 
-### Complete Copy-Ready Prompt
+### 完整可复制 Prompt
 ```text
 15-second scene in three shots with clean hard cuts. A small artisan bakery at dawn, warm golden morning light, fine flour particles drifting in the air. Lena, a baker in her thirties with a red headscarf and white linen apron. No on-screen text.
 Shot 1 (0–5s): Wide cinematic tracking shot as Lena unlocks and pushes open the heavy wooden storefront door to the quiet cobblestone street.
@@ -658,9 +690,9 @@ Sound: Low bakery oven hum, heavy wooden door latch, crisp clink of the metal tr
 <a id="d11"></a>
 ## D11 · 深夜雨窗便利店女孩关东煮落泪到释怀抹泪（45s 中文微演技模板）
 
-- **Source**：中文创作者社区可灵 4.5 写实文戏高频实测基准（`45s · 21:9`）
+- **来源**：中文创作者社区可灵 4.5 写实文戏高频实测基准（`45s · 21:9`）
 
-### Complete Copy-Ready Prompt
+### 完整可复制 Prompt
 ```text
 21:9宽银幕电影感，写实胶片风格，细腻冷暖对比自然光影，45秒连续情绪叙事，无字幕、无屏幕文字、无水印。
 0–12秒：深夜下着细雨的街角便利店窗边，窗外霓虹车灯在雨水玻璃上晕成模糊光斑。一名神情疲惫的24岁年轻女孩独自坐在靠窗吧台位，对着面前纸杯里冒着袅袅白气的关东煮出神，镜头从窗外隔着雨滴缓缓推入室内她的侧脸中景。

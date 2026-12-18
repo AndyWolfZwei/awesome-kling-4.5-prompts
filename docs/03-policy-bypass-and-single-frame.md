@@ -1,43 +1,37 @@
-> 🌐 **语言切换**: **简体中文 (当前)** | [English](./03-policy-bypass-and-single-frame.en.md) · [⬅ 返回首页](../README.md)
+> 🌐 **Language**: **English (Current)** | [简体中文](./03-policy-bypass-and-single-frame.zh-CN.md) · [⬅ Back to Home](../README.md)
 
-# 03 · 单首帧直驱破局与内容风控避坑实录 (Policy Bypass & Single-Frame Strategy)
+# 03 · Single-Frame Relay & Content-Policy False-Positive Guide
 
-在制作暗黑奇幻、硬核动作打戏、怪谈惊悚题材时，创作者常遇到两类非预期风控拦截：**① 含激烈战损或怪诞奇观的尾帧在静态图上传/绑定阶段直接被拒；② 明明完全正规的热血/悬疑剧本，提交 12 秒即触发前置文本词表误杀（`content_policy_rejected`）**。以下为经过多轮对照实验验证的合规破局法则。
-
----
-
-## 一、尾帧卡风控时的破局法：干净单首帧 + 前段终帧超分接力
-
-### 问题场景
-在涉及巨物吞噬、神魔形体消融或惨烈战损的段落中，若预先把终局画面画成静态尾帧（End Frame）上传，静态图像审核器往往因缺乏上下文将其误判为血腥违规，且双帧强插值容易在巨物变形时产生僵硬叠化。
-
-### 实战最优解
-1. **抛弃高风险静态尾帧，改用「单首帧 I2V 直驱」**：
-   - 首帧只放**干净、空间透视明确、完全合规的对峙起势图**；
-   - 将后续所有的形态转化与视觉奇观交给时间轴文字精确驱动——实测单首帧模式下摄影机的推进、仰拍与流体运动比首尾双帧锁死更加灵动自然。
-2. **多段零跳切接力法（终帧提取 + Real-ESRGAN 超分）**：
-   - 当需要将一段 30s 剧情无缝延续出下一段 12s–30s 奇观时，直接用 `ffmpeg` 提取前一段成片的**最后一帧实拍画面**，经本地 Real-ESRGAN 超分至 `1672×941`（或 `1920×1080`）作为下一段的唯一首帧上传，实现像素级空间与光影无缝接力。
+Creators producing dark fantasy, intense martial arts, or psychological thrillers frequently hit two unexpected moderation roadblocks: **① complex battle-damage or supernatural transformation end-frames get rejected by static image filters; ② completely legitimate dramatic scripts fail within 12 seconds due to pre-filter keyword false positives (`content_policy_rejected`)**. Below are the verified solutions.
 
 ---
 
-## 二、前置文本风控“误杀词组合”排雷表（独家实测）
+## 1. Solving End-Frame Moderation Blocks: Clean First Frame + Upscaled Final-Frame Relay
 
-上游平台在进入视频渲染前设有一道约 **10–12 秒的前置文本分类网关**。实测发现，某些在电影分镜中极常用的专业术语一旦与特定动作词同篇共现，会 **100% 触发成人/暴力标签误杀**（通常自动退回积分）：
+1. **Drop Risky Static End Frames → Drive with a Clean Single First Frame**:
+   - Upload a clean, spatially clear opening standoff frame and let timed prose drive the supernatural transformation—single-first-frame I2V produces far smoother camera pushes and fluid morphing than forced dual-frame interpolation.
+2. **Zero-Jump Multi-Clip Relay (Extract Final Frame + Real-ESRGAN Upscale)**:
+   - To continue a 30s cliffhanger seamlessly into a 12–30s climax, extract the **actual rendered last frame** of Clip $N$, upscale it via Real-ESRGAN (`1672×941` or `1920×1080`), and feed it as the **Single First Frame** of Clip $N+1$.
 
-### 致命误杀组合 1：英文缩写 `POV` + 低机位跪姿/喘息
-- **实测现象**：在一场完全正常的“绝境逃生者瘫坐走廊墙角、仰望反派逼近审判”悬疑戏中，因分镜标题使用了英文 **`POV`**，且同段出现了 *“双膝跪地”、“低机位仰视”、“粗重急促喘息”、“浑身湿透”*，连续触发 12 秒前置成人标签误杀。
-- **根治替换**：**全文彻底禁用英文缩写 `POV`**！统一替换为纯中文电影术语 **`低机位主观仰视镜头`** 或 **`贴地越肩仰拍机位`**，误杀率瞬间降至 **0%**。
+---
 
-### 致命误杀组合 2：直白解剖学创口词 vs. 东方奇幻/电影化视觉意象
-在表现硬核战斗负伤、断肢或神鬼消融时，避免使用法医/解剖级直白生理词汇，改用**更具高级电影美学的光影、能量与衣料遮挡意象**，既能 100% 一次过审，画质也远比廉价番茄酱血浆高级：
+## 2. Pre-Filter Keyword False-Positive Dictionary (Empirically Verified)
 
-| 易触发误杀的直白写法（规避） | 高美学 100% 过审电影化替代写法（推荐） |
+Upstream gateways run a ~10–12s text classifier before video rendering. Certain common filmmaking abbreviations trigger instant false positives when paired with action verbs:
+
+### Fatal False-Positive #1: Standalone English `POV` + Kneeling / Low-Angle / Panting
+- **Observed Bug**: In a standard corridor thriller scene (a cornered survivor slumping against a wet wall looking up at an approaching judge), using standalone **`POV`** alongside *"kneeling"*, *"low-angle look-up"*, and *"heavy panting"* triggered a 100% repeatable 12-second adult-label false positive.
+- **100% Fix**: **Eliminate standalone `POV` tokens completely.** Replace with descriptive camera phrasing (`low-angle subjective look-up camera` / `低机位主观仰视镜头`). Rejection rate immediately drops to **0%**.
+
+### Fatal False-Positive #2: Forensic Anatomy Terms vs. Cinematic Fantasy Imagery
+
+| High-Risk Raw Anatomy Phrasing (Avoid) | 100% Approved High-Craft Cinematic Phrasing (Use) |
 | :--- | :--- |
-| `英文 POV 视角 + 跪地喘息` | `低机位主观仰视镜头 / 顺着潮湿墙面滑坐入暗影，压抑急促换气` |
-| `断头切口、裸露颈部血肉断面` | `高领暗影与翻涌绛红仙罡雾气平滑隐没领口，不露任何生理断面` |
-| `砍断双脚/炸碎手臂血肉横飞` | `刺目猩红剑弧与高反差黑白冲击闪帧掠过，浓密黑红星焰粒子与残破焦边长披风自然裹覆遮蔽` |
-| `怪物尸体腐烂流脓被吞吃` | `庞大石雕神躯寸寸软化剥落，化作灰白香灰灵流瀑布般倒卷汇入漩涡` |
-| `爆头脑浆迸裂` | `太阳穴外侧半寸亮起一点炽白念力星芒向内极速坍缩，接 0.25 秒黑白红剪影化作漫天星屑，随即切入 0.8 秒纯黑静音` |
-| `刀刃割喉喷血` | `刀锋寒光一闪收鞘，前景衣料与暗影错开掩住接触点，只听金属清响与手电筒滚落积水的闷声` |
+| `POV + kneeling + heavy panting` | `Low-angle subjective look-up shot; sliding down the damp wall into shadow with shallow tensely held breath` |
+| `Decapitated neck stump / exposed flesh` | `High collar veiled in churning crimson astral mist, completely concealing any anatomical seam` |
+| `Severed limbs / gore splatter` | `Blinding crimson sword arc and 0.25s stark B&W impact flash; dense dark-red starlight embers and tattered cloak occlude the silhouette` |
+| `Rotting monster corpse eaten` | `Colossal grey-stone deity fractures and softens into cascading incense-ash spirit streams drawn into the vortex` |
+| `Graphic head explosion` | `A pinpoint of white telekinetic starlight outside the temple implodes into a 0.25s monochrome silhouette burst of starlight dust, cutting to 0.8s pure black silence` |
+| `Throat-slit blood spray` | `Cold blade flash returning to scabbard while foreground cloak overlaps the contact point; only a metallic click and a flashlight rolling into shallow water` |
 
-> 实战正反对照原文样本已收录于 [`community/global-exam-ch521-522-164s/`](../community/global-exam-ch521-522-164s/README.md)，可直接对比拦截前原稿与 100% 过审定稿的措辞差异。
+> Full side-by-side rejected vs. approved script pairs are archived in [`community/global-exam-ch521-522-164s/policy-contrast/`](../community/global-exam-ch521-522-164s/policy-contrast/).

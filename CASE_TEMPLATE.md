@@ -1,23 +1,23 @@
-> 🌐 **语言切换**: **简体中文 (当前)** | [English](./CASE_TEMPLATE.en.md) · [⬅ 返回首页](./README.md)
+> 🌐 **Language**: **English (Current)** | [简体中文](./CASE_TEMPLATE.zh-CN.md) · [⬅ Back to Home](./README.md)
 
-# 标准案例卡片模板 (Case Template)
+# Standard Case Card Template
 
-提交单条 Kling 4.5 Preview 提示词时，请使用以下结构：
+Use the following structure when adding a verified Kling 4.5 Preview prompt entry:
 
 ```markdown
-### [案例编号] 案例标题（动作 / 运镜 / 画风一句话概括）
+### [Case ID] Case Title (1-Line Summary of Action / Camera / Style)
 
-- **原作者 / 来源**：[@CreatorHandle](https://x.com/...)
-- **模式与输入**：`Image-to-Video (单首帧)` / `Start + End Keyframes (首尾双帧)` / `Text-to-Video`
-- **规格参数**：`45s` · `16:9` · `24fps` · `Native Stereo Audio`
-- **分类标签**：`#2D作画` `#一镜到底` `#冲击帧`
-- **原片预览 / 链接**：[点击观看原片](https://...)
+- **Creator / Source**: [@CreatorHandle](https://x.com/...)
+- **Mode & Input**: `Image-to-Video (Single First Frame)` / `Start + End Keyframes` / `Text-to-Video`
+- **Specs**: `45s` · `16:9` · `24fps` · `Native Stereo Audio`
+- **Tags**: `#2D-Sakuga` `#Single-Take` `#Impact-Frames`
+- **Video Link**: [Watch Original Video](https://...)
 
-#### 为什么有效（导演拆解）
-- 简述该提示词在空间锚点、节拍切分、镜头动词或声画同步上的关键设计。
+#### Why It Works (Director's Breakdown)
+- Briefly explain the spatial anchors, beat timing, camera verbs, or audio-sync rules that make this prompt reliable.
 
-#### 完整可复制 Prompt
+#### Complete Copy-Ready Prompt
 \`\`\`text
-在此粘贴未删改的完整提示词原文...
+Paste the complete, unedited prompt text here...
 \`\`\`
 ```

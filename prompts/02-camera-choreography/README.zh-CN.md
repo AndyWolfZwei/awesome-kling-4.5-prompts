@@ -1,33 +1,34 @@
-> 🌐 **Language**: [简体中文](./README.md) | **English (Current)** · [⬅ Back to Home](../../README.en.md)
+> 🌐 **语言切换**: [English](./README.md) | **简体中文 (当前)** · [⬅ 返回首页](../../README.zh-CN.md)
 
-# 02 · Camera Movement, Unbroken Single Takes & Special Lenses
+# 02 · 镜头调度、一镜到底与特殊运镜图鉴 (Camera & Choreography)
 
-Verified **Kling 4.5 Preview** prompts for 15–45s unbroken single takes, Start+End landing locks, extreme fisheye squash-and-stretch, shaky smash cuts, and cross-medium transitions.
+本目录聚焦 **Kling 4.5 Preview** 的空间运镜控制：15–45 秒真一镜到底（Single Continuous Take）、首尾双帧落点锁定、极限鱼眼挤压拉伸、手持快切（Smash Cuts）与跨画风无缝转场。
 
 ---
 
-## Contents
+## 目录
 
-1. [Universal Template: 5–45s Continuous Crane/Tracking Landmark Formula](#tpl-longtake)
-2. [C01 · 45s Unbroken Single Take: Tokyo Rainy Corridor Tension & Rupture (@IamEmily2050 + @opener_ai)](#c01)
-3. [C02 · 45s Photoreal Single Take: Exoskeleton Assisted Walk (@CurieuxExplorer · Start+End)](#c02)
-4. [C03 · Extreme Fisheye & Squash-and-Stretch: Poolside Ink Morph (@IamEmily2050 · JSON)](#c03)
-5. [C04 · Rooftop Courier Parkour: Start+End Keyframes Locking Final Landing (AI追光 · 45s)](#c04)
-6. [C05 · Rodeo Bull Riding: Shaky Handheld Smash Cuts (@gillesguerraz)](#c05)
-7. [C06 · Blockbuster Trailer A: Dark Epic Blending 4 Visual Styles Seamlessly (AI追光 · 45s)](#c06)
-8. [C07 · Blockbuster Trailer B: High-Energy Hype & Giant Background Typography Parallax (AI追光 · 45s)](#c07)
-9. [C08 · Coastal Cream Train Platform Glide Single Take (Blubiu · 480p & 1080p MP4 Links)](#c08)
-10. [C09 · Alpine Cliff Vertical Dive Under Stone Bridge: 12s FPV Drone Single Take (Runware)](#c09)
-11. [C10 · 45s Sci-Fi Hangar Exo-Suit Gantry Suit-Up Continuous Take (OrcaRouter / X)](#c10)
-12. [C11 · Cyberpunk Detective Window Condensation Wipe & Rack Focus (First-Frame I2V)](#c11)
-13. [C12 · 30s Dawn Valley Aerial-to-Red-Fox Nature Documentary Sequence (Fal / Higgsfield)](#c12)
+1. [通用标准模板：5–45s 连续摇臂/跟拍长镜头空间地标公式（Blubiu 实测）](#tpl-longtake)
+2. [C01 · 45 秒一镜到底：东京雨夜走廊的静默与爆发（@IamEmily2050 + @opener_ai 复现）](#c01)
+3. [C02 · 45 秒写实一镜到底：外骨骼助行连续长镜头（@CurieuxExplorer · 首尾帧）](#c02)
+4. [C03 · 极限鱼眼镜头与夸张挤压拉伸：手绘墨线泳池变身（@IamEmily2050 · JSON）](#c03)
+5. [C04 · 屋顶快递跑酷：首尾双帧锁定终点构图的高速跟拍（AI 追光 · 45s）](#c04)
+6. [C05 · 斗牛场手持多镜头硬切：Smash Cuts 动感实验（@gillesguerraz）](#c05)
+7. [C06 · 大片预告 A：暗黑史诗四种视觉风格无缝合流转场（AI 追光 · 45s 首尾帧）](#c06)
+8. [C07 · 大片预告 B：高饱和狂欢节奏与背景空间大字视差（AI 追光 · 45s 首尾帧）](#c07)
+9. [C08 · 海岸双节奶油列车弯道滑行一镜到底（Blubiu 实测 · 附 480p 与 1080p 双 MP4 直链）](#c08)
+10. [C09 · 高山悬崖垂直俯冲贴河穿古石桥：FPV 穿越机 12 秒高速一镜到底（Runware 实测）](#c09)
+11. [C10 · 工业机库外骨骼装甲逐块气动锁扣穿戴：45 秒连续长镜头（OrcaRouter / X 范式）](#c10)
+12. [C11 · 赛博朋克侦探雨夜擦窗越肩移焦：首帧微动作触发 I2V 范式（Runware / DomoAI）](#c11)
+13. [C12 · 黎明山谷云海航拍切溪畔红狐跃木：30 秒自然纪录片多景别调度（Fal / Higgsfield）](#c12)
 
 ---
 
 <a id="tpl-longtake"></a>
-## Universal Template: 5–45s Continuous Long-Take Landmark Formula
+## 通用标准模板：5–45s 连续长镜头空间地标公式
 
-- **Rule**: Feed **1 new tangible spatial landmark every `2.5–4s`** along a single camera trajectory.
+- **来源**：Blubiu Benchmark (`Scripting 5–45 s continuous long takes and Auto (-1) duration`)
+- **核心法则**：每 `2.5–4 秒` 给摄影机一个新的具象物理空间地标（如：瓦片屋脊 → 红砖烟囱翻越 → 石钟楼边缘 → 海港飞艇），用单一连续镜头动词串联；若单窗口塞入 5 个动作会变成鬼畜快进，若 15 秒只写一个姿态背景就会漂移。
 
 ```text
 Multi-beat continuous crane/tracking template (5–15 s or Auto −1)Hand-painted theatrical anime film aesthetic, painterly clouds and warm sunlight, rich atmospheric depth, fluid 24fps animation.
@@ -40,13 +41,19 @@ Audio: brisk footsteps on ceramic tiles, cloth flapping in coastal wind, distant
 ---
 
 <a id="c01"></a>
-## C01 · 45s Unbroken Single Take: Tokyo Rainy Corridor Tension & Rupture
+## C01 · 45 秒一镜到底：东京雨夜走廊的静默与爆发
 
-- **Creator**: [@IamEmily2050](https://x.com/IamEmily2050/status/2131397988937506943) | Reproduction: [@opener_ai](https://x.com/opener_ai/status/2132319321284387221) · `45s` · `16:9` · `#Unbroken-Single-Take` `#JSON`
+- **原作者 / 来源**：[@IamEmily2050](https://x.com/IamEmily2050/status/2131397988937506943) ｜ 社区复现验证：[@opener_ai (Jin.B)](https://x.com/opener_ai/status/2132319321284387221)
+- **模式与规格**：`45s` · `16:9` · `#一镜到底` `#情绪递进` `#JSON结构`
+- **原片播放**：[Emily 原帖视频](https://x.com/IamEmily2050/status/2131397988937506943) ｜ [Jin.B 同词复现视频](https://x.com/opener_ai/status/2132319321284387221)
 
-[![▶ Click to watch full HD video with audio (C01)](../../assets/cases/previews/c01_tokyo_rain_onetake.webp)](https://video.twimg.com/amplify_video/2131396961811197952/vid/avc1/1888x1072/L0evVIGwhWuSAJ2m.mp4?tag=29)
-> 🎬 **Direct Video Stream**: [Watch Full MP4 with Audio](https://video.twimg.com/amplify_video/2131396961811197952/vid/avc1/1888x1072/L0evVIGwhWuSAJ2m.mp4?tag=29)
+[![▶ 点击画面播放带原生音效高清完整原片 (C01)](../../assets/cases/previews/c01_tokyo_rain_onetake.webp)](https://video.twimg.com/amplify_video/2131396961811197952/vid/avc1/1888x1072/L0evVIGwhWuSAJ2m.mp4?tag=29)
+> 🎬 **原片有声视频流**：[点击直接播放完整高清 MP4](https://video.twimg.com/amplify_video/2131396961811197952/vid/avc1/1888x1072/L0evVIGwhWuSAJ2m.mp4?tag=29)
 
+### 为什么有效
+- 在 JSON 顶层用 `"pacing": "45s unbroken single take; slow quiet tension, micro-hesitation, sudden raw rupture..."` 锁死整条 45 秒严禁切镜，并明确情绪弧线。
+
+### 完整可复制 Prompt
 ```json
 {
   "pacing": "45s unbroken single take; slow quiet tension, micro-hesitation, sudden raw rupture, ice-cold finish.",
@@ -110,10 +117,13 @@ Audio: brisk footsteps on ceramic tiles, cloth flapping in coastal wind, distant
 ---
 
 <a id="c02"></a>
-## C02 · 45s Photoreal Single Take: Exoskeleton Assisted Walk
+## C02 · 45 秒写实一镜到底：外骨骼助行连续长镜头
 
-- **Creator**: [@CurieuxExplorer](https://x.com/CurieuxExplorer/status/2131371895547363675) · `Start + End Keyframes` · `45s` · `1080p` · [Watch on X](https://x.com/CurieuxExplorer/status/2131371895547363675)
+- **原作者 / 来源**：[@CurieuxExplorer](https://x.com/CurieuxExplorer/status/2131371895547363675)
+- **模式与规格**：`Start + End Keyframes` · `45s` · `16:9` · `1080p` · `#写实长镜头` `#人物跟随`
+- **原片播放**：[X 原帖视频](https://x.com/CurieuxExplorer/status/2131371895547363675)
 
+### 完整可复制 Prompt
 ```text
 Prompt:
 
@@ -131,13 +141,19 @@ Reference image roles:
 ---
 
 <a id="c03"></a>
-## C03 · Extreme Fisheye & Squash-and-Stretch: Poolside Ink Morph
+## C03 · 极限鱼眼镜头与夸张挤压拉伸：手绘墨线泳池变身
 
-- **Creator**: [@IamEmily2050](https://x.com/IamEmily2050/status/2132268398503772345) · `45s` · `16:9` · `#Fisheye` `#Squash-and-Stretch` `#Sumi-e-Impact` · [Watch on X](https://x.com/IamEmily2050/status/2132268398503772345)
+- **原作者 / 来源**：[@IamEmily2050](https://x.com/IamEmily2050/status/2132268398503772345)
+- **模式与规格**：`45s` · `16:9` · `#鱼眼畸变` `#挤压拉伸` `#水墨冲击帧` `#JSON提示词`
+- **原片播放**：[X 原帖视频](https://x.com/IamEmily2050/status/2132268398503772345)
 
-[![▶ Click to watch full HD video with audio (C03)](../../assets/cases/previews/c03_fisheye_pool_morph.webp)](https://www.waytoagi.com/p/model-cases-vid-06/kling45-preview/3040-4c3f4972.mp4)
-> 🎬 **Direct Video Stream**: [Watch Full MP4 with Audio](https://www.waytoagi.com/p/model-cases-vid-06/kling45-preview/3040-4c3f4972.mp4)
+[![▶ 点击画面播放带原生音效高清完整原片 (C03)](../../assets/cases/previews/c03_fisheye_pool_morph.webp)](https://www.waytoagi.com/p/model-cases-vid-06/kling45-preview/3040-4c3f4972.mp4)
+> 🎬 **原片有声视频流**：[点击直接播放完整高清 MP4](https://www.waytoagi.com/p/model-cases-vid-06/kling45-preview/3040-4c3f4972.mp4)
 
+### 导演拆解
+- 鱼眼在带有几何网格/边缘线（如泳池瓷砖、走廊透视线）的场景中最有效：圆弧池底天然承接广角弯曲，人物在动作中段发生夸张拉伸（Squash-and-Stretch），落定后恢复脸型。
+
+### 完整可复制 Prompt
 ```json
 {
     "visual_style": "Loose sketchy hand-drawn black ink outlines with 100% flat solid color fills, zero shading gradients, extreme fisheye lens distortion, aggressive squash-and-stretch, and stark black-and-white sumi-e ink impact frames"
@@ -270,10 +286,16 @@ Reference image roles:
 ---
 
 <a id="c04"></a>
-## C04 · Rooftop Courier Parkour: Start+End Keyframes Locking Final Landing
+## C04 · 屋顶快递跑酷：首尾双帧锁定终点构图的高速跟拍
 
-- **Creator**: AI追光 · `Start + End Keyframes` · `45s` · `21:9` · [Watch on YouTube](https://www.youtube.com/watch?v=tUZyYMFUMx0)
+- **原作者 / 来源**：AI 追光
+- **模式与规格**：`Start + End Keyframes (首帧+尾帧)` · `45s` · `21:9` · `#第一视感跑酷` `#首尾帧锁落点`
+- **原片播放**：[YouTube 原片直链](https://www.youtube.com/watch?v=tUZyYMFUMx0)
 
+### 导演拆解
+- 高速位移戏若不给尾帧，第 35 秒后极易乱跑失控；加上尾帧后，跑酷腾跃的最终落点与收尾构图稳如泰山。
+
+### 完整可复制 Prompt
 ```text
 SCENE CONTEXT
 45-second photoreal cinematic parkour sequence across the rooftops of a dense old Asian city at golden hour. A young free runner races to deliver a small box to an old woman in a rooftop garden across the district. Motion is the star: real body weight, momentum, impacts and recoveries, filmed like a high-end action film. Ends warm and quiet.
@@ -321,10 +343,13 @@ Photoreal action cinema, natural colour, real skin and fabric, matte not glossy,
 ---
 
 <a id="c05"></a>
-## C05 · Rodeo Bull Riding: Shaky Handheld Smash Cuts
+## C05 · 斗牛场手持多镜头硬切：Smash Cuts 动感实验
 
-- **Creator**: [@gillesguerraz](https://x.com/gillesguerraz/status/2131416055134216523) · `Multishot` · [Watch on X](https://x.com/gillesguerraz/status/2131416055134216523)
+- **原作者 / 来源**：[@gillesguerraz](https://x.com/gillesguerraz/status/2131416055134216523)
+- **模式与规格**：`Multishot` · `#极简提示词` `#手持晃动` `#SmashCuts`
+- **原片播放**：[X 原帖视频](https://x.com/gillesguerraz/status/2131416055134216523)
 
+### 完整可复制 Prompt
 ```text
 Multishot : man is riding a wild bull, rodeo, fast smash cuts, shaky handheld camera, motion blur, intense action.
 ```
@@ -332,10 +357,13 @@ Multishot : man is riding a wild bull, rodeo, fast smash cuts, shaky handheld ca
 ---
 
 <a id="c06"></a>
-## C06 · Blockbuster Trailer A: Dark Epic Blending 4 Visual Styles
+## C06 · 大片预告 A：暗黑史诗四种视觉风格无缝合流转场
 
-- **Creator**: AI追光 · `Start + End Keyframes` · `45s` · `21:9` · [Watch on YouTube](https://www.youtube.com/watch?v=QFyXw4K0-Ds)
+- **原作者 / 来源**：AI 追光
+- **模式与规格**：`Start + End Keyframes` · `45s` · `21:9` · `#跨画风转场` `#电影预告片`
+- **原片播放**：[YouTube 原片直链](https://www.youtube.com/watch?v=QFyXw4K0-Ds)
 
+### 完整可复制 Prompt
 ```text
 SCENE CONTEXT
 45-second epic movie-trailer opening, dark Hollywood blockbuster style. Story: an AI screenwriter-director writes a script in light, and every line it writes is instantly filmed by a camera; the worlds it writes crash into each other faster and faster until all of them merge into one huge poster moment. Mixed styles in one trailer: photoreal live action, black-and-white ink wash, anime, and 3D CG. Heavy use of diagonal split screens, kinetic typography sliding through the background, real-person smear frames with after-images, and impact frames. Tone: dark, massive, thrilling.
@@ -386,10 +414,13 @@ Premium blockbuster trailer, each character in its own style (photoreal, ink was
 ---
 
 <a id="c07"></a>
-## C07 · Blockbuster Trailer B: High-Energy Hype & Giant Typography Parallax
+## C07 · 大片预告 B：高饱和狂欢节奏与背景空间大字视差
 
-- **Creator**: AI追光 · `Start + End Keyframes` · `45s` · `21:9` · [Watch on YouTube](https://www.youtube.com/watch?v=JCjb_Agb7nc)
+- **原作者 / 来源**：AI 追光
+- **模式与规格**：`Start + End Keyframes` · `45s` · `21:9` · `#高快节奏` `#空间排版转场`
+- **原片播放**：[YouTube 原片直链](https://www.youtube.com/watch?v=JCjb_Agb7nc)
 
+### 完整可复制 Prompt
 ```text
 SCENE CONTEXT
 45-second hype movie-trailer opening, bright, colourful and playful, like a big summer event-film trailer mixed with a music video. Story: an AI screenwriter-director writes a script in light and a camera films every line instantly; the worlds it writes start invading each other's scenes, crossing over in funny and spectacular ways, until everyone ends up in one giant poster moment. Mixed styles in one trailer: photoreal live action, black-and-white ink wash, anime and 3D CG. Heavy use of comic-book style diagonal split panels, big pop kinetic typography sliding through the background, real-person smear frames with after-images, and colourful impact frames. Tone: loud, joyful, energetic, funny.
@@ -441,14 +472,14 @@ Bright premium event-trailer, each character in its own style (photoreal, ink wa
 <a id="c08"></a>
 ## C08 · 海岸双节奶油列车弯道滑行一镜到底（附 480p / 1080p 成片对比）
 
-- **Source**：Blubiu Official Model Showcase
-- **Specs**：`Text/Image-to-Video` · `One Continuous Shot` · `16:9`
-- **Direct MP4 Outputs**：[480p Draft MP4](https://blubiu.ai/examples/models/kling-4-5-preview-station-480p.mp4) ｜ [1080p Upgraded MP4](https://blubiu.ai/examples/models/kling-4-5-preview-station-1080p.mp4)
+- **来源**：Blubiu Official Model Showcase
+- **模式与规格**：`Text/Image-to-Video` · `One Continuous Shot` · `16:9`
+- **实测原片直链**：[480p 样片 MP4](https://blubiu.ai/examples/models/kling-4-5-preview-station-480p.mp4) ｜ [一键升清 1080p MP4](https://blubiu.ai/examples/models/kling-4-5-preview-station-1080p.mp4)
 
-[![▶ Click to watch full HD video with audio (C08)](../../assets/cases/previews/c08_coastal_train_1080p.webp)](https://blubiu.ai/examples/models/kling-4-5-preview-station-1080p.mp4)
-> 🎬 **Direct Video Stream**: [Watch Full MP4 with Audio](https://blubiu.ai/examples/models/kling-4-5-preview-station-1080p.mp4)
+[![▶ 点击画面播放带原生音效高清完整原片 (C08)](../../assets/cases/previews/c08_coastal_train_1080p.webp)](https://blubiu.ai/examples/models/kling-4-5-preview-station-1080p.mp4)
+> 🎬 **原片有声视频流**：[点击直接播放完整高清 MP4](https://blubiu.ai/examples/models/kling-4-5-preview-station-1080p.mp4)
 
-### Complete Copy-Ready Prompt
+### 完整可复制 Prompt
 ```text
 One continuous shot:
 0–2 s: the two-car cream coastal train glides smoothly closer along the curved ocean railway track while the young traveler's red scarf and white linen shirt flutter in the sea breeze on the wooden platform.
@@ -461,10 +492,10 @@ Audio: rhythmic steel train wheels slowing on rails, gentle ocean surf, crisp co
 <a id="c09"></a>
 ## C09 · 高山悬崖垂直俯冲贴河穿古石桥：FPV 穿越机 12 秒高速一镜到底
 
-- **Source**：Runware Kling 4.5 Prompt Engineering Guide
-- **Specs**：`Text-to-Video` · `12s` · `16:9` · `#FPV穿越机` `#俯冲贴水` `#一镜到底`
+- **来源**：Runware Kling 4.5 Prompt Engineering Guide
+- **模式与规格**：`Text-to-Video` · `12s` · `16:9` · `#FPV穿越机` `#俯冲贴水` `#一镜到底`
 
-### Complete Copy-Ready Prompt
+### 完整可复制 Prompt
 ```text
 FPV drone shot, high-speed continuous motion, cinematic action pacing, single unbroken take. No text, no subtitles.
 0–5 s: The camera dives steeply down a jagged, mist-shrouded mountain cliffside, skimming inches away from damp pine tree tops through volumetric morning fog.
@@ -477,10 +508,10 @@ Audio: Whirring high-RPM drone brushless motors, rushing wind resistance, roarin
 <a id="c10"></a>
 ## C10 · 工业机库外骨骼装甲逐块气动锁扣穿戴：45 秒连续长镜头
 
-- **Source**：OrcaRouter / X Community Long-Take Benchmark (`@Tech_Harry1` workflow)
-- **Specs**：`45s` · `Single Continuous Take` · `16:9` · `#机甲穿戴` `#三段推进`
+- **来源**：OrcaRouter / X Community Long-Take Benchmark (`@Tech_Harry1` workflow)
+- **模式与规格**：`45s` · `Single Continuous Take` · `16:9` · `#机甲穿戴` `#三段推进`
 
-### Complete Copy-Ready Prompt
+### 完整可复制 Prompt
 ```text
 45-second single-take sci-fi sequence, industrial hangar with blue neon floor grids. Commander Vance, a rugged man in his 40s wearing a matte-black undersuit. No titles, no on-screen text.
 Beat 1 (0–10s): Medium tracking shot as Vance walks purposefully up to a vertical exo-suit gantry bay, floor lights reflecting on brushed steel.
@@ -494,10 +525,10 @@ Sound: Heavy metallic thuds, servo motors, pressurized steam releases, deep male
 <a id="c11"></a>
 ## C11 · 赛博朋克侦探雨夜擦窗越肩移焦：首帧微动作触发 I2V 范式
 
-- **Source**：Runware / DomoAI First-Frame Workflow Benchmark
+- **来源**：Runware / DomoAI First-Frame Workflow Benchmark
 - **首帧输入要求**：上传一张赛博朋克侦探站在新东京雨夜霓虹窗前的电影感半身静帧。
 
-### Complete Copy-Ready Prompt
+### 完整可复制 Prompt
 ```text
 Starting strictly from the first frame, single continuous shot, 10 seconds, 16:9.
 0–5 s: The detective's expression shifts subtly from weary to sharply focused. He slowly raises his right hand and wipes a wide streak of condensation away from the rain-streaked glass pane.
@@ -510,9 +541,9 @@ Audio: Heavy city rainfall pattering against window glass, finger squeak on damp
 <a id="c12"></a>
 ## C12 · 黎明山谷云海航拍切溪畔红狐跃木：30 秒自然纪录片多景别调度
 
-- **Source**：Fal.ai / Higgsfield Long-Form Multi-Shot Benchmark (`30s`)
+- **来源**：Fal.ai / Higgsfield Long-Form Multi-Shot Benchmark (`30s`)
 
-### Complete Copy-Ready Prompt
+### 完整可复制 Prompt
 ```text
 [Overall Settings] A 30-second cinematic nature documentary sequence. Misty mountain valley at dawn, shifting volumetric fog, photorealistic fur and wet moss textures, 16:9. No text, no watermarks.
 [Sequence of Events]

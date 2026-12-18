@@ -1,66 +1,63 @@
-> 🌐 **语言切换**: **简体中文 (当前)** | [English](./01-sakuga-and-camera-grammar.en.md) · [⬅ 返回首页](../README.md)
+> 🌐 **Language**: **English (Current)** | [简体中文](./01-sakuga-and-camera-grammar.zh-CN.md) · [⬅ Back to Home](../README.md)
 
-# 01 · Kling 4.5 动作作画与长镜头调度语法 (Sakuga & Camera Choreography)
+# 01 · Kling 4.5 Sakuga Action & Long-Take Camera Grammar
 
-**Kling 4.5 Preview** 将单次原生生成时长提升至 **3–45 秒**（支持 `-1` 智能自动时长），并允许高达 **52,000 英文字符 / 22,000 非英文字符** 的导演级长剧本输入。要在长时序动作戏中消除瞬移、抽搐与乱切，核心是**把空泛形容词替换为带空间坐标的物理节拍表**。
-
----
-
-## 一、首尾帧输入设计五大铁律
-
-通过对数十组动漫打戏与写实动作样本的拆解，输入关键帧直接决定物理运动是否成立：
-
-1. **留足起动空间与环境位移标尺**：
-   - 双人对决首帧切忌贴脸占满画框；最佳起手是**平视略低的双人侧面/斜侧全景**，露出完整双脚与两人之间可跑动的空地；
-   - 在背景或地面保留**连续重复的物理标尺**（如机库地面贯穿的黄线、绷直的斜向铁索、走廊立柱、泳池瓷砖线），模型才能准确解算角色突进的真实速度与相对位移。
-2. **单首帧多人戏必须“首帧全员入画”**：
-   - 若单镜头涉及多人混战（如 6 人客栈武打），**第 0 帧必须把所有参战角色完整画进场并明确各自方位**，否则后续运动中极易凭空增减人数或串脸。
-3. **固定落点加尾帧，复杂奇观用单首帧**：
-   - 高速位移（如屋顶跑酷跨楼跳跃、破窗坠落砸出街面弹坑）若需要精准的终局构图，使用 **Start + End 双关键帧** 最稳；
-   - 当尾帧涉及极端变形、巨物吞噬或易误触静态图审核的战损构图时，改用**干净单首帧 + 精细时间轴文字驱动**，镜头推拉反而更自然灵动。
-4. **严格保证空间轴线与阵营朝向一致**：
-   - 正邪/双方对峙时，严格锁定“左方主体及背后巨物/门户一律朝右，右方对手及建筑一律朝左”的 180° 轴线规则，严防近大远小透视倒置。
-5. **上传首帧后“只写变化，不复述静态外观”**：
-   - 已有首帧锚定时，大段重复描写首帧已有的服装花纹与静态背景会浪费注意力预算并诱发材质漂移；应将描述集中在**重心变化、肢体轨迹、摄影机运动动词与声音**。
-   - **清理首帧文字与真实品牌 Logo**：首帧中的车标、招牌字会被模型强行追踪甚至扭曲成乱码，投喂前先用改图模型抹除。
+**Kling 4.5 Preview** expands native single-pass generation to **3–45 seconds** (plus `-1` smart auto-duration) with up to **52,000 English / 22,000 non-English characters**. Eliminating teleportation, limb morphing, and erratic jump cuts in long action sequences comes down to one principle: **replace vague hype adjectives with spatially anchored physical beats**.
 
 ---
 
-## 二、4-Beat 动漫作画（Sakuga）打戏公式
+## 1. Five Golden Rules of Keyframe Input Design
 
-不要写 *"ultra dynamic fast epic anime fight"*。将每一次攻防碰撞拆解为明确的 **4 个物理解剖节拍**，并把角色钉死在屏幕左/右侧（`screen-left` / `screen-right`）：
+1. **Leave Running Room & Repeating Spatial Rulers**:
+   - Avoid tight face-filling frames at the start of a duel. Use a **slightly low-angle wide side/three-quarter two-shot** showing both fighters' boots and open ground between them.
+   - Include **repeating environmental rulers** (e.g., a continuous hangar floor yellow line, taut diagonal iron chains, corridor pillars, pool tile grids) so the physics engine solves velocity and travel distance accurately.
+2. **All Fighters Must Appear in Frame 0 for Multi-Person Brawls**:
+   - In a single-first-frame brawl (such as a 6-person wuxia inn fight), **draw every participant into Frame 0 with clear spatial zones** so characters never vanish or duplicate mid-fight.
+3. **Add an End Frame for Exact Landings; Use Single First Frame for Heavy Transformations**:
+   - Fast traversal (rooftop parkour, crashing out a skyscraper window into a street crater) stays rock-solid when anchored with **Start + End Keyframes**.
+   - When an ending involves extreme colossal transformations or battle damage that might false-trigger static image filters, drive from a **clean Single First Frame + timed prose** for smoother camera dynamics.
+4. **Enforce the 180° Faction Axis**:
+   - Lock screen-left characters (and background gates/spirits behind them) facing right, and screen-right opponents/structures facing left. Never invert foreground/background scale perspective.
+5. **Describe Motion Delta Only—Do Not Re-Describe Static Props**:
+   - Once Frame 0 is uploaded, re-describing outfits and static walls wastes attention tokens and invites texture drift. Spend tokens on **center-of-gravity shifts, weapon trajectories, camera verbs, and audio**.
+   - **Scrub Brand Logos & Sign Text from Frame 0**: Real car badges or shop signs get tracked and warped into garbled text during I2V—clean them with an image-edit pass first.
 
-| 节拍 | 典型时长窗 | 必填物理要素 |
+---
+
+## 2. The 4-Beat Anime Sakuga Fight Formula
+
+Never prompt *"ultra dynamic fast epic anime fight"*. Break every clash into **4 anatomical beats** and pin each fighter to `screen-left` or `screen-right`:
+
+| Beat | Typical Window | Mandatory Physical Elements |
 | :--- | :---: | :--- |
-| **Beat 1 · 蓄力压团 (Wind-up)** | `0.0–1.2s` | 重心下沉压成团、脚底蹬碎地面/溅起水花、武器后拉蓄势、衣摆滞后微扬 |
-| **Beat 2 · 突进交锋 (Dash & Clash)** | `1.2–2.5s` | 脊柱拉成长弧暴冲中线、兵刃对撞点位置固定、迸发火星或气浪环 |
-| **Beat 3 · 冲击帧与变招 (Impact & Counter)** | `2.5–3.8s` | 显式写出触发词（见下）、横扫/下潜闪避、拖影弧线 |
-| **Beat 4 · 卸力收势 (Recovery)** | `3.8–5.0s` | 靴底犁地滑行卸力、烟尘慢半拍扩散、双方拉开新对峙距离 |
+| **Beat 1 · Wind-up** | `0.0–1.2s` | Center of gravity compresses low, boots kick up water/dust, weapon draws back, cape lags |
+| **Beat 2 · Dash & Clash** | `1.2–2.5s` | Spine stretches into a forward arc toward centerline, fixed contact point, sparks/shockwave |
+| **Beat 3 · Impact & Counter** | `2.5–3.8s` | Explicit sakuga tokens (below), horizontal sweep / low duck evasion, smear arc |
+| **Beat 4 · Recovery** | `3.8–5.0s` | Boots carve sliding wakes to bleed momentum, dust settles half a beat later, new standoff |
 
-### 作画特效显式触发词表
-
-Kling 4.5 认识专业二维作画术语，但**必须写明发生在第几秒、谁命中谁**：
-- **黑白反色冲击帧**：`stark black-and-white manga impact frames flash for 0.25s at the exact point of contact` / `白底黑线、黑底白线、白底墨迹交替约四分之一秒，交点不移动`
-- **高速动态拖影帧**：`fluid motion smears (smear frames)` / `一拍一锐利残影弧线`
-- **夸张挤压拉伸**：`aggressive squash-and-stretch during mid-flight, restoring exact facial proportions upon landing`
-- **作画律动控制**：`高速爆发一拍一（on ones），角力重压一拍二（on twos），硬边两档赛璐璐阴影，拒绝廉价三维塑料感与模糊重影`
-
----
-
-## 三、5–45 秒连续长镜头（One Continuous Take）调度法则
-
-1. **每 `2.5–4 秒` 投喂一个新空间地标**：
-   - 用一条连续摄影机轨迹串联具象障碍物（如：`瓦片屋脊滑行 → 翻越红砖烟囱 → 擦过石钟楼边缘 → 俯瞰海港飞艇`）；
-   - **密度红线**：4 秒内塞入 5 个大动作会导致动作鬼畜快进；15 秒内只写 1 个静态动作会导致背景融化漂移。
-2. **每个镜头窗口只给一个主运镜动词**：
-   - 如 `static wide two-shot`、`low-angle lateral tracking right`、`slow dolly push-in`、`extreme Hitchcock dolly zoom pullback`；混用多个相悖运镜词会导致镜头无意义呼吸乱晃。
-3. **宏观尺度反差靠“硬切双人远景”立住**：
-   - 当表现人类直面百米巨物/天劫时，最震撼的语法是：**极近面部眼神大特写（收干环境音） → 台词收口瞬间直接硬切无遮挡双人极远景（两人完整同框保持 6 秒不切）**，让观众在同一画幅内直观感受悬殊体型与天地响应。
+### Explicit 2D Animation Trigger Tokens
+Always specify **at what timestamp** and **who hits whom**:
+- **Impact Frames**: `stark black-and-white manga impact frames flash for 0.25s locked at the exact point of weapon contact`
+- **Smear Frames**: `fluid motion smears (smear frames) trailing the blade sweep`
+- **Squash & Stretch**: `aggressive squash-and-stretch during mid-leap, restoring exact facial proportions upon landing`
+- **Framerate Cadence**: `fast bursts animated on ones, heavy grappling on twos, crisp two-tone cel shadows, zero plastic 3D look`
 
 ---
 
-## 四、480p 草稿先行 → 确定性升 1080p 省费公式
+## 3. Scripting 5–45s Unbroken Single Takes
 
-Kling 4.5 支持先以 **480p Draft** 低成本抽卡审动作与口型，确认分镜走位完美后，在有效期内对胜出草稿执行 **1-Click Upgrade to 1080p**：
-- **确定性保真**：升级后的 1080p 会 **100% 锁定 480p 草稿的每一帧动作轨迹、构图与双声道音轨**，只做原生高清细节重建，绝不重新随机抽卡；
-- **成本节省 40%–60%**：以 3 次抽卡选 1 条为例，直抽 3 次 1080p 消耗 `3 × 100% = 300%` 预算；而 `3 次 480p 草稿 + 1 次 1080p 升级` 仅需约 `55%–60%` 积分，所有提示词微调务必在 480p 阶段定案。
+1. **One Concrete Spatial Landmark Every `2.5–4 Seconds`**:
+   - Chain tangible obstacles along one camera path (`terracotta roof tiles → brick chimney vault → stone clocktower ledge → harbor airships`).
+   - Packing 5 maneuvers into 4 seconds causes frantic fast-forward; holding 1 pose across 15 seconds causes background drift.
+2. **One Explicit Camera Verb per Beat**:
+   - Use unambiguous verbs (`static wide two-shot`, `low-angle lateral tracking right`, `slow dolly push-in`, `extreme Hitchcock dolly-zoom pullback`).
+3. **Establish Colossal Scale via an Immediate Wide Two-Shot Hard Cut**:
+   - Pair an **extreme eye close-up** (ambient audio stripped) with an immediate **hard cut on the final syllable into a 6-second unbroken wide two-shot** keeping both tiny human and towering colossus in the same frame.
+
+---
+
+## 4. Credit Math: Draft at 480p First → Deterministic 1080p Upgrade (~60% Savings)
+
+Kling 4.5 lets you iterate choreography and lip-sync in **480p Draft** mode, then click **Upgrade to 1080p** on the winning take:
+- **100% Frame & Audio Lock**: Upgrading a 480p draft preserves the exact motion trajectory, framing, and stereo audio track while reconstructing crisp 1080p linework.
+- **40%–60% Budget Reduction**: Three 480p drafts + one 1080p upgrade costs roughly ~58% of three blind 1080p rolls. Finish all prompt tweaks at 480p first.

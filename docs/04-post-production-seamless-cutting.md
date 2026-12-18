@@ -1,57 +1,36 @@
-> 🌐 **语言切换**: **简体中文 (当前)** | [English](./04-post-production-seamless-cutting.en.md) · [⬅ 返回首页](../README.md)
+> 🌐 **Language**: **English (Current)** | [简体中文](./04-post-production-seamless-cutting.zh-CN.md) · [⬅ Back to Home](../README.md)
 
-# 04 · 多段长片无缝缝合、J/L-Cut 声音搭桥与 1080p 超分混音管线 (Post-Production Pipeline)
+# 04 · Seamless Multi-Clip Cutting, J/L-Cuts & 1080p Mastering Pipeline
 
-单次 45 秒虽强，但要合成 **90 秒～3 分钟以上** 的院线级连续叙事短片，若只是用 `ffmpeg concat` 把几段 AI 视频简单硬拼，接缝处必然出现明显的“卡顿停滞、亮度跳变、声音断崖”。本指南提供经逐帧量化检测验证的好莱坞级本地精剪方案（配套脚本见 [`scripts/`](../scripts/)）。
-
----
-
-## 一、AI 视频接缝生硬的三大物理病灶
-
-对多段 Kling 4.5 输出视频做逐帧差分（Frame Diff）与亮度均值分析后，可定位三大固有现象：
-1. **首帧启动微冻结（Startup Micro-Freeze）**：I2V 模型在每段开头前 **`3–11 帧`（约 `0.12s–0.46s`）** 常处于从静态首帧加速到正常物理运动的过程，直接保留会导致切镜后人物“先呆滞半秒再动”。
-2. **段尾摆拍冷场（Tail Pose Hold）**：若最后一句台词或主动作提前 `0.5–1.0s` 完成，段末会出现毫无意义的静态站桩冷场。
-3. **同场景跨段曝光漂移与音轨硬切**：两段独立生成的同场景走廊亮度可能相差 `30%–50%`，且原生立体声在切点处瞬间归零切换，听感极度割裂。
+Even with 45s native clips, assembling a **90s–3min+** theatrical short via naive `ffmpeg concat` creates jarring seams: micro-freezes at cut points, exposure jumps, and abrupt audio walls. This guide documents our frame-quantified local finishing workflow (see [`scripts/`](../scripts/)).
 
 ---
 
-## 二、三类切点的电影级精剪配方（Plan A Seamless Cutting）
+## 1. Three Physical Causes of Jarring AI Video Seams
 
-针对不同戏剧转折关系的相邻段落，分别采用以下三种接缝工法：
-
-### 1. 动作爆点转外围反应镜（动接动 · Impact Flash + L-Cut）
-- **裁切**：精准砍掉前段末尾 `0.8–1.0s` 收招站桩冷场，并砍掉后段开头 `0.3–0.46s` 启动发呆帧，直接从前段挥剑/爆破最高速帧切入后段冲击波炸开帧；
-- **视觉搭桥**：在交界 `4 帧（0.17s）` 施加微弱的冲击色温/亮度脉冲叠化；
-- **L-Cut 声音延音**：让前段结尾的雷暴/重击低频余音向后段自然延伸 `1.0 秒` 衰减，彻底掩盖切点。
-
-### 2. 动作骤停转压抑心理悬疑（静接静 · Dip-to-Black + J-Cut 声音先行）
-- **适用**：当两段同处一条走廊但人物姿态由“站立拔刀”变为“半跪搜药”且曝光存在跳变时，强行硬切必穿帮；
-- **视觉压暗与沉黑**：先对齐后段初始Gamma/亮度，在切点做 **`0.38 秒` 压抑闭眼沉黑（Dip-to-Black）**；
-- **J-Cut 声音先行**：在黑场尚未睁眼亮起前 **`0.17 秒`**，提前切入后段人物颤抖的贴耳呼吸声与衣物摩擦声，而前段武士刀落地的金属余音（L-Cut）在黑场前半段消散——观众在心理上会将其感知为一次极其高级的“闭眼缓神”电影转场。
-
-### 3. 终帧超分接力镜（同机位零跳切 · 4-Frame Micro-Dissolve）
-- **适用**：使用“前段实拍终帧超分图”作为后段首帧的连续戏；
-- **微创缝合**：裁除后段前 `3–4 帧` 启动静帧，做 **`4 帧` 极短柔滑叠化 + `160ms` 等功率音频交叉淡化（Equal-Power Crossfade）**，肉眼几乎无法察觉分段痕迹。
+Frame-difference and luminance profiling across multi-segment Kling 4.5 outputs reveals:
+1. **Startup Micro-Freeze (`3–11 frames` / `0.12–0.46s`)**: I2V clips spend their first few frames accelerating out of the static input keyframe. Leaving them intact makes every cut stutter.
+2. **Tail Pose Hold (`0.3–1.0s`)**: When dialogue or primary motion finishes early, characters hold an awkward static pose at the end of the clip.
+3. **Cross-Clip Exposure Drift & Hard Audio Walls**: Two clips generated in the same dark corridor can differ by `30%–50%` in base luminance, and stereo room tone snaps abruptly at raw joins.
 
 ---
 
-## 三、多轨配乐毫秒包络闪避（Ducking）与院线响度标准
+## 2. Three Hollywood Seam-Polishing Recipes (Plan A)
 
-当为长片铺设史诗交响/国风战歌配乐时，**严禁配乐盖过人物台词与关键系统播报**：
-1. **毫秒级关键帧包络混音（Keyframe Envelope Ducking）**：
-   - 激战无对白高潮区：BGM 推至 `-6dB ~ -3dB` 全力释放；
-   - 角色急吼对白区：BGM 平滑下潜至 `-14dB ~ -16dB` 让出中频人声频段；
-   - 悬疑真空死寂 / 冰冷系统死亡宣判区：BGM 提前 `0.3s` 陡降至 `-28dB` 乃至完全静音，让干燥的系统女声与铁链坠渊声直击耳膜。
-2. **如果有不需要的原生杂乱背景乐**：
-   - 可先用开源电影音频源分离模型 **BandIt v2**（48kHz 三轨分离：`speech` / `music` / `sfx`）剥离原生杂乐，保留 100% 干净的人声对白轨（`speech`）与刀剑环境拟音轨（`sfx`），再混入自选高品质无版权配乐。
-3. **母带响度终检标准**：
-   - 整体综合响度控制在 **`-21 dB ~ -16 LUFS`**，真峰值（True Peak）严格限幅在 **`-1.0 dBTP`** 以内，确保手机外放与耳机均不破音。
+### Recipe A: High-Impact Action → Exterior Reaction (`Impact Surge + L-Cut`)
+- Trim the final `0.8–1.0s` static hold off Clip 1 and the first `0.3–0.46s` startup freeze off Clip 2.
+- Apply a subtle `4-frame` brightness/warmth surge across the join, and let Clip 1's thunder/impact sub-bass spill **`1.0s` (L-Cut)** into Clip 2.
+
+### Recipe B: Sudden Action Stop → Psychological Suspense (`0.38s Dip-to-Black + J-Cut`)
+- Match initial gamma across the corridor clips, fade into a **`0.38s` theatrical eye-close Dip-to-Black**, and start Clip 2's trembling breath and cloth rustle **`0.17s` early inside the black frames (J-Cut)** while Clip 1's metallic blade ring decays out.
+
+### Recipe C: Upscaled Final-Frame Relay (`4-Frame Micro-Dissolve`)
+- Trim the first `3–4` startup frames of the relayed clip and join with a **`4-frame` micro-dissolve + `160ms` equal-power audio crossfade** for an invisible zero-jump continuation.
 
 ---
 
-## 四、配套自动化工具链
+## 3. Millisecond BGM Keyframe Ducking & Cinema Loudness
 
-仓库 [`scripts/`](../scripts/) 目录已开源全套脱敏可复用 Python 脚本：
-- [`scripts/validate_prompt_timing.py`](../scripts/validate_prompt_timing.py)：提示词台词语速、引号禁区与风控敏感词预检器；
-- [`scripts/seamless_cuts_j_l_cut.py`](../scripts/seamless_cuts_j_l_cut.py)：多段冻结帧裁切、脉冲叠化、Dip-to-Black 与 J/L-Cut 跨镜混音脚本；
-- [`scripts/mix_and_upscale_pipeline.py`](../scripts/mix_and_upscale_pipeline.py)：毫秒包络混音与 Apple Silicon / GPU Real-ESRGAN 断点续跑 1080p 超分压制管线。
+- **Keyframe Envelope Ducking**: Push orchestral/action stems to `-6dB ~ -3dB` on pure combat beats, duck smoothly to `-14dB ~ -16dB` under shouted dialogue, and drop to `-28dB / mute` `0.3s` ahead of suspense vacuums or dry system death broadcasts.
+- **Unwanted Native Music Removal**: If an AI clip contains unwanted generated background music alongside great voice acting, split the stereo track at 48 kHz into `speech` / `music` / `sfx` stems using **BandIt v2**, discard the `music` stem, and remix `speech + sfx` with your custom score.
+- **Final Master Targets**: `-21 dB ~ -16 LUFS` integrated loudness, **`-1.0 dBTP` True Peak** ceiling.

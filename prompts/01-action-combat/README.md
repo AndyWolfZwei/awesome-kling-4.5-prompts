@@ -1,47 +1,42 @@
-> 🌐 **语言切换**: **简体中文 (当前)** | [English](./README.en.md) · [⬅ 返回首页](../../README.md)
+> 🌐 **Language**: **English (Current)** | [简体中文](./README.zh-CN.md) · [⬅ Back to Home](../../README.md)
 
-# 01 · 动作与高密度打戏提示词图鉴 (Action & Sakuga Combat)
+# 01 · Action & High-Density Sakuga Combat Prompts
 
-本目录收录经 **Kling 4.5 Preview** 实测验证的高密度冷兵器交锋、多人混战、日式 2D 作画（Sakuga）冲击帧与漫画转打戏完整提示词。
+Verified **Kling 4.5 Preview** prompts for melee weapon clashes, multi-fighter brawls, 2D anime sakuga impact frames, and manga-panel-to-fight workflows.
 
-> **核心规律**：打戏最忌讳空泛形容词（如 *"epic intense fast anime fight"*，实测 2 秒内就会跳切成无接触脸部特写）。高成功率打戏 Prompt 均遵循 **「左右站位锚定 + 分秒物理节拍（蓄力 → 突进交锋 → 冲击帧接触 → 卸力位移） + 明确镜头动词」**。
+> **Core Principle**: Vague hype words (*"epic intense fast anime fight"*) break within 2 seconds into disconnected face close-ups. Winning combat prompts anchor **`screen-left` / `screen-right` positions + timed anatomical beats (Wind-up → Dash & Clash → Impact/Smear Counter → Sliding Recovery) + one explicit camera verb per beat**.
 
 ---
 
-## 目录
+## Contents
 
-1. [通用标准模板：4-Beat 动漫作画打戏公式（Blubiu 实测对照）](#tpl-4beat)
-2. [A01 · 客栈大乱斗：单首帧锁定 6 人武侠混战（AI 追光 · 45s）](#a01)
-3. [A02 · 锈火镇：废土西部拔枪升级超能对决（AI 追光 · 45s）](#a02)
-4. [A03 · 暴雨古石桥：中国古代写实武侠双人生死战（@zhouluobo · 30s）](#a03)
-5. [A04 · 宵闇の祓い忍：45 秒 18 个快切的高速忍者武打（@towya_aillust · 45s）](#a04)
-6. [A05 · 神社巫女战恶鬼：JSON 结构化 2D 剧场版打戏（@IamEmily2050 · 45s）](#a05)
-7. [A06 · 暗室盥洗间近身肉搏：薄墨线赛璐璐与流体拖影（@axultan）](#a06)
-8. [A07 · 珠宝铜盔少女街头舞剑：30 秒冷兵器招式连贯演武（@aiIgnatius · 30s）](#a07)
-9. [A08 · 城市天台文戏转高能超能力对战（@jerrod_lew · 33s）](#a08)
-10. [A09–A17 · 漫画分格转 2D 剧场版打戏：4 对首尾帧 × 双节拍对照实验 + 单首帧追击（The Workflow Lab · 9 条）](#a09-a17)
-11. [A18 · 《蚊子终极突袭战》：45 秒 32 分镜日本剧场版纯 2D 手绘微观史诗打戏（@nima2qisi2 · 5,907 字完整稿）](#a18)
-12. [A19 · 荒漠大峡谷四幕 2D 热血忍战：单首帧一敌数十与百米火海对撞水墙（@liyue_ai · 45s）](#a19)
-13. [A20 · 好莱坞废墟城市科幻动力装甲猎兽大战（@Goodmanprotocol · 45s 双图参考）](#a20)
-14. [A21 · 单首帧“2 秒 1 行”高密度动漫战：巨型乌贼喷墨转纯黑反白轮廓（@akiyoshisan · 45s）](#a21)
-15. [A22 · 暴雨废车场重型工业机甲压迫推进 & 京都青瓦剑客零 3D 漂移模板（Runware / APIModels）](#a22)
+1. [Universal Template: 4-Beat Anime Sakuga Fight Formula (Blubiu Benchmark)](#tpl-4beat)
+2. [A01 · 6-Fighter Wuxia Inn Brawl: Locking 6 Characters in Frame 0 (AI追光 · 45s)](#a01)
+3. [A02 · Rust-Town Western Duel Escalating into Superpower Clash (AI追光 · 45s)](#a02)
+4. [A03 · Rainy Stone-Bridge Wuxia Deathmatch (@zhouluobo · 30s)](#a03)
+5. [A04 · Twilight Exorcist Kunoichi: 18 High-Speed Cuts in 45s (@towya_aillust · 45s)](#a04)
+6. [A05 · Shrine Maiden vs. Demon: JSON-Structured 2D Theatrical Anime (@IamEmily2050 · 45s)](#a05)
+7. [A06 · Pitch-Dark Wet Washroom Hand-to-Hand Sakuga (@axultan)](#a06)
+8. [A07 · Street Swordswoman Form Practice (@aiIgnatius · 30s)](#a07)
+9. [A08 · City Rooftop Dialogue into Superpower Clash (@jerrod_lew · 33s)](#a08)
+10. [A09–A17 · Manga Panel to 2D Theatrical Fight: 4 Start+End Pairs × Dual Pacing + Single-Take Chase (The Workflow Lab · 9 Prompts)](#a09-a17)
+11. [A18 · "Ultimate Mosquito Raid": 45s 32-Cut Theatrical 2D Hand-Drawn Micro-Epic (@nima2qisi2 · 5,907 Chars)](#a18)
+12. [A19 · 4-Act Desert Canyon 2D Ninja War: 1-vs-Dozens Taijutsu & Fire-vs-Water Wall (@liyue_ai · 45s)](#a19)
+13. [A20 · 45s Hollywood Destroyed-City Cobalt Exo-Armor vs. Beasts (@Goodmanprotocol · MP4)](#a20)
+14. [A21 · "One Line Every 2 Seconds" 45s Giant Squid Ink-Blackout Anime Battle (@akiyoshisan · MP4)](#a21)
+15. [A22 · Heavy Rain Scrapyard Mecha & Kyoto Rooftop Zero-3D-Drift Templates (Runware / APIModels)](#a22)
 
 ---
 
 <a id="tpl-4beat"></a>
-## 通用标准模板：4-Beat 动漫作画打戏公式（Blubiu 实测对照）
+## Universal Template: 4-Beat Anime Sakuga Fight Formula
 
-- **来源**：Blubiu Benchmark (`2026-12-16` 同首帧对比测试)
-- **模式与规格**：`Image-to-Video (单首帧)` · `5s` · `16:9` · `24fps`
-- **对比视频直链**：[失败对照组（空泛形容词）](https://blubiu.ai/examples/kling45-anime/duel-vague-480p.mp4) ｜ [4-Beat 公式 1080p 成片](https://blubiu.ai/examples/kling45-anime/duel-1080p.mp4)
+- **Source**: Blubiu Benchmark (Same-First-Frame Test)
+- **Specs**: `Image-to-Video (Single First Frame)` · `5s` · `16:9` · `24fps`
+- **Comparison Videos**: [Vague Adjective Failure](https://blubiu.ai/examples/kling45-anime/duel-vague-480p.mp4) | [4-Beat Formula 1080p Output](https://blubiu.ai/examples/kling45-anime/duel-1080p.mp4)
 
-![空泛提示词 vs 4-Beat 物理节拍公式同首帧对比](../../assets/cases/blubiu_4beat_vs_vague.webp)
+![Vague vs 4-Beat Formula](../../assets/cases/blubiu_4beat_vs_vague.webp)
 
-### 为什么有效
-- 上传首帧后**不再重复描写角色衣服和背景**，把 Token 全留给动作节拍、机位运动和声效；
-- 将一次交锋拆解为 `0–1.2s 压重心蓄力` → `1.2–2.5s 中线交锋碰撞+冲击帧` → `2.5–3.8s 横扫下潜闪避` → `3.8–5.0s 滑步收势定格`，并将双方牢牢钉在 `left` 与 `right`。
-
-### 完整可复制模板
 ```text
 Copy-paste 4-beat sakuga fight template (Image-to-Video, 5 s)2D cel-shaded Japanese TV anime sakuga, crisp hand-drawn ink lineart, dynamic impact frames, 24fps anime timing.
 Continuous single-take wide side-view camera, no jump cuts, keep the silver-haired swordsman strictly on the left and the crimson-haired lancer strictly on the right.
@@ -55,18 +50,16 @@ Audio: heavy rainstorm on ceramic tiles, sharp metallic sword-on-spear clang, el
 ---
 
 <a id="a01"></a>
-## A01 · 客栈大乱斗：单首帧锁定 6 人武侠混战
+## A01 · 6-Fighter Wuxia Inn Brawl: Locking 6 Characters in Frame 0
 
-- **原作者 / 来源**：AI 追光（GPT-6.3 Astra 编写 + Kling 4.5 生成）
-- **模式与规格**：`Image-to-Video (单首帧)` · `45s` · `21:9` · `#2D武侠` `#多人混战` `#冲击帧`
-- **原片播放**：[YouTube 原片直链](https://www.youtube.com/watch?v=eRVX4CozH4A)
+- **Creator**: AI追光 (GPT-6.3 Astra + Kling 4.5) · `45s` · `21:9` · `#2D-Wuxia` `#6-Fighter-Brawl` `#Impact-Frames`
+- **Video**: [Watch on YouTube](https://www.youtube.com/watch?v=eRVX4CozH4A)
 
-![客栈六人武打首帧](../../assets/cases/zhui_inn_6fighters.webp)
+![6-Fighter Inn Start Frame](../../assets/cases/zhui_inn_6fighters.webp)
 
-### 导演拆解
-- **多人不丢人铁律**：只有一张首帧时，**必须在首帧里提前把参与混战的 6 个角色全部画进场**，明确各自方位，后续 45 秒混战才不会凭空多出或少掉角色。
+### Why It Works
+- When driving a multi-person brawl from a single first frame, **all 6 fighters must already be drawn inside Frame 0** with distinct positions so nobody vanishes or duplicates mid-fight.
 
-### 完整可复制 Prompt
 ```text
 SCENE CONTEXT
 45-second premium hand-drawn 2D wuxia action anime: one calm white-robed swordsman versus three black-clad assassins inside a two-storey wooden inn at night. A dazzling, intricately choreographed fight that uses every piece of the room: tables, benches, pillars, lanterns, the balcony railing, wine jars, chopsticks and a stack of bowls. Running gag: the waiter weaves through the chaos without breaking a single bowl, and the innkeeper keeps popping up to count the damage on his abacus. Tone: cool, explosive, playful.
@@ -125,18 +118,12 @@ All six characters keep their faces, hair, outfits and roles from first to last 
 ---
 
 <a id="a02"></a>
-## A02 · 锈火镇：废土西部拔枪升级超能对决
+## A02 · Rust-Town Western Duel Escalating into Superpower Clash
 
-- **原作者 / 来源**：AI 追光
-- **模式与规格**：`Image-to-Video (单首帧)` · `45s` · `16:9 / 21:9` · `#2D手绘动漫` `#枪斗术` `#超能爆发`
-- **原片播放**：[YouTube 原片直链](https://www.youtube.com/watch?v=qEHBIcYyE5g)
+- **Creator**: AI追光 · `45s` · `#2D-Anime` `#Gunfight` `#Superpower` · [Watch on YouTube](https://www.youtube.com/watch?v=qEHBIcYyE5g)
 
-![锈火镇对决首帧](../../assets/cases/zhui_rust_v2.webp)
+![Rust-Town Start Frame](../../assets/cases/zhui_rust_v2.webp)
 
-### 导演拆解
-- 首帧拉开两人之间的横向空地与起动前重心差，并在提示词中明确标出第几秒谁击中谁触发 `impact frame` 与 `smear frame`。
-
-### 完整可复制 Prompt
 ```text
 SCENE CONTEXT
 45-second hand-drawn 2D anime western duel that escalates into a brutal close-quarters fight on the main street of a post-apocalyptic scrap town at high noon. Exactly two fighters: GREY CROW and TUSK. Three gang members only watch from the saloon doorway. Tone: tense, heavy, explosive, one dry joke.
@@ -197,13 +184,10 @@ Crisp lines, stable faces, hair, outfits and mechanical arm from first to last f
 ---
 
 <a id="a03"></a>
-## A03 · 暴雨古石桥：中国古代写实武侠双人生死战
+## A03 · Rainy Stone-Bridge Wuxia Deathmatch
 
-- **原作者 / 来源**：[@zhouluobo](https://x.com/zhouluobo/status/2132689606764003782)
-- **模式与规格**：`Text/Image-to-Video` · `30s` · `16:9` · `#写实武侠` `#冷兵器近战` `#快慢镜交替`
-- **原片播放**：[X 原帖视频](https://x.com/zhouluobo/status/2132689606764003782)
+- **Creator**: [@zhouluobo](https://x.com/zhouluobo/status/2132689606764003782) · `30s` · `16:9` · `#Live-Action-Wuxia` `#Slow-Fast-Ramping` · [Watch on X](https://x.com/zhouluobo/status/2132689606764003782)
 
-### 完整可复制 Prompt
 ```text
 30秒，中国古代写实武侠动作电影，双人近身生死对决，真实物理规律，极具爆发力与压迫感的动作设计，强烈的快慢镜头交替。
 
@@ -231,16 +215,13 @@ Crisp lines, stable faces, hair, outfits and mechanical arm from first to last f
 ---
 
 <a id="a04"></a>
-## A04 · 宵闇の祓い忍：45 秒 18 个快切的高速忍者武打
+## A04 · Twilight Exorcist Kunoichi: 18 High-Speed Cuts in 45s
 
-- **原作者 / 来源**：[@towya_aillust](https://x.com/towya_aillust/status/2131720079981310390)
-- **模式与规格**：`Image-to-Video` · `45s` · `16:9` · `#高速快切` `#忍者刀战` `#多镜头分镜`
-- **原片播放**：[X 原帖视频](https://x.com/towya_aillust/status/2131720079981310390)
+- **Creator**: [@towya_aillust](https://x.com/towya_aillust/status/2131720079981310390) · `45s` · `16:9` · `#18-Fast-Cuts` `#Ninja-Action` · [Watch on X](https://x.com/towya_aillust/status/2131720079981310390)
 
-[![▶ 点击画面播放带原生音效高清完整原片 (A04)](../../assets/cases/previews/a04_ninja_18cuts.webp)](https://video.twimg.com/amplify_video/2131719539339730944/vid/avc1/1888x1072/lbbJZt--FIax0D2i.mp4?tag=29)
-> 🎬 **原片有声视频流**：[点击直接播放完整高清 MP4](https://video.twimg.com/amplify_video/2131719539339730944/vid/avc1/1888x1072/lbbJZt--FIax0D2i.mp4?tag=29)
+[![▶ Click to watch full HD video with audio (A04)](../../assets/cases/previews/a04_ninja_18cuts.webp)](https://video.twimg.com/amplify_video/2131719539339730944/vid/avc1/1888x1072/lbbJZt--FIax0D2i.mp4?tag=29)
+> 🎬 **Direct Video Stream**: [Watch Full MP4 with Audio](https://video.twimg.com/amplify_video/2131719539339730944/vid/avc1/1888x1072/lbbJZt--FIax0D2i.mp4?tag=29)
 
-### 完整可复制 Prompt
 ```text
 プロンプトはこちら
 
@@ -258,19 +239,13 @@ Heroine: adult female kunoichi, tied black hair with loose strands, sharp amber 
 ---
 
 <a id="a05"></a>
-## A05 · 神社巫女战恶鬼：JSON 结构化 2D 剧场版打戏
+## A05 · Shrine Maiden vs. Demon: JSON-Structured 2D Theatrical Anime
 
-- **原作者 / 来源**：[@IamEmily2050](https://x.com/IamEmily2050/status/2132223767879569417)
-- **模式与规格**：`Image/Text-to-Video` · `45s` · `16:9` · `#JSON提示词` `#2D剧场版` `#变身斩妖`
-- **原片播放**：[X 原帖视频](https://x.com/IamEmily2050/status/2132223767879569417)
+- **Creator**: [@IamEmily2050](https://x.com/IamEmily2050/status/2132223767879569417) · `45s` · `16:9` · `#JSON-Prompt` `#2D-Theatrical` · [Watch on X](https://x.com/IamEmily2050/status/2132223767879569417)
 
-[![▶ 点击画面播放带原生音效高清完整原片 (A05)](../../assets/cases/previews/a05_shrine_sakuga.webp)](https://video.twimg.com/amplify_video/2132223411745337344/vid/avc1/1920x1080/RQ3-DdVlAh0_NWCG.mp4?tag=29)
-> 🎬 **原片有声视频流**：[点击直接播放完整高清 MP4](https://video.twimg.com/amplify_video/2132223411745337344/vid/avc1/1920x1080/RQ3-DdVlAh0_NWCG.mp4?tag=29)
+[![▶ Click to watch full HD video with audio (A05)](../../assets/cases/previews/a05_shrine_sakuga.webp)](https://video.twimg.com/amplify_video/2132223411745337344/vid/avc1/1920x1080/RQ3-DdVlAh0_NWCG.mp4?tag=29)
+> 🎬 **Direct Video Stream**: [Watch Full MP4 with Audio](https://video.twimg.com/amplify_video/2132223411745337344/vid/avc1/1920x1080/RQ3-DdVlAh0_NWCG.mp4?tag=29)
 
-### 导演拆解
-- 使用 JSON 字段将 `meta`、`characters`、`timeline` 与 `audio` 严格隔离，Kling 4.5 对 JSON 时间片指令遵循度极高，能稳定驱动“换装觉醒 + 高速斩击”多阶段叙事。
-
-### 完整可复制 Prompt
 ```json
 {
   "meta": {
@@ -425,13 +400,10 @@ Heroine: adult female kunoichi, tied black hair with loose strands, sharp amber 
 ---
 
 <a id="a06"></a>
-## A06 · 暗室盥洗间近身肉搏：薄墨线赛璐璐与流体拖影
+## A06 · Pitch-Dark Wet Washroom Hand-to-Hand Sakuga
 
-- **原作者 / 来源**：[@axultan](https://x.com/axultan/status/2132281720565338219)
-- **模式与规格**：`Image-to-Video (@Image1)` · `16:9` · `#近身格斗` `#赛璐璐` `#拖影冲击帧`
-- **原片播放**：[X 原帖视频](https://x.com/axultan/status/2132281720565338219)
+- **Creator**: [@axultan](https://x.com/axultan/status/2132281720565338219) · `16:9` · `#Hand-to-Hand` `#Motion-Smears` · [Watch on X](https://x.com/axultan/status/2132281720565338219)
 
-### 原帖公开提示词摘录
 ```text
 2D Japanese TV anime sakuga hand-to-hand fight scene in 16:9 with clean thin black outlines, flat cel shading, fluid motion smears, and crisp impact frames. Opens on a slightly elevated wide standoff (@Image1) inside a pitch-dark wet washroom divided by black vertical stall partitions under diagonal falling water spray, framed by a blurred foreground ledge and metal rail, lit by cold cyan-blue glow on the left and warm red-orange glow on the right. On the left stands a tall lean man with slicked-back dark blue-black hair, frameless rectangular glasses, an unbuttoned white dress shirt, a loosened dark navy tie, charcoal trousers, and black dress shoes, calm and deadpan with one hand in his trouser pocket. On the right crouches a muscular spiky ash-blonde man in a white tank top, blue jeans, and black boots with raised fists and a feral grin.
 
@@ -449,16 +421,13 @@ Purely diegetic anime combat soundscape: continuous overhead water spray hiss, r
 ---
 
 <a id="a07"></a>
-## A07 · 珠宝铜盔少女街头舞剑：30 秒冷兵器招式连贯演武
+## A07 · Street Swordswoman Form Practice
 
-- **原作者 / 来源**：[@aiIgnatius](https://x.com/aiIgnatius/status/2131774813974696376)
-- **模式与规格**：`30s` · `16:9` · `#剑术动作` `#单人演武` `#写实物理`
-- **原片播放**：[X 原帖视频](https://x.com/aiIgnatius/status/2131774813974696376)
+- **Creator**: [@aiIgnatius](https://x.com/aiIgnatius/status/2131774813974696376) · `30s` · `16:9` · `#Swordplay` · [Watch on X](https://x.com/aiIgnatius/status/2131774813974696376)
 
-[![▶ 点击画面播放带原生音效高清完整原片 (A07)](../../assets/cases/previews/a07_street_sword.webp)](https://video.twimg.com/amplify_video/2131774631900004353/vid/avc1/1440x1440/i6VnpRZd8Hl3kTaZ.mp4?tag=29)
-> 🎬 **原片有声视频流**：[点击直接播放完整高清 MP4](https://video.twimg.com/amplify_video/2131774631900004353/vid/avc1/1440x1440/i6VnpRZd8Hl3kTaZ.mp4?tag=29)
+[![▶ Click to watch full HD video with audio (A07)](../../assets/cases/previews/a07_street_sword.webp)](https://video.twimg.com/amplify_video/2131774631900004353/vid/avc1/1440x1440/i6VnpRZd8Hl3kTaZ.mp4?tag=29)
+> 🎬 **Direct Video Stream**: [Watch Full MP4 with Audio](https://video.twimg.com/amplify_video/2131774631900004353/vid/avc1/1440x1440/i6VnpRZd8Hl3kTaZ.mp4?tag=29)
 
-### 完整可复制 Prompt
 ```text
 Kling 4.5 Preview Prompt Share:
 
@@ -468,13 +437,10 @@ Cinematic 30-second sequence of a woman practising her sword skills in the middl
 ---
 
 <a id="a08"></a>
-## A08 · 城市天台文戏转高能超能力对战
+## A08 · City Rooftop Dialogue into Superpower Clash
 
-- **原作者 / 来源**：[@jerrod_lew](https://x.com/jerrod_lew/status/2131492523864683001)
-- **模式与规格**：`Image-to-Video (单首帧)` · `33s` · `#文戏转打戏` `#超能力对轰`
-- **原片播放**：[X 原帖视频](https://x.com/jerrod_lew/status/2131492523864683001)
+- **Creator**: [@jerrod_lew](https://x.com/jerrod_lew/status/2131492523864683001) · `33s` · `Image-to-Video` · [Watch on X](https://x.com/jerrod_lew/status/2131492523864683001)
 
-### 完整可复制 Prompt
 ```text
 Image used is here, prompt:
 
@@ -485,21 +451,19 @@ The fight is desperate, she is losing, she sees s flash of blue energy as her fr
 ---
 
 <a id="a09-a17"></a>
-## A09–A17 · 漫画分格转 2D 剧场版打戏：首尾帧双节拍实验集（9 条）
+## A09–A17 · Manga Panel to 2D Theatrical Fight: Dual-Pacing Benchmark (9 Prompts)
 
-- **来源**：The Workflow Lab (`Turn a manga panel into an anime fight with Kling 4.5`)
-- **核心看点**：用完全相同的 4 对首尾帧，分别对比 **剧场版凌厉打戏写法** 与 **`PACING: unhurried` TV 番剧舒缓节奏写法**，外加 1 条炸坑后的单首帧一镜到底追击。
-- **配套漫画生图与上色前置提示词**：见 [`05-keyframe-imagegen`](../05-keyframe-imagegen/README.md)。
+- **Source**: The Workflow Lab — compares fast theatrical phrasing against `PACING: unhurried` TV-anime timing across 4 Start+End keyframe pairs, plus 1 unbroken single-take street follow-up. (Companion manga & colourisation prompts: [`05-keyframe-imagegen`](../05-keyframe-imagegen/README.md)).
 
-| 场次 | 首尾帧跨度 | 图卡预览 | 原片 MP4 直链 |
+| Scene | Keyframe Span | Visual Card | MP4 Output |
 | :--- | :--- | :--- | :--- |
-| **Scene 1 (A09 / A10)** | 室内对峙 → 破窗单人坠向城市 | ![Scene 1](../../assets/cases/workflow_01_window_fall.webp) | [观看 K05 原片](https://theworkflowlab.ai/downloads/tutorials/tut-143/kling45-K05.mp4) |
-| **Scene 2 (A11 / A12)** | 从天而降蓄力 → 巨剑劈塌大楼 | ![Scene 2](../../assets/cases/workflow_02_sky_collapse.webp) | [观看 K06 原片](https://theworkflowlab.ai/downloads/tutorials/tut-143/kling45-K06.mp4) |
-| **Scene 3 (A13 / A14)** | 街口地面起火 → 表情停留与楼上炸开 | ![Scene 3](../../assets/cases/workflow_03_street_counter.webp) | [观看 K07 原片](https://theworkflowlab.ai/downloads/tutorials/tut-143/kling45-K07.mp4) |
-| **Scene 4 (A15 / A16)** | 楼顶火焰蓄势 → 贯穿楼层砸出街面冲击坑 | ![Scene 4](../../assets/cases/workflow_04_rooftop_crater.webp) | [观看 K08 原片](https://theworkflowlab.ai/downloads/tutorials/tut-143/kling45-K08.mp4) |
-| **Scene 5 (A17)** | 街面冒烟冲击坑 → 单首帧一镜到底追击 | ![Scene 5](../../assets/cases/workflow_05_crater_singletake.webp) | 单首帧连续长镜头扩展 |
+| **Scene 1 (A09 / A10)** | Indoor standoff → Window crash into city skyline | ![S1](../../assets/cases/workflow_01_window_fall.webp) | [Watch K05 MP4](https://theworkflowlab.ai/downloads/tutorials/tut-143/kling45-K05.mp4) |
+| **Scene 2 (A11 / A12)** | Airborne dive → Skyscraper collapse | ![S2](../../assets/cases/workflow_02_sky_collapse.webp) | [Watch K06 MP4](https://theworkflowlab.ai/downloads/tutorials/tut-143/kling45-K06.mp4) |
+| **Scene 3 (A13 / A14)** | Street fire impact → Upper-floor counter explosion | ![S3](../../assets/cases/workflow_03_street_counter.webp) | [Watch K07 MP4](https://theworkflowlab.ai/downloads/tutorials/tut-143/kling45-K07.mp4) |
+| **Scene 4 (A15 / A16)** | Rooftop flame charge → Street impact crater | ![S4](../../assets/cases/workflow_04_rooftop_crater.webp) | [Watch K08 MP4](https://theworkflowlab.ai/downloads/tutorials/tut-143/kling45-K08.mp4) |
+| **Scene 5 (A17)** | Smoking street crater → Single-first-frame continuous take | ![S5](../../assets/cases/workflow_05_crater_singletake.webp) | Single-Take Extension |
 
-### A09 · 首尾双帧 · 剧场版冲击版 (Start+End · Theatrical Action)
+### A09 · Start+End Keyframes · Theatrical Action Pacing
 ```text
 The first frame and the last frame are given: start exactly on the first frame and end exactly on the last frame. Stylized hand-drawn 2D anime film, theatrical feature quality, keep EXACTLY the linework, colours and cel shading of the first frame. Rough, powerful sakuga: smear frames, speed lines, a black-and-white manga impact frame on the knuckle crack, camera shake, embers. RAIGA: black short topknot with red streaks and shaved sides, a lava-cracked scar on his left cheek, a long black gang coat with gold flames worn open, a white bandage chest wrap, red baggy pants, black boots. Bright midday sun, a wrecked anime city street. He speaks rough gangster Japanese and finishes every word clearly. Every shot uses a DIFFERENT angle and size; only ONE face close-up in the whole take.
 [0.0-0.4s | extreme close-up of his mouth, crash zoom in] he snarls 「あぁ？」
@@ -510,7 +474,7 @@ The first frame and the last frame are given: start exactly on the first frame a
 SOUND: whooshes on the camera moves, crunching footsteps, one knuckle crack with an impact hit, fire roar, his rough voice, a fire aura blast. Native sound only. No music. No text, no subtitles, no logos, no watermark.
 ```
 
-### A10 · 首尾双帧 · 番剧舒缓节拍版 (Start+End · Unhurried TV Pacing)
+### A10 · Start+End Keyframes · Unhurried TV Anime Pacing
 ```text
 The first frame and the last frame are given: start exactly on the first frame and end exactly on the last frame. PACING: unhurried like a TV anime episode, every beat plays out fully and lands, hold half a second on each reaction, only the shots listed below, no extra cuts. A REAL photographed man standing in a hand-drawn anime street (keep this mix exactly as in the first frame: he is real, the world is drawn). THE MAN: the real, photographed man of the first frame (keep his face exactly), cream ribbed knit polo, light-wash wide jeans. 
 [0.0-2.2s | low hero angle at knee height, slow half orbit, sun flare behind his head] he stands calm, hands in pockets, a cool half-smile, and says in a calm, confident English voice: "Relax. I'm just here to fit in."
@@ -521,7 +485,7 @@ The first frame and the last frame are given: start exactly on the first frame a
 SOUND: wind, his line, a rising electric whine as the light rises, a deep impact on the manga frame, an energy explosion, lightning crackle. Native sound only. No music. No text, no subtitles, no logos, no watermark.
 ```
 
-### A11 · 首尾双帧 · 剧场版冲击版 (Start+End · Theatrical Action)
+### A11 · Start+End Keyframes · Theatrical Action Pacing
 ```text
 The first frame and the last frame are given: start exactly on the first frame and end exactly on the last frame. Stylized hand-drawn 2D anime film, theatrical feature quality, keep EXACTLY the linework, colours and cel shading of the first frame. THE HERO: young man, messy black hair, dark eyes, small silver cross earrings, cream ribbed knit long-sleeve polo, light-wash wide jeans, lime-green aura. RAIGA: black topknot with red streaks, lava-cracked scar, long black gang coat with gold flames, white chest wrap, red baggy pants. Bright midday, a wrecked anime street; the two stand at opposite ends, far apart.
 HAND ANATOMY (very important): only ONE hand in the sign, his RIGHT hand, exactly FIVE fingers: the index finger and the middle finger are raised and crossed once (middle finger over index finger, like a 'fingers crossed' sign), the ring finger and little finger are folded down into the palm, the thumb rests over the folded fingers. Clean, correct anatomy in every frame, no extra fingers, no second hand, no melting fingers.
@@ -533,7 +497,7 @@ HAND ANATOMY (very important): only ONE hand in the sign, his RIGHT hand, exactl
 SOUND: low drone, a soft breath, his whispered words, a crystal chime on the eye, a comedy pause on the leg snap, a whoosh on the whip pan. Native sound only. No music. No text, no subtitles, no logos, no watermark.
 ```
 
-### A12 · 首尾双帧 · 番剧舒缓节拍版 (Start+End · Unhurried TV Pacing)
+### A12 · Start+End Keyframes · Unhurried TV Anime Pacing
 ```text
 The first frame and the last frame are given: start exactly on the first frame and end exactly on the last frame. PACING: unhurried like a TV anime episode, every beat plays out fully and lands, hold half a second on each reaction, only the shots listed below, no extra cuts. Stylized hand-drawn 2D anime film, theatrical feature quality, keep EXACTLY the linework, colours and cel shading of the first frame. Rough, powerful sakuga: smear frames and motion blur on every fast move, afterimages, thick speed lines, black-and-white manga impact frames on every hit, camera shake, shockwaves, debris. Characters keep the same faces and outfits as in the first frame in every shot. THE HERO: young man, messy black hair, dark eyes, small silver cross earrings, cream ribbed knit long-sleeve polo, light-wash wide jeans, grey sneakers, lime-green lightning aura. RAIGA: black short topknot with red streaks and shaved sides, a lava-cracked scar on his left cheek, a long black gang coat with gold flames worn open, a white bandage chest wrap, red baggy pants, black boots, fire powers. A domain expansion. Colours lime green and black. Fast cutting, the camera never still. Anime characters speak JAPANESE like a Japanese anime and finish every word clearly. 
 [0.0-0.5s | almost locked medium shot] the world is pure white; the hero stands in the centre, knees crossed, fingers in the sign, and black ink EXPLODES outward from behind him across the white frame.
@@ -548,7 +512,7 @@ The first frame and the last frame are given: start exactly on the first frame a
 SOUND: an ink-burst whoosh, rushing wind, glass shimmer, Raiga's scream, the hero's calm Japanese line, a deep boom on the flash, then near silence. Native sound only. No music. No text, no subtitles, no logos, no watermark.
 ```
 
-### A13 · 首尾双帧 · 剧场版冲击版 (Start+End · Theatrical Action)
+### A13 · Start+End Keyframes · Theatrical Action Pacing
 ```text
 The first frame and the last frame are given: start exactly on the first frame and end exactly on the last frame. Stylized hand-drawn 2D anime film, theatrical feature quality, keep EXACTLY the linework, colours and cel shading of the first frame. Energetic shonen anime action: smear frames, afterimages, thick speed lines, black-and-white manga impact frames, glass shards and sparks. CHARACTER LOCK (both characters look exactly as in the first frame in every frame, no design changes): THE HERO: young man, short messy BLACK hair, cream ribbed knit polo, light-wash wide jeans, lime-green lightning aura. RAIGA: SHORT black hair tied in a small topknot with red streaks and shaved sides (never long hair), a cracked scar on his left cheek, a long BLACK gang coat with gold flame embroidery worn open, a white bandage wrap on his chest, RED baggy pants, black boots, fire glowing on his fists. Setting: a black void full of floating glowing glass frames. The hero on the LEFT, Raiga on the RIGHT; everything moves LEFT to RIGHT.
 [0.0-0.5s | wide side view] Raiga rushes in from the right, fire fist raised.
@@ -560,7 +524,7 @@ The first frame and the last frame are given: start exactly on the first frame a
 SOUND: fire whoosh, a flash-step zip, an electric charge, a big punch impact, a huge glass burst, rushing wind. Native sound only. No music. No text, no subtitles, no logos, no watermark.
 ```
 
-### A14 · 首尾双帧 · 番剧舒缓节拍版 (Start+End · Unhurried TV Pacing)
+### A14 · Start+End Keyframes · Unhurried TV Anime Pacing
 ```text
 The first frame and the last frame are given: start exactly on the first frame and end exactly on the last frame. PACING: unhurried like a TV anime episode, every beat plays out fully and lands, hold half a second on each reaction, only the shots listed below, no extra cuts. Stylized hand-drawn 2D anime film, theatrical feature quality, keep EXACTLY the linework, colours and cel shading of the first frame. Rough, powerful sakuga: smear frames and motion blur on every fast move, afterimages, thick speed lines, black-and-white manga impact frames on every hit, camera shake, shockwaves, debris. Characters keep the same faces and outfits as in the first frame in every shot. THE HERO: young man, messy black hair, dark eyes, small silver cross earrings, cream ribbed knit long-sleeve polo, light-wash wide jeans, grey sneakers, lime-green lightning aura. RAIGA: black short topknot with red streaks and shaved sides, a lava-cracked scar on his left cheek, a long black gang coat with gold flames worn open, a white bandage chest wrap, red baggy pants, black boots, fire powers. A bright daytime anime city street. Anime characters speak JAPANESE like a Japanese anime and finish every word clearly. 
 [0.0-0.6s | wide, low, shake] Raiga falls out of the sky and slams into the street: a fiery crater, cars flipping.
@@ -573,7 +537,7 @@ The first frame and the last frame are given: start exactly on the first frame a
 SOUND: a falling whoosh, crater explosion, Raiga's shout, explosions, the hero's clear Japanese line, a speed whoosh, a massive impact, a bus crash, a building collapse rumble. Native sound only. No music. No text, no subtitles, no logos, no watermark.
 ```
 
-### A15 · 首尾双帧 · 番剧舒缓节拍版 (Start+End · Unhurried TV Pacing)
+### A15 · Start+End Keyframes · Unhurried TV Anime Pacing
 ```text
 The first frame and the last frame are given: start exactly on the first frame and end exactly on the last frame. PACING: unhurried like a TV anime episode, every beat plays out fully and lands, hold half a second on each reaction, only the shots listed below, no extra cuts. Stylized hand-drawn 2D anime film, theatrical feature quality, keep EXACTLY the linework, colours and cel shading of the first frame. Rough, powerful sakuga: smear frames and motion blur on every fast move, afterimages, thick speed lines, black-and-white manga impact frames on every hit, camera shake, shockwaves, debris. Characters keep the same faces and outfits as in the first frame in every shot. THE HERO: young man, messy black hair, dark eyes, small silver cross earrings, cream ribbed knit long-sleeve polo, light-wash wide jeans, grey sneakers, lime-green lightning aura. RAIGA: black short topknot with red streaks and shaved sides, a lava-cracked scar on his left cheek, a long black gang coat with gold flames worn open, a white bandage chest wrap, red baggy pants, black boots, fire powers. A bright daytime anime city street. The hero speaks calmly and clearly, never rushing. Anime characters speak JAPANESE like a Japanese anime and finish every word clearly. 
 [0.0-0.4s | low angle] Raiga bursts out of a collapsed building in a pillar of fire and raises both arms.
@@ -586,7 +550,7 @@ The first frame and the last frame are given: start exactly on the first frame a
 SOUND: fire pillar roar, meteor whistles, explosions, flash-step zips, the hero's clear Japanese lines, Raiga's roar, a heavy catch impact, a huge explosion and a shattering tower. Native sound only. No music. No text, no subtitles, no logos, no watermark.
 ```
 
-### A16 · 首尾双帧 · 剧场版冲击版 (Start+End · Theatrical Action)
+### A16 · Start+End Keyframes · Theatrical Action Pacing
 ```text
 The first frame and the last frame are given: start exactly on the first frame and end exactly on the last frame. Stylized hand-drawn 2D anime film, theatrical feature quality, keep EXACTLY the linework, colours and cel shading of the first frame. Rough, powerful sakuga: smear frames and motion blur, afterimages, thick speed lines, black-and-white manga impact frames on every hit, camera shake, shockwaves, debris. SCALE: both characters are normal HUMAN size at all times, never giant; buildings, floors and cars stay much bigger than them. THE HERO: young man, messy black hair, cream ribbed knit long-sleeve polo, light-wash wide jeans, lime-green lightning aura. RAIGA: black topknot with red streaks, lava-cracked scar, long black gang coat with gold flames, white bandage chest wrap, red baggy pants, black boots, fire powers. Bright daytime anime city: a tall office building beside a wide road. The hero speaks JAPANESE like a Japanese anime. The hero is NOT in the first shot: he arrives from the sky.
 [0.0-0.7s | medium-wide on the rooftop, as the first frame] Raiga, alone, roars and the column of fire around him flares higher.
@@ -601,7 +565,7 @@ The first frame and the last frame are given: start exactly on the first frame a
 SOUND: fire roar, electric charge, a dive whoosh, his Japanese lines, a massive impact with sub bass, a crash on every floor, a wall blowing out, a road explosion and a long rumble. Native sound only. No music. No text, no subtitles, no logos, no watermark.
 ```
 
-### A17 · 单首帧一镜到底 (Single First Frame · One Continuous Take)
+### A17 · Single First Frame · One Continuous Take
 ```text
 Start exactly on the first frame. ONE continuous take in ONE location: the same hand-drawn anime street with the smoking crater from the first frame for the whole video. The background, the buildings and the light never change. Stylized hand-drawn 2D anime film, theatrical feature quality, keep EXACTLY the linework, colours and cel shading of the first frame. THE HERO: young man, short messy black hair, dark eyes, small silver cross earrings, cream ribbed knit long-sleeve polo, light-wash wide jeans, grey sneakers, lime-green aura. He stays this same hand-drawn anime character the whole time and never turns into a real person. RAIGA: black topknot with red streaks, lava-cracked scar, long black gang coat with gold flames, white bandage chest wrap, red baggy pants. Both speak JAPANESE like a Japanese anime and finish every word clearly. Fast, snappy pace with no pauses.
 [0.0-1.2s | close on Raiga lying on his back in the smoking crater] beaten, he mutters in rough Japanese: 「…バケモンかよ。」
@@ -616,19 +580,14 @@ SOUND: settling debris and crackling fire, Raiga's tired mutter, a landing thud,
 ---
 
 <a id="a18"></a>
-## A18 · 《蚊子终极突袭战》：45 秒 32 分镜日本剧场版纯 2D 手绘微观史诗打戏
+## A18 · "Ultimate Mosquito Raid": 45s 32-Cut Theatrical 2D Hand-Drawn Micro-Epic
 
-- **原作者 / 来源**：[@nima2qisi2](https://x.com/nima2qisi2/status/2133049296740307118)
-- **模式与规格**：`Image-to-Video (单首帧)` · `45s` · `32 Cuts` · `#极限2D手绘` `#原画铅笔草稿冲击帧` `#一拍三转一拍一`
-- **原片播放**：[X 原帖视频](https://x.com/nima2qisi2/status/2133049296740307118)
+- **Creator**: [@nima2qisi2](https://x.com/nima2qisi2/status/2133049296740307118) · `Single First Frame` · `45s` · `32 Cuts` · `#Haikei-Douga` `#Genga-Pencil-Impact-Frames`
+- **Why It Works**: Explicitly invokes Japanese theatrical sakuga craft tokens—rotating hand-painted backgrounds (`Haikei Douga`), warm colored light-side ink lines (`Iro-trace`), `on-threes → on-twos → on-ones` framerate modulation, and 2-frame red/blue construction-pencil `genga` flashes during impact.
 
-[![▶ 点击画面播放带原生音效高清完整原片 (A18)](../../assets/cases/previews/a18_mosquito_32cuts.webp)](https://www.waytoagi.com/p/model-cases-vid-06/kling45-preview/3106-0d786f14.mp4)
-> 🎬 **原片有声视频流**：[点击直接播放完整高清 MP4](https://www.waytoagi.com/p/model-cases-vid-06/kling45-preview/3106-0d786f14.mp4)
+[![▶ Click to watch full HD video with audio (A18)](../../assets/cases/previews/a18_mosquito_32cuts.webp)](https://www.waytoagi.com/p/model-cases-vid-06/kling45-preview/3106-0d786f14.mp4)
+> 🎬 **Direct Video Stream**: [Watch Full MP4 with Audio](https://www.waytoagi.com/p/model-cases-vid-06/kling45-preview/3106-0d786f14.mp4)
 
-### 导演拆解
-- 罕见的专业作画术语百科级长提示词：显式调用全手绘背景旋转动画（`Haikei Douga`）、受光侧暖金彩色描线（`Iro-trace`）、二次元摄影柔光漫射（`Anime Satsuei para-glow`），并设计了“一拍三蓄势 → 一拍二闪避 → 一拍一绝杀”帧率变速以及“2 帧带红蓝辅助线的原画铅笔草稿 + 黑白反转 + 霓虹纯色”三合一冲击帧。
-
-### 完整可复制 Prompt（5,907 字未删改原稿）
 ```text
 Kling 4.5 创作
 严格以提供的图片作为视频第一帧以及唯一角色造型、美术画风、光影色彩、线条质感与场景参考。创作一段45秒、32个分镜的高预算日本剧场版纯2D手绘动漫微观史诗喜剧动画短片——《蚊子终极突袭战》。
@@ -706,19 +665,13 @@ Kling 4.5 创作
 ---
 
 <a id="a19"></a>
-## A19 · 荒漠大峡谷四幕 2D 热血忍战：单首帧一敌数十与火海对撞水墙
+## A19 · 4-Act Desert Canyon 2D Ninja War: 1-vs-Dozens Taijutsu & Fire-vs-Water Wall
 
-- **原作者 / 来源**：[@liyue_ai](https://x.com/liyue_ai/status/2133215301949141249)
-- **模式与规格**：`Image-to-Video (单首帧)` · `45s` · `16:9` · `1080p` · `#四幕忍战` `#体术无双` `#忍术对轰`
-- **原片播放**：[X 原帖视频](https://x.com/liyue_ai/status/2133215301949141249)
+- **Creator**: [@liyue_ai](https://x.com/liyue_ai/status/2133215301949141249) · `Single First Frame` · `45s` · `1080p` · `#4-Act-Sakuga` `#Elemental-Clash`
 
-[![▶ 点击画面播放带原生音效高清完整原片 (A19)](../../assets/cases/previews/a19_desert_ninja_war.webp)](https://www.waytoagi.com/p/model-cases-vid-01/kling45-preview/82-ad865b6f.mp4)
-> 🎬 **原片有声视频流**：[点击直接播放完整高清 MP4](https://www.waytoagi.com/p/model-cases-vid-01/kling45-preview/82-ad865b6f.mp4)
+[![▶ Click to watch full HD video with audio (A19)](../../assets/cases/previews/a19_desert_ninja_war.webp)](https://www.waytoagi.com/p/model-cases-vid-01/kling45-preview/82-ad865b6f.mp4)
+> 🎬 **Direct Video Stream**: [Watch Full MP4 with Audio](https://www.waytoagi.com/p/model-cases-vid-01/kling45-preview/82-ad865b6f.mp4)
 
-### 导演拆解
-- **规避版权名称技巧**：不出现任何已知动漫角色专有名词，纯靠 `@图片1` 锚定造型，用 `0-11s 孤身冲阵体术` → `11-23s 0.8s极速结印火海撞水墙` → `23-35s 破雾围攻` → `35-45s 幽蓝巨影压场` 四幕结构撑满 45 秒。
-
-### 完整可复制 Prompt
 ```text
 Kling 4.5 Preview目前还不支持全能参考，但是支持首帧参考。  
 
@@ -757,16 +710,13 @@ Kling 4.5 Preview目前还不支持全能参考，但是支持首帧参考。
 ---
 
 <a id="a20"></a>
-## A20 · 好莱坞废墟城市科幻动力装甲猎兽大战
+## A20 · 45s Hollywood Destroyed-City Cobalt Exo-Armor vs. Hunting Beasts
 
-- **原作者 / 来源**：[@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2132544359795146935)
-- **模式与规格**：`Dual-Image Reference` · `45s` · `16:9` · `#好莱坞科幻` `#动力机甲` `#怪兽群战`
-- **原片播放**：[X 原帖](https://x.com/Goodmanprotocol/status/2132544359795146935) ｜ [直连原片 MP4](https://video.twimg.com/amplify_video/2132544195156201473/vid/avc1/1888x1072/Zrd_dXote9BqNonJ.mp4?tag=29)
+- **Creator**: [@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2132544359795146935) · `45s` · [X Post](https://x.com/Goodmanprotocol/status/2132544359795146935) | [Direct MP4 Preview](https://video.twimg.com/amplify_video/2132544195156201473/vid/avc1/1888x1072/Zrd_dXote9BqNonJ.mp4?tag=29)
 
-[![▶ 点击画面播放带原生音效高清完整原片 (A20)](../../assets/cases/previews/a20_scifi_exo_armor.webp)](https://video.twimg.com/amplify_video/2132544195156201473/vid/avc1/1888x1072/Zrd_dXote9BqNonJ.mp4?tag=29)
-> 🎬 **原片有声视频流**：[点击直接播放完整高清 MP4](https://video.twimg.com/amplify_video/2132544195156201473/vid/avc1/1888x1072/Zrd_dXote9BqNonJ.mp4?tag=29)
+[![▶ Click to watch full HD video with audio (A20)](../../assets/cases/previews/a20_scifi_exo_armor.webp)](https://video.twimg.com/amplify_video/2132544195156201473/vid/avc1/1888x1072/Zrd_dXote9BqNonJ.mp4?tag=29)
+> 🎬 **Direct Video Stream**: [Watch Full MP4 with Audio](https://video.twimg.com/amplify_video/2132544195156201473/vid/avc1/1888x1072/Zrd_dXote9BqNonJ.mp4?tag=29)
 
-### 完整可复制 Prompt
 ```text
 Testing the power of Kling 4.5 Preview - pushing cinematic AI video generation to the next level. 🚀
 
@@ -798,13 +748,10 @@ AUDIO: Epic sci-fi orchestral music, mechanical locking sounds, hydraulic moveme
 ---
 
 <a id="a21"></a>
-## A21 · 单首帧“2 秒 1 行”高密度动漫战：巨型乌贼喷墨转纯黑反白轮廓
+## A21 · "One Line Every 2 Seconds" 45s Giant Squid Ink-Blackout Anime Battle
 
-- **原作者 / 来源**：[@akiyoshisan](https://x.com/akiyoshisan/status/2132401960242516136)
-- **模式与规格**：`Image-to-Video (仅单张首帧)` · `45s` · `480p Draft` · `#每2秒1切` `#黑白反色喷墨`
-- **原片播放**：[X 原帖](https://x.com/akiyoshisan/status/2132401960242516136) ｜ [直连原片 MP4](https://video.twimg.com/amplify_video/2132401263988158464/vid/avc1/848x480/0UFlHqz7el3Mvkbl.mp4?tag=29)
+- **Creator**: [@akiyoshisan](https://x.com/akiyoshisan/status/2132401960242516136) · `Single First Frame` · `45s` · [X Post](https://x.com/akiyoshisan/status/2132401960242516136) | [Direct MP4 Preview](https://video.twimg.com/amplify_video/2132401263988158464/vid/avc1/848x480/0UFlHqz7el3Mvkbl.mp4?tag=29)
 
-### 完整原帖复盘与提示词摘录
 ```text
 Kling 4.5 Preview 画像1枚だけスタートフレームに入れただけ。1080pはエラーになり生成速度が遅いため480pで試しました。
 
@@ -834,11 +781,9 @@ One continuous 45-second hyper-kinetic battle: a new shot every 2 seconds, the c
 ---
 
 <a id="a22"></a>
-## A22 · 暴雨废车场重型工业机甲 & 京都青瓦剑客零 3D 漂移模板
+## A22 · Heavy Rain Scrapyard Mecha & Kyoto Rooftop Zero-3D-Drift Templates
 
-- **来源**：Runware & APIModels Kling 4.5 Official Engineering Guides
-
-### 模板 A：重型工业机甲重量感与液压物理（10s · `16:9`）
+### Template A: Heavy Industrial Mecha Weight & Hydraulics (`10s` · Runware Benchmark)
 ```text
 Cinematic sci-fi epic, 16:9 widescreen, heavy mechanical realism. No text, no subtitles.
 0–4 s: Low-angle medium shot of a massive, weathered industrial mecha robot standing motionless in a muddy industrial scrapyard under heavy rain, water streaming off scratched chrome and rusted armor plates.
@@ -846,7 +791,7 @@ Cinematic sci-fi epic, 16:9 widescreen, heavy mechanical realism. No text, no su
 Audio: Heavy hydraulic servo hisses, metallic scraping, rain hitting steel, and low mechanical bass rumbles. No background music.
 ```
 
-### 模板 B：京都雨夜青瓦剑客三节拍零 3D 漂移公式（10s · `16:9`）
+### Template B: Kyoto Rainy Tiles Zero-3D-Drift 3-Beat Sakuga (`10s` · APIModels Benchmark)
 ```text
 [2D hand-drawn Japanese theatrical anime sakuga, cel shading, crisp ink lineart, zero 3D CGI, no text, no subtitles]
 [00:00-00:03 Beat 1 Anticipation] Character stays screen-left on rain-slick Kyoto tiles, low crouch, hand tightening on hilt, water droplets trembling on blade guard.

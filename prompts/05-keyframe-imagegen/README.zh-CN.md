@@ -1,27 +1,27 @@
-> 🌐 **Language**: [简体中文](./README.md) | **English (Current)** · [⬅ Back to Home](../../README.en.md)
+> 🌐 **语言切换**: [English](./README.md) | **简体中文 (当前)** · [⬅ 返回首页](../../README.zh-CN.md)
 
-# 05 · Companion Keyframe, Logo-Cleanup & Storyboard Image Prompts
+# 05 · 首尾帧、改图与九宫格分镜前置生图提示词 (Keyframe & Storyboard Prompts)
 
-A strong first frame determines 70% of Kling 4.5's output ceiling. This gallery archives **28** production-tested image generation and editing prompts (**Nano Banana 3** & **Seedream 5.5**) covering start/end pairs, 6-fighter spatial staging, non-destructive car-badge removal, 3×3 storyboard grids, 2D-to-3D xianxia re-rendering, and B&W manga-to-colour keyframes.
+好首帧决定 Kling 4.5 成片上限的 70%。本目录完整收录 **28 条**配套社区实测视频的前置图像生成与编辑提示词（涵盖 **Nano Banana 3** 与 **Seedream 5.5**），包含：**首尾帧成对设计、6 人同框调度图、无损去车标改图、3×3 九宫格故事板、2D 转 3D 仙侠重绘、以及黑白三格条漫转全彩剧场版首帧**。
 
 ---
 
-## Part 1 · Nano Banana 3 Keyframes, Edits & 3×3 Storyboards (AI追光 · 17 Prompts)
+## 一、Nano Banana 3 电影首尾帧与改图实战集（AI 追光 · 17 条）
 
-![Storyboard Grid 1](../../assets/cases/zhui_grid_storyboard_1.webp)
-![Storyboard Grid 2](../../assets/cases/zhui_grid_storyboard_2.webp)
+![九宫格故事板示例1](../../assets/cases/zhui_grid_storyboard_1.webp)
+![九宫格故事板示例2](../../assets/cases/zhui_grid_storyboard_2.webp)
 
-### IMG-01 · `trailer_start.webp`
+### IMG-01 · 片头预告 2 张 · 首帧和尾帧，A、B 两版共用（`trailer_start.webp`）
 ```text
 Cinematic film still, 21:9 ultra-wide, photoreal. A vast dark empty film soundstage at night, black floor with faint reflections, haze in the air. A single hard spotlight from above makes a pool of light in the centre. In the light, a glowing open screenplay book floats in mid-air, its pages made of golden light particles, exactly the same book design as in the reference image. Next to it stands the same vintage film camera on a wooden tripod as in the reference image, its lens cap just beginning to open, its red record light still off. Golden dust particles drift slowly in the beam. Mysterious, quiet, the calm before a trailer explodes. Deep navy and black tones with warm gold light. No people, no text, no logos, no watermark.
 ```
 
-### IMG-02 · `trailer_end.webp`
+### IMG-02 · 片头预告 2 张 · 首帧和尾帧，A、B 两版共用（`trailer_end.webp`）
 ```text
 Epic cinematic movie trailer poster frame, 21:9 ultra-wide, a frozen climactic moment where different film styles collide in one image. Composition: a pyramid of heroes facing the camera. At the top centre, a glowing open screenplay book floating in the air, its pages made of golden light particles, beside a vintage film camera on a tripod with its red record light glowing. Left side: a photoreal wasteland gunslinger woman in a dusty long coat aiming a revolver, next to a black-and-white ink-wash swordsman in a flowing robe holding his sword horizontally, painted with brush strokes and ink splashes. Right side: a 3D CG fire phoenix and a crystal ice dragon crossing in the sky above, and below them an anime-style neon idol singer in a sparkly stage outfit striking a final pose with one hand up. Front centre: a photoreal clumsy spy in a slightly too-small tuxedo with a crooked bow tie, holding a half-eaten sandwich, mouth open in surprise. The image transitions from photoreal on the left through ink-wash and anime to 3D CG on the right, with each character rendered in its own style; the style borders are cut by sharp diagonal split-screen lines and cracks of white light. Behind them a huge golden backlight burst; coloured powder, fire sparks, ice crystals and ink droplets frozen in mid-air around them, like the instant after an impact frame. In the upper third, big bold metallic 3D chrome-and-gold title lettering with sharp bevels and a light glint, reading exactly: GPT-6.3 ASTRA × KLING 4.5. Below it in smaller clean white letters: 会发生什么？ Deep dark navy and black background, high contrast, volumetric light, dramatic and cinematic. Hands with five fingers. No other text, no logos, no watermark.
 ```
 
-### IMG-03 · `rust_v1.webp`
+### IMG-03 · 锈火镇 2 张 · 第二张在第一张上重画得更有冲击力（`rust_v1.webp`）
 ```text
 Single frame from a modern hand-drawn 2D TV anime, 16:9. Clean confident line art, two-tone cel shading, painted background with real depth, dramatic action composition.
 
@@ -38,7 +38,7 @@ COLOURS: rust orange, sand yellow, deep brown, bleached sky, with small neon-red
 No text, no letters, no signs with words, no logos, no watermark. Clean hands with five fingers. Not 3D, not photoreal.
 ```
 
-### IMG-04 · `rust_v2.webp`
+### IMG-04 · 锈火镇 2 张 · 第二张在第一张上重画得更有冲击力（`rust_v2.webp`）
 ```text
 Redraw this exact scene and the same two characters as a stronger anime action frame, modern hand-drawn 2D TV anime, 16:9. Clean confident line art, two-tone cel shading, painted background with real depth, saturated colours.
 
@@ -53,7 +53,7 @@ CHANGES:
 No text, no letters, no logos, no watermark. Clean hands with five fingers. Not 3D, not photoreal.
 ```
 
-### IMG-05 · `inn_start.webp`
+### IMG-05 · 客栈大乱斗 1 张 · 一张图放六个角色（`inn_start.webp`）
 ```text
 Key frame from a premium hand-drawn 2D Chinese wuxia action anime film, 21:9 widescreen. Clean forceful line art, rich cel shading with painted soft gradients, warm painted background with deep perspective, cinematic lighting.
 
@@ -70,7 +70,7 @@ COMPOSITION: wide low-angle shot from the floor at table height, ultra-wide lens
 No text, no characters on signs or lanterns, no calligraphy, no logos, no watermark. Clean hands with five fingers. Not 3D, not photoreal.
 ```
 
-### IMG-06 · `gag_test.webp`
+### IMG-06 · 午夜快递 4 张 · 颜艺测试、去车标、九宫格故事板（`gag_test.webp`）
 ```text
 Key frame from a Japanese TV anime comedy, 21:9 widescreen, in the classic exaggerated GAG style: clean anime line art and bright cel shading, but the characters' faces are wildly distorted for comedy at the moment of impact. Huge comic energy, vivid saturated colours.
 
@@ -85,12 +85,12 @@ COMEDY GRAPHICS: radiating speed lines from the crash, a big cartoon impact star
 No text, no letters, no sound-effect lettering, no logos, no watermark. Clean hands with five fingers.
 ```
 
-### IMG-07 · `gag_start.webp`
+### IMG-07 · 午夜快递 4 张 · 颜艺测试、去车标、九宫格故事板（`gag_start.webp`）
 ```text
 Edit image 1: keep absolutely everything the same. Only remove the car emblem/badge on the front grille of the black car, leaving a plain smooth black grille with no logo or badge of any kind. No text, no logos anywhere.
 ```
 
-### IMG-08 · `grid_num.webp`
+### IMG-08 · 午夜快递 4 张 · 颜艺测试、去车标、九宫格故事板（`grid_num.webp`）
 ```text
 A 3x3 storyboard grid sheet, 21:9 overall. Nine equal panels arranged in 3 rows and 3 columns, each panel itself a wide 21:9 cinematic frame, separated by thin clean white gutters, with a white outer margin. In the white margin at the top-left corner OUTSIDE each panel, a small bold black number: 1, 2, 3 in the first row, 4, 5, 6 in the second row, 7, 8, 9 in the third row. The numbers are only in the white gutters, never inside the pictures. No other text anywhere.
 
@@ -111,7 +111,7 @@ PANEL 9: dawn at a quiet harbour, pink and orange sky, AKI sitting on her parked
 No text, no letters, no signs with words, no logos, no watermark inside the panels: all neon signs are abstract shapes and colour blocks. Clean hands with five fingers.
 ```
 
-### IMG-09 · `grid_toon.webp`
+### IMG-09 · 午夜快递 4 张 · 颜艺测试、去车标、九宫格故事板（`grid_toon.webp`）
 ```text
 A 3x3 storyboard grid sheet, 21:9 overall. Nine equal panels in 3 rows and 3 columns, each panel itself a wide 21:9 cinematic frame, separated by thin clean white gutters, with a white outer margin. In the white margin at the top-left corner OUTSIDE each panel, a small bold black number: 1, 2, 3 in the first row, 4, 5, 6 in the second row, 7, 8, 9 in the third row. Numbers only in the white gutters, never inside the pictures. No other text anywhere.
 
@@ -132,7 +132,7 @@ PANEL 9: dawn at a quiet harbour, pink and orange sky, AKI sitting on her parked
 Inside the panels: no text, no letters, no signs with words, no logos, no police lights, no watermark; all neon signs are abstract shapes and colour blocks. Clean hands with five fingers.
 ```
 
-### IMG-10 · `ink_start.webp`
+### IMG-10 · 水墨比剑 1 张（`ink_start.webp`）
 ```text
 Key frame from a hand-painted Chinese ink-wash animation film, 21:9 widescreen. Traditional shuimo painting on rice paper: black ink in many tones from deep black to pale grey wash, expressive dry-brush strokes, wet ink bleeding into the paper, generous white empty space, visible rice-paper fibre texture. The ONLY colours are black and grey ink, plus two small accents of vermilion red.
 
@@ -147,7 +147,7 @@ COMPOSITION: wide shot from a low angle on the ridge, the two figures small but 
 No text, no calligraphy characters, no seals, no signature, no logos, no watermark. Hands with five fingers.
 ```
 
-### IMG-11 · `garage_start.webp`
+### IMG-11 · 修车铺兄弟 1 张 · 写实电影（`garage_start.webp`）
 ```text
 Photoreal cinematic film still, 21:9 anamorphic widescreen, shot on ARRI Alexa 35 with a 40 mm anamorphic lens at T2, shallow depth of field, natural film grain, moody desaturated colour grade with warm practical light against cold blue night.
 
@@ -162,7 +162,7 @@ COMPOSITION: medium-wide two-shot at chest height, the two brothers facing each 
 No text, no readable writing on the document, no logos, no brand marks on the truck or tools, no watermark. Hands with five fingers.
 ```
 
-### IMG-12 · `roof_start.webp`
+### IMG-12 · 屋顶快递 2 张 · 首帧 + 尾帧（`roof_start.webp`）
 ```text
 Photoreal cinematic film still, 21:9 anamorphic widescreen, shot on ARRI Alexa 35 with a 32 mm anamorphic lens, golden hour, natural film grain, rich warm colour grade with teal shadows, horizontal anamorphic lens flare from the low sun.
 
@@ -175,7 +175,7 @@ COMPOSITION: low angle from the rooftop surface behind his right shoulder, he cr
 No text, no readable signs, no logos, no brand marks on clothes or shoes, no watermark. Hands with five fingers. Photoreal, no CG look.
 ```
 
-### IMG-13 · `roof_end.webp`
+### IMG-13 · 屋顶快递 2 张 · 首帧 + 尾帧（`roof_end.webp`）
 ```text
 Photoreal cinematic film still, 21:9 anamorphic widescreen, same film look as image 1: ARRI Alexa 35, golden hour, warm grade with teal shadows, film grain. This is the END of the same story a minute later, on the ROOFTOP GARDEN that was far away in image 1.
 
@@ -188,7 +188,7 @@ COMPOSITION: medium two-shot at 50 mm, eye level with the kneeling boy, the two 
 No text, no readable signs, no logos, no brand marks, no watermark. Hands with five fingers. Real skin, no CG look.
 ```
 
-### IMG-14 · `xx_start.webp`
+### IMG-14 · 玄幻对决 1 张 · 把 2D 原画重绘成 3D 仙侠（`xx_start.webp`）
 ```text
 Completely re-render this scene in a NEW medium: exquisite high-end 3D Chinese xianxia animated feature film CG, sophisticated semi-realistic digital humans, like a frame from an expensive fully ray-traced fantasy movie. Use the reference only for the full-body airborne poses, left/right identities and theme. Replace ALL illustrated outlines and flat color with sculpted forms, real fine material textures and subtle continuous shading. No cel shading. One cinematic 16:9 frame.
 Keep BOTH adults clearly airborne and fully framed from hair to boots, all four feet inside frame with visible mist and valley below them. They occupy 78 percent of frame height, leaning intensely toward each other, faces in three-quarter profile turned enough toward camera to read their eyes. Refined natural East Asian facial anatomy, beautifully modeled cheekbones, faint translucent ears, subtle pore detail and warm skin scattering, individual moist eyelashes, tight brows, wet highlights in irises, fine stray hair clinging to temples. No waxy faces or heavy makeup. 
@@ -196,7 +196,7 @@ Left: handsome adult immortal, long silver hair in a high ponytail cascading int
 REDESIGN magic with delicacy and restraint. A small, gracefully sculpted phoenix of glowing gold filaments and countless translucent ember feathers emerges from his casting palm. Its fine beak touches a thin, clear pale blue crystal ice flower shield suspended in front of her extended palm. Faceted refraction and branching frost spreading within the crystal like frozen lace, a handful of glinting shards suspended in time. Magic confined below their eye line. No overexposure. Quiet slate blue-green atmospheric backdrop, receding misty mountain spires, tiny antique palace roofs on floating islands far below in soft focus. Pearly cool dawn light through a break in the storm, soft frontal fill, golden rim on hair, controlled contrast, selective sharpness on BOTH faces and embroidered fabric. Rich fine cinematic surface detail, elegantly restrained film color, no thick strokes, no game UI, no text, no extra characters, no weapons, no borders.
 ```
 
-### IMG-15 · `neon_v1.webp`
+### IMG-15 · 霓虹舞团 3 张 · 一版比一版更亮（`neon_v1.webp`）
 ```text
 Key frame from a high-budget modern Japanese anime music video, 21:9 cinematic widescreen. Clean sharp line art, glossy two-tone cel shading with rim lights, painted background with deep perspective, vivid neon colours, sakuga-quality character design.
 
@@ -211,7 +211,7 @@ COMPOSITION: low angle from stage-floor level, ultra-wide lens, slight dutch til
 No text, no letters, no logos, no signs with words, no watermark. Clean hands with five fingers. Not 3D, not photoreal.
 ```
 
-### IMG-16 · `neon_v2.webp`
+### IMG-16 · 霓虹舞团 3 张 · 一版比一版更亮（`neon_v2.webp`）
 ```text
 Key frame from a high-budget modern Japanese anime idol concert music video, 21:9 cinematic widescreen. Clean sharp line art, glossy cel shading with strong neon rim lights, painted background with deep perspective, vivid saturated colours, sakuga-quality character design.
 
@@ -226,66 +226,68 @@ COMPOSITION: low angle from the stage-floor level, ultra-wide lens, slight dutch
 No text, no letters, no logos, no signs with words, no watermark. Clean hands with five fingers. Not 3D, not photoreal.
 ```
 
-### IMG-17 · `neon_v3.webp`
+### IMG-17 · 霓虹舞团 3 张 · 一版比一版更亮（`neon_v3.webp`）
 ```text
 Edit image 1: keep the exact same composition, characters, poses, outfits, stage and crowd. Only make the colours much more vivid and saturated, like a bright candy-coloured anime idol concert: hot pink, electric cyan, lemon yellow, violet and lime lasers; the LED floor glowing bright rainbow gradient; stronger glowing neon rim lights on every character; outfits with brighter sparkling colours (Rin's top bright silver with rainbow sparkle, Mai hot pink, Kai magenta and black, Nora electric cyan, Yuzu lemon yellow and white); brighter confetti in many colours; more lens flare and bloom. Less dark navy, more bright colour everywhere. No text, no logos, no watermark.
 ```
 
 ---
 
-## Part 2 · B&W 3-Panel Manga Strip → Full-Colour Anime Keyframes (The Workflow Lab · 11 Prompts)
+## 二、黑白漫画条漫 → 剧场版全彩首尾帧工作流（The Workflow Lab · 11 条）
 
-### IMG-18 · B&W 3-Panel Manga Strip
+以下 11 条提示词展示了如何先生成 **3 格黑白日漫横条原稿（Manga Strip）**，再将其中的指定分格一键转化为 **Kling 4.5 剧场版彩色动画首帧/尾帧**：
+
+### IMG-18 · 黑白日漫三格分镜原稿 (B&W 3-Panel Manga Strip)
 ```text
 A Japanese black-and-white MANGA page strip, landscape, 3 panels side by side separated by clean white gutters, hand-inked by a top shonen manga artist: bold confident brush linework, screentone shading, heavy black fills, dramatic speed lines and focus lines, ink splatter on impacts. Pure black ink on white paper, no colour at all. No speech bubbles, no captions, no sound-effect lettering, no text of any kind, no signature, no watermark. Image 1 is the colour film frame of this scene: copy its composition, camera angle and poses for panel 1. RAIGA (image 2, same design): short topknot with streaks and shaved sides, a cracked scar on his left cheek, a long gang coat with flame embroidery worn open, a bandage chest wrap, baggy pants, boots. Panel 1 (the opening moment of image 1): extreme close-up of Raiga's snarling open mouth, crash-zoom speed lines. Panel 2: his fist cracking its knuckles as it bursts into flame, impact lines. Panel 3: Raiga roaring at the reader, eyes blazing, a fire aura exploding behind him in a wrecked city street.
 ```
 
-### IMG-19 · B&W 3-Panel Manga Strip
+### IMG-19 · 黑白日漫三格分镜原稿 (B&W 3-Panel Manga Strip)
 ```text
 A Japanese black-and-white MANGA page strip, landscape, 3 panels side by side separated by clean white gutters, hand-inked by a top shonen manga artist: bold confident brush linework, screentone shading, heavy black fills, dramatic speed lines and focus lines, ink splatter on impacts. Pure black ink on white paper, no colour at all. No speech bubbles, no captions, no sound-effect lettering, no text of any kind, no signature, no watermark. Image 1 is the colour film frame of this scene: copy its composition, camera angle and poses for panel 1. THE MAN (image 1 and image 4, same face exactly: full cheeks, eyes, eyebrows, nose, lips, messy black hair, small cross earring), ribbed knit polo, wide jeans, drawn as a manga character. Panel 1 (the opening moment of image 1): low hero angle from knee height, the man standing calm in a wrecked anime street, hands in his pockets, a cool half-smile, the sun behind his head. Panel 2: extreme close-up of his eye, the iris flaring with light. Panel 3: a ring of light rising up his body as he transforms, lightning aura lifting his hair, speed lines bursting outward.
 ```
 
-### IMG-20 · B&W 3-Panel Manga Strip
+### IMG-20 · 黑白日漫三格分镜原稿 (B&W 3-Panel Manga Strip)
 ```text
 A Japanese black-and-white MANGA page strip, landscape, 3 panels side by side separated by clean white gutters, hand-inked by a top shonen manga artist: bold confident brush linework, screentone shading, heavy black fills, dramatic speed lines and focus lines, ink splatter on impacts. Pure black ink on white paper, no colour at all. No speech bubbles, no captions, no sound-effect lettering, no text of any kind, no signature, no watermark. Image 1 is the colour film frame of this scene: copy its composition, camera angle and poses for panel 1. THE HERO (image 3, same face and design): young man, messy black hair, dark eyes, small cross earrings, ribbed knit long-sleeve polo, wide jeans. Panel 1 (the opening moment of image 1): macro of his hand, index and middle fingers twisting around each other into a sign, a glint along them. Panel 2: profile close-up of his lips at the sign, eyes half closed, whispering. Panel 3: full body, deadpan serious face, knees snapped together and crossed in an X like he desperately needs to pee, the other fist clenched and trembling (comedy beat). Raiga (image 2) tiny and shocked far away in the background.
 ```
 
-### IMG-21 · B&W 3-Panel Manga Strip
+### IMG-21 · 黑白日漫三格分镜原稿 (B&W 3-Panel Manga Strip)
 ```text
 A Japanese black-and-white MANGA page strip, landscape, 3 panels side by side separated by clean white gutters, hand-inked by a top shonen manga artist: bold confident brush linework, screentone shading, heavy black fills, dramatic speed lines and focus lines, ink splatter on impacts. Pure black ink on white paper, no colour at all. No speech bubbles, no captions, no sound-effect lettering, no text of any kind, no signature, no watermark. Image 1 is the colour film frame of this scene: copy its composition, camera angle and poses for panel 1. THE HERO (image 3, same face and design): young man, messy black hair, dark eyes, small cross earrings, ribbed knit long-sleeve polo, wide jeans. RAIGA (image 2, same design): short topknot with streaks and shaved sides, a cracked scar on his left cheek, a long gang coat with flame embroidery worn open, a bandage chest wrap, baggy pants, boots. Panel 1 (the opening moment of image 1): a pure white page, the hero small in the centre with fingers in the sign and knees crossed, black ink EXPLODING outward from behind him across the panel. Panel 2: close-up of Raiga's terrified screaming face, pupils shrunk. Panel 3: over Raiga's shoulder, the hero standing calm with a smug grin in an endless black void full of floating glowing glass frames.
 ```
 
-### IMG-22 · B&W 3-Panel Manga Strip
+### IMG-22 · 黑白日漫三格分镜原稿 (B&W 3-Panel Manga Strip)
 ```text
 A Japanese black-and-white MANGA page strip, landscape, 3 panels side by side separated by clean white gutters, hand-inked by a top shonen manga artist: bold confident brush linework, screentone shading, heavy black fills, dramatic speed lines and focus lines, ink splatter on impacts. Pure black ink on white paper, no colour at all. No speech bubbles, no captions, no sound-effect lettering, no text of any kind, no signature, no watermark. Image 1 is the colour film frame of this scene: copy its composition, camera angle and poses for panel 1. THE HERO (image 3, same face and design): young man, messy black hair, dark eyes, small cross earrings, ribbed knit long-sleeve polo, wide jeans. RAIGA (image 2, same design): short topknot with streaks and shaved sides, a cracked scar on his left cheek, a long gang coat with flame embroidery worn open, a bandage chest wrap, baggy pants, boots. Panel 1 (the opening moment of image 1): wide side view in a black void of floating glass frames, Raiga charging in from the right screaming, fire fist raised. Panel 2: the hero flash-steps low and drives a lightning fist into Raiga's jaw, a huge inverted ink impact flash, shock rings. Panel 3: Raiga blasted backward through a shattering black glass wall out into a bright sky high above a city.
 ```
 
-### IMG-23 · B&W 3-Panel Manga Strip
+### IMG-23 · 黑白日漫三格分镜原稿 (B&W 3-Panel Manga Strip)
 ```text
 A Japanese black-and-white MANGA page strip, landscape, 3 panels side by side separated by clean white gutters, hand-inked by a top shonen manga artist: bold confident brush linework, screentone shading, heavy black fills, dramatic speed lines and focus lines, ink splatter on impacts. Pure black ink on white paper, no colour at all. No speech bubbles, no captions, no sound-effect lettering, no text of any kind, no signature, no watermark. Image 1 is the colour film frame of this scene: copy its composition, camera angle and poses for panel 1. THE HERO (image 3, same face and design): young man, messy black hair, dark eyes, small cross earrings, ribbed knit long-sleeve polo, wide jeans. RAIGA (image 2, same design): short topknot with streaks and shaved sides, a cracked scar on his left cheek, a long gang coat with flame embroidery worn open, a bandage chest wrap, baggy pants, boots. Panel 1 (the opening moment of image 1): Raiga slamming down into a city street, a cratered explosion, cars flipping. Panel 2: close-up of Raiga in the smoke wiping blood from his lip, shouting, eyes wide. Panel 3: the hero's lightning fist landing in Raiga's face, inverted ink impact flash, debris bursting.
 ```
 
-### IMG-24 · B&W 3-Panel Manga Strip
+### IMG-24 · 黑白日漫三格分镜原稿 (B&W 3-Panel Manga Strip)
 ```text
 A Japanese black-and-white MANGA page strip, landscape, 3 panels side by side separated by clean white gutters, hand-inked by a top shonen manga artist: bold confident brush linework, screentone shading, heavy black fills, dramatic speed lines and focus lines, ink splatter on impacts. Pure black ink on white paper, no colour at all. No speech bubbles, no captions, no sound-effect lettering, no text of any kind, no signature, no watermark. Image 1 is the colour film frame of this scene: copy its composition, camera angle and poses for panel 1. THE HERO (image 3, same face and design): young man, messy black hair, dark eyes, small cross earrings, ribbed knit long-sleeve polo, wide jeans. RAIGA (image 2, same design): short topknot with streaks and shaved sides, a cracked scar on his left cheek, a long gang coat with flame embroidery worn open, a bandage chest wrap, baggy pants, boots. Panel 1 (the opening moment of image 1): low angle, Raiga bursting out of a collapsed building in a pillar of fire, both arms raised, blazing meteors falling. Panel 2: the hero catching a giant flaming meteor with one bare hand, feet ripping up the road. Panel 3: the hero hurling the meteor back, it explodes on Raiga, a glass tower shattering.
 ```
 
-### IMG-25 · B&W 3-Panel Manga Strip
+### IMG-25 · 黑白日漫三格分镜原稿 (B&W 3-Panel Manga Strip)
 ```text
 A Japanese black-and-white MANGA page strip, landscape, 3 panels side by side separated by clean white gutters, hand-inked by a top shonen manga artist: bold confident brush linework, screentone shading, heavy black fills, dramatic speed lines and focus lines, ink splatter on impacts. Pure black ink on white paper, no colour at all. No speech bubbles, no captions, no sound-effect lettering, no text of any kind, no signature, no watermark. Image 1 is the colour film frame of this scene: copy its composition, camera angle and poses for panel 1. THE HERO (image 3, same face and design): young man, messy black hair, dark eyes, small cross earrings, ribbed knit long-sleeve polo, wide jeans. RAIGA (image 2, same design): short topknot with streaks and shaved sides, a cracked scar on his left cheek, a long gang coat with flame embroidery worn open, a bandage chest wrap, baggy pants, boots. Panel 1 (the opening moment of image 1): low angle on a rooftop, Raiga roaring as he erupts into a huge pillar of fire. Panel 2: the hero diving from the sky, a gigantic lightning aura around his fist, speed lines. Panel 3: side cross-section of an office building, the hero hammering Raiga down through the floors, each slab exploding.
 ```
 
-### IMG-26 · B&W 3-Panel Manga Strip
+### IMG-26 · 黑白日漫三格分镜原稿 (B&W 3-Panel Manga Strip)
 ```text
 A Japanese black-and-white MANGA page strip, landscape, 3 panels side by side separated by clean white gutters, hand-inked by a top shonen manga artist: bold confident brush linework, screentone shading, heavy black fills, dramatic speed lines and focus lines, ink splatter on impacts. Pure black ink on white paper, no colour at all. No speech bubbles, no captions, no sound-effect lettering, no text of any kind, no signature, no watermark. Image 1 is the colour film frame of this scene: copy its composition, camera angle and poses for panel 1. THE MAN (image 1 and image 4, same face exactly: full cheeks, eyes, eyebrows, nose, lips, messy black hair, small cross earring), ribbed knit polo, wide jeans, drawn as a manga character. Panel 1 (the opening moment of image 1): medium shot, the man standing on a wrecked city street grinning at the reader and pointing down. Panel 2: his hand raised to his lips, index and middle fingers twisted into a sign, a smirk. Panel 3: black ink EXPLODING outward from behind him and flooding the whole panel.
 ```
 
-### IMG-27 · Manga Panel → Full-Colour Theatrical Anime Keyframe
+### IMG-27 · 漫画单格转全彩剧场版动画帧 (Manga Panel → Full-Colour Anime Keyframe)
 ```text
 Turn PANEL 1 (the left-most / first panel) of image 1, a black-and-white manga page, into ONE full-colour frame from a theatrical anime film, SQUARE 1:1, single image, no panels, no borders. Keep the composition, pose and camera angle of panel 1, extended to fill a square frame. Colour it exactly like image 2 (the colour film frame of the same moment): same palette, same cel shading, same lighting, same characters' colours. Characters: image 3 is Raiga's design (red-streaked black topknot, lava-cracked scar, black gang coat with gold flames, white chest wrap, red pants); image 4 is the hero's design (black messy hair, cream ribbed polo, light jeans, lime-green lightning aura). Crisp hand-drawn linework, rich cel shading, bright midday sun. No text, no letters, no speech bubbles, no logos, no watermark.
 ```
 
-### IMG-28 · Manga Panel → Full-Colour Theatrical Anime Keyframe
+### IMG-28 · 漫画单格转全彩剧场版动画帧 (Manga Panel → Full-Colour Anime Keyframe)
 ```text
 Edit image 1 into ONE square 1:1 frame from a theatrical hand-drawn anime film, same linework, colours and cel shading. Show ONLY Raiga (image 2 is his design: black topknot with red streaks, lava-cracked scar, long black gang coat with gold flames worn open, white bandage chest wrap, red baggy pants, black boots) standing alone at HUMAN size on the flat rooftop of a tall office building, roaring, fists blazing, a column of fire rising around him. Medium-wide shot from a slightly low angle on the same rooftop: the rooftop railing, water tanks and the neighbouring office towers around him are much bigger than him, bright blue daytime sky. NOBODY else in the frame: no hero, no second person. No text, no logos, no watermark.
 ```

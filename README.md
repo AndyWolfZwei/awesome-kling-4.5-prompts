@@ -2,174 +2,172 @@
 
 # Awesome Kling 4.5 Preview Prompts
 
-**可灵 Kling 4.5 Preview 结构化导演级提示词图鉴 · 动作作画与声画同步工程手册 · 开源漫剧实战库**
+**Structured Prompt Gallery · 4-Beat Sakuga & Long-Take Director Playbooks · Open-Source 1080p Anime Productions**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Model: Kling 4.5 Preview](https://img.shields.io/badge/Model-Kling%204.5%20Preview-00c853.svg)](https://klingai.com)
 [![Curated Prompts](https://img.shields.io/badge/Verified%20Prompts-122%20Full%20Scripts-ff6f00.svg)](#matrix)
 [![Community Catalog](https://img.shields.io/badge/Indexed%20Cases-760%20Videos-7c4dff.svg)](./index/community_cases_catalog.csv)
 
-[![简体中文](https://img.shields.io/badge/🌐_语言-简体中文_(当前)-1f6feb?style=for-the-badge)](./README.md)
-[![English](https://img.shields.io/badge/🌐_Language-English-2ea043?style=for-the-badge)](./README.en.md)
+[![English](https://img.shields.io/badge/🌐_Language-English_(Current)-1f6feb?style=for-the-badge)](./README.md)
+[![简体中文](https://img.shields.io/badge/🌐_语言-简体中文-2ea043?style=for-the-badge)](./README.zh-CN.md)
 
 
 [![GitHub Stars](https://img.shields.io/github/stars/AndyWolfZwei/awesome-kling-4.5-prompts?style=for-the-badge&logo=github&label=%E2%AD%90%20Star%20Repo&color=f59e0b)](https://github.com/AndyWolfZwei/awesome-kling-4.5-prompts/stargazers)
 
-### 🎬 实测动态画面速览（点击任意画面直达对应万字完整 Prompt）
+### 🎬 Live Video Showcase (Click Any Preview to Jump to the Full 10k-Char Script)
 
-| [🔥 45s 32镜纯手绘《蚊子突袭》(`#A18`)](./prompts/01-action-combat/README.md#a18) | [⚔️ 45s 神社巫女战恶鬼 JSON (`#A05`)](./prompts/01-action-combat/README.md#a05) | [🌧️ 45s 东京雨夜走廊一镜到底 (`#C01`)](./prompts/02-camera-choreography/README.md#c01) |
+| [🔥 45s 32-Cut 2D Sakuga Raid (`#A18`)](./prompts/01-action-combat/README.md#a18) | [⚔️ 45s Shrine Maiden vs Demon JSON (`#A05`)](./prompts/01-action-combat/README.md#a05) | [🌧️ 45s Rainy Corridor Single Take (`#C01`)](./prompts/02-camera-choreography/README.md#c01) |
 | :---: | :---: | :---: |
 | [![A18](./assets/cases/previews/a18_mosquito_32cuts.webp)](./prompts/01-action-combat/README.md#a18) | [![A05](./assets/cases/previews/a05_shrine_sakuga.webp)](./prompts/01-action-combat/README.md#a05) | [![C01](./assets/cases/previews/c01_tokyo_rain_onetake.webp)](./prompts/02-camera-choreography/README.md#c01) |
-| [**🤖 45s 科幻装甲动态穿戴猎兽 (`#A20`)**](./prompts/01-action-combat/README.md#a20) | [**🎭 45s 韩剧情侣争吵一镜到底 (`#D08`)**](./prompts/04-acting-dialogue-music/README.md#d08) | [**🎞️ 164s 1080p《全球死考》连续漫剧 (`Community`)**](./community/global-exam-ch521-522-164s/README.md) |
+| [**🤖 45s Sci-Fi Exo-Armor Assembly (`#A20`)**](./prompts/01-action-combat/README.md#a20) | [**🎭 45s Seoul Penthouse Drama Single Take (`#D08`)**](./prompts/04-acting-dialogue-music/README.md#d08) | [**🎞️ 164s 1080p Dark 3D Anime Short (`Community`)**](./community/global-exam-ch521-522-164s/README.md) |
 | [![A20](./assets/cases/previews/a20_scifi_exo_armor.webp)](./prompts/01-action-combat/README.md#a20) | [![D08](./assets/cases/previews/d08_seoul_couple_drama.webp)](./prompts/04-acting-dialogue-music/README.md#d08) | [![Ch521](./assets/community/ch521-522/preview_01_onetake_counterattack.webp)](./community/global-exam-ch521-522-164s/README.md) |
 
 </div>
 
-面向 **可灵 Kling 4.5 Preview**（单次原生 **3–45 秒**、最高 **52,000 英文字符 / 22,000 中文字符** 导演级长剧本、原生 **44.1 kHz 立体声对白/唱跳/拟音**、**480p 草稿确定性升 1080p**）的结构化开源提示词图鉴与实战工程仓库。
+A structured, production-tested prompt gallery, director's engineering playbook, Agent Skill, and open-source showcase repository tailored for **Kling 4.5 Preview** (native **3–45s single-pass generation**, up to **52,000 English / 22,000 CJK character** scripts, **44.1 kHz stereo lip-sync, singing & foley**, and **deterministic 480p → 1080p upgrades**).
 
-本仓库聚焦解决一个最实际的问题：
-> **「我想拍某种特定打戏动作、特定一镜到底/快切运镜、或特定动漫/电影画风时，到底该用什么提示词结构、怎么选首尾帧、有哪些现成实测过的完整案例可以直接复用？」**
+This repository solves one concrete question for creators and AI engineers:
+> **"When I want a specific fight choreography, an unbroken single-take or smash-cut camera move, a distinct 2D/3D visual style, or frame-accurate lip-sync, what exact prompt template, keyframe setup, and verified full script should I copy?"**
 
 ---
 
-## 目录导航
+## Table of Contents
 
-- [一、四维速查检索矩阵（按动作 / 运镜 / 画风 / 声画秒查案例）](#matrix)
-- [二、Kling 4.5 提示词结构公式与五大分类图鉴](#categories)
-- [三、导演工法与避坑手册（1:1 声画秒表 · 0 白字幕 · 风控排雷 · 无缝精剪）](#playbooks)
-- [四、社区开源长片与实战项目专区 (`community/`)](#community)
-- [五、自动化校验与后期工具链 (`scripts/` & `index/`)](#tooling)
-- [六、贡献指南与版权声明](#contributing)
+- [1. 4-Dimensional Quick Lookup Matrix (Action · Camera · Style · Audio)](#matrix)
+- [2. Five Curated Prompt Galleries (`prompts/`)](#categories)
+- [3. Director's Engineering Playbooks (`docs/`)](#playbooks)
+- [4. Community Open-Source Short Films & Showcases (`community/`)](#community)
+- [5. AI Agent Skill, Post-Production Scripts & JSON Index (`skills/` · `scripts/` · `index/`)](#tooling)
+- [6. Contributing & Credits](#contributing)
 
 ---
 
 <a id="matrix"></a>
-## 一、四维速查检索矩阵（按需求直达模板与完整案例）
+## 1. 4-Dimensional Quick Lookup Matrix
 
-### 1. 按「动作与打戏类型」检索 → [`prompts/01-action-combat/`](./prompts/01-action-combat/README.md)
+### A. Lookup by Action & Fight Choreography → [`prompts/01-action-combat/`](./prompts/01-action-combat/README.md)
 
-| 你想拍的动作 / 打戏场景 | 核心控制技法 | 可直接复制的实测模板 / 完整案例 |
+| Target Action / Combat Scene | Core Control Technique | Verified Copy-Ready Templates & Cases |
 | :--- | :--- | :--- |
-| **双人冷兵器近战交锋（刀剑 / 枪矛）** | **4-Beat 物理解剖节拍**（蓄力→突进碰撞→变招闪避→滑步收势）+ 左右屏幕锚定 | [通用 4-Beat 动漫打戏公式](./prompts/01-action-combat/README.md#tpl-4beat) · [暴雨古石桥武侠决战 (`@zhouluobo`)](./prompts/01-action-combat/README.md#a03) · [街头少女 30s 演武 (`@aiIgnatius`)](./prompts/01-action-combat/README.md#a07) |
-| **多人同场混战（不丢人、不串脸）** | **单首帧全员提前入画**，首帧明确每个人站位，写明秒级谁击中谁触发冲击帧 | [客栈六人武侠大乱斗 45s (`AI追光`)](./prompts/01-action-combat/README.md#a01) |
-| **日式 2D 作画（Sakuga）冲击帧与拖影** | 显式写出 `impact frames`（黑白反色 0.25s 交点不动）与 `motion smears` | [暗室盥洗间肉搏 (`@axultan`)](./prompts/01-action-combat/README.md#a06) · [神社巫女战恶鬼 JSON (`@IamEmily2050`)](./prompts/01-action-combat/README.md#a05) · [高空双人 X 交叉冲击帧 (`community/`)](./community/codex-action-experiments/01-zhangge-aerial-combat-30s/战歌起-6s试跑与30s分镜及MJ首尾帧.txt) |
-| **高频快切武打 / 32 分镜极限手绘作画** | 单条 45s 内按 `1.5–2s` 切分多机位 + 原画铅笔草稿冲击帧 | [《蚊子终极突袭战》45s 32 分镜 (`@nima2qisi2`)](./prompts/01-action-combat/README.md#a18) · [荒漠四幕忍战 (`@liyue_ai`)](./prompts/01-action-combat/README.md#a19) · [忍者 18 快切 (`@towya_aillust`)](./prompts/01-action-combat/README.md#a04) |
-| **科幻动力机甲 / 重型机械猎兽大战** | 双图锁角色与胸甲徽章 + 液压蒸汽与沉重踏地物理声效 | [废墟城市装甲猎兽 45s (`@Goodmanprotocol`)](./prompts/01-action-combat/README.md#a20) · [暴雨废车场重型机甲](./prompts/01-action-combat/README.md#a22) |
-| **拔枪对峙升级超能爆破 / 破楼坠城** | 首尾双帧锁起点与弹坑终点；对比剧场版快节奏 vs `PACING: unhurried` 番剧节奏 | [锈火镇废土对决 45s](./prompts/01-action-combat/README.md#a02) · [漫画转打戏 9 组双节拍对照 (`The Workflow Lab`)](./prompts/01-action-combat/README.md#a09-a17) · [天台文戏转超能战 (`@jerrod_lew`)](./prompts/01-action-combat/README.md#a08) |
+| **1v1 Melee Weapon Clash (Swords / Spears)** | **4-Beat Anatomical Timeline** (Wind-up → Centerline clash → Sweep/evade → Sliding recovery) + `screen-left`/`right` anchors | [4-Beat Anime Fight Template](./prompts/01-action-combat/README.md#tpl-4beat) · [Rainy Stone-Bridge Wuxia Duel (`@zhouluobo`)](./prompts/01-action-combat/README.md#a03) · [30s Street Sword Form (`@aiIgnatius`)](./prompts/01-action-combat/README.md#a07) |
+| **Multi-Fighter Brawl (Zero Missing/Extra People)** | **Draw all fighters in Frame 0** with explicit spatial zones; timestamp exact hit moments | [6-Fighter Wuxia Inn Brawl 45s (`AI追光`)](./prompts/01-action-combat/README.md#a01) |
+| **2D Sakuga Impact Frames & Motion Smears** | Explicitly specify `0.25s stark black-and-white impact frames` (locked contact point) & `motion smears` | [Dark Washroom CQC (`@axultan`)](./prompts/01-action-combat/README.md#a06) · [Shrine Maiden vs Demon JSON (`@IamEmily2050`)](./prompts/01-action-combat/README.md#a05) · [Aerial X-Cross Impact Frames (`community/`)](./community/codex-action-experiments/README.md) |
+| **High-Speed 18–32 Cut Sakuga & Genga Flashes** | Subdivide 45s into `1.5–2s` beats + 2-frame construction-pencil `genga` flashes | [Ultimate Mosquito Raid · 32 Cuts (`@nima2qisi2`)](./prompts/01-action-combat/README.md#a18) · [4-Act Canyon Ninja War (`@liyue_ai`)](./prompts/01-action-combat/README.md#a19) · [18-Cut Kunoichi (`@towya_aillust`)](./prompts/01-action-combat/README.md#a04) |
+| **Hollywood Sci-Fi Exo-Armor & Heavy Mecha** | Dual-image character/insignia lock + hydraulic steam & heavy footstep foley | [45s Destroyed-City Exo-Armor (`@Goodmanprotocol`)](./prompts/01-action-combat/README.md#a20) · [Rainy Scrapyard Heavy Mecha](./prompts/01-action-combat/README.md#a22) |
+| **Gunfight Escalation & Manga-to-Anime Smashes** | Start+End keyframes for exact crater landings; compare theatrical speed vs. `PACING: unhurried` TV anime timing | [Rust-Town Western Superpower Duel 45s](./prompts/01-action-combat/README.md#a02) · [9 Manga-to-Anime Dual-Pacing Experiments (`The Workflow Lab`)](./prompts/01-action-combat/README.md#a09-a17) · [Rooftop Dialogue-to-Superpower Clash (`@jerrod_lew`)](./prompts/01-action-combat/README.md#a08) |
 
-| 空泛形容词 vs. 4-Beat 物理节拍同首帧对比 | 单首帧锁定 6 人客栈混战 (`45s`) | 漫画首尾帧转剧场版破窗坠城 (`K05`) |
+| Vague Adjectives vs. 4-Beat Formula (Same First Frame) | Single First Frame Locking 6 Fighters (`45s`) | Manga Keyframe Pair → Theatrical Window Crash (`K05`) |
 | :---: | :---: | :---: |
 | ![4-Beat Compare](./assets/cases/blubiu_4beat_vs_vague.webp) | ![6 Fighters](./assets/cases/zhui_inn_6fighters.webp) | ![Manga Fight](./assets/cases/workflow_01_window_fall.webp) |
 
 ---
 
-### 2. 按「动画与镜头调度」检索 → [`prompts/02-camera-choreography/`](./prompts/02-camera-choreography/README.md)
+### B. Lookup by Camera & Long-Take Choreography → [`prompts/02-camera-choreography/`](./prompts/02-camera-choreography/README.md)
 
-| 你想要的镜头调度 / 运镜方式 | 核心控制技法 | 可直接复制的实测模板 / 完整案例 |
+| Target Camera Movement / Pacing | Core Control Technique | Verified Copy-Ready Templates & Cases |
 | :--- | :--- | :--- |
-| **15–45s 真·一镜到底（Single Continuous Take）** | 每 `2.5–4s` 给一个具象物理空间地标，全程单一连续摄影机轨迹，声明 `no jump cuts` | [5–45s 连续长镜头公式](./prompts/02-camera-choreography/README.md#tpl-longtake) · [东京雨夜走廊 45s (`@IamEmily2050`)](./prompts/02-camera-choreography/README.md#c01) · [外骨骼助行 45s (`@CurieuxExplorer`)](./prompts/02-camera-choreography/README.md#c02) |
-| **极限鱼眼透视畸变 + 挤压拉伸变形** | 选择带几何线条（如泳池/走廊）背景，搭配 `extreme fisheye` 与 `squash-and-stretch` | [泳池手绘墨线平涂变身 (`@IamEmily2050`)](./prompts/02-camera-choreography/README.md#c03) |
-| **高速跑酷 / FPV 穿越机俯冲 / 海岸列车滑行** | 首尾双帧锁跑酷落点；FPV 垂直俯冲转贴河穿桥单一连续轨迹 | [高山悬崖穿石桥 FPV 12s](./prompts/02-camera-choreography/README.md#c09) · [海岸列车 1080p 直链 (`Blubiu`)](./prompts/02-camera-choreography/README.md#c08) · [屋顶跑酷 45s](./prompts/02-camera-choreography/README.md#c04) · [45s 机甲锁扣穿戴](./prompts/02-camera-choreography/README.md#c10) |
-| **手持摇晃硬切（Smash Cuts）/ 跨画风无缝合流** | 显式声明 `Multishot, fast smash cuts` 或以运动主体承接四种媒介无缝过渡 | [斗牛多镜头快切 (`@gillesguerraz`)](./prompts/02-camera-choreography/README.md#c05) · [大片预告 A/B 跨风格合流 (`AI追光`)](./prompts/02-camera-choreography/README.md#c06) |
-| **希区柯克空间逆向急拉 / 120° 黑白慢动作环绕** | 伪曙光推进接逆向变焦抽离；高潮瞬间抽干色彩与配乐做 `120°` 空间环绕 | [黄泉路 2D 剧场版 Seg03–04 (`community/`)](./community/global-exam-huangquan-98s/prompts/2d-theatrical-95s/huangquan_2d_sakuga_5_prompts_95s.md) |
+| **15–45s Unbroken Single Take** | Feed **1 concrete spatial landmark every `2.5–4s`** along a single camera trajectory; declare `no jump cuts` | [5–45s Continuous Long-Take Template](./prompts/02-camera-choreography/README.md#tpl-longtake) · [Tokyo Rainy Corridor 45s (`@IamEmily2050`)](./prompts/02-camera-choreography/README.md#c01) · [Exoskeleton Walk 45s (`@CurieuxExplorer`)](./prompts/02-camera-choreography/README.md#c02) |
+| **Extreme Fisheye + Squash-and-Stretch** | Pair geometric grid backgrounds (pool tiles / corridors) with `extreme fisheye` & mid-motion `squash-and-stretch` | [Poolside Sketchy Ink Weapon Morph (`@IamEmily2050`)](./prompts/02-camera-choreography/README.md#c03) |
+| **FPV Cliff Dive / Coastal Train / Parkour** | Continuous cliff-to-river FPV bank under bridge; Start+End landing locks | [12s Alpine FPV Drone Dive](./prompts/02-camera-choreography/README.md#c09) · [Coastal Train 1080p (`Blubiu`)](./prompts/02-camera-choreography/README.md#c08) · [Rooftop Parkour 45s](./prompts/02-camera-choreography/README.md#c04) · [45s Exo-Suit Gantry Suit-Up](./prompts/02-camera-choreography/README.md#c10) |
+| **Shaky Smash Cuts & Cross-Medium Morphing** | Declare `Multishot, fast smash cuts` or bridge 4 distinct rendering styles across continuous subject motion | [Rodeo Multishot (`@gillesguerraz`)](./prompts/02-camera-choreography/README.md#c05) · [Blockbuster Trailers A & B (`AI追光`)](./prompts/02-camera-choreography/README.md#c06) |
+| **Hitchcock Dolly-Zoom Pullback & 120° Bullet-Time Orbit** | Snap false-hope push-in into violent reverse dolly zoom; drain all color & music for a `120°` monochrome orbit | [Huangquan Road 2D Theatrical Seg03–04 (`community/`)](./community/global-exam-huangquan-98s/README.md) |
 
 ---
 
-### 3. 按「画风与视觉媒介」检索 → [`prompts/03-visual-styles/`](./prompts/03-visual-styles/README.md)
+### C. Lookup by Visual Style & Medium → [`prompts/03-visual-styles/`](./prompts/03-visual-styles/README.md)
 
-| 目标画风风格 | 关键材质与光线锚定词 | 可直接复制的完整案例 |
+| Target Visual Aesthetic | Physical Texture & Lighting Tokens | Verified Copy-Ready Cases |
 | :--- | :--- | :--- |
-| **中国传统水墨动画（Shuimo）** | 宣纸吸水晕染、枯笔飞白、人物间大面积留白给墨迹运动 | [水墨比剑 45s (`AI追光`)](./prompts/03-visual-styles/README.md#s01) |
-| **高规格 3D 国漫 / 3D 仙侠 CG** | 先将 2D 构图重绘为高精度 3D 电影静帧（体积雾光、金属甲片、细腻发丝，去 2D 黑描边） | [玄幻对决 3D 仙侠 45s](./prompts/03-visual-styles/README.md#s02) · [暗黑写实 3D 国漫长片集 (`community/`)](./community/README.md) |
-| **日式 TV 夸张搞笑颜艺 / 纯平涂粗墨线** | 明确五官弹性崩坏变形（先去首帧车标 Logo）；或 `100% flat solid color fills, zero gradients` | [午夜快递搞笑颜艺 45s](./prompts/03-visual-styles/README.md#s03) · [粗墨线纯平涂 (`@IamEmily2050`)](./prompts/02-camera-choreography/README.md#c03) |
-| **16mm 复古伪纪录片 / 克苏鲁科幻 / 诗意光影** | `Found footage, 16mm grain, gate weave` / 地底巨物比例参照 | [16mm 塞勒姆女巫 (`@techhalla`)](./prompts/03-visual-styles/README.md#s04) · [异星巨物宇航员 (`@Alin_Reaper05`)](./prompts/03-visual-styles/README.md#s05) · [孩童剪枝与巨树影 (`@umesh_ai`)](./prompts/03-visual-styles/README.md#s06) |
-| **黑白漫画分格直接转彩色打戏动画** | 三格黑白日漫条漫 → 提取单格上色为剧场版首帧 → Kling 4.5 动画化 | [镜中舞者 (`@madmadhere`)](./prompts/03-visual-styles/README.md#s07) · [水光法师 (`@axultan`)](./prompts/03-visual-styles/README.md#s08) · [11 条漫画转彩帧生图词](./prompts/05-keyframe-imagegen/README.md) |
-| **商业奢品微距广告 / iPhone 竖屏 AI UGC 带货** | 双图锁网红与商品包装字样不畸变；静止商品纯扫光反射控制 | [15s iPhone AI UGC 带货 (`@heyitskevinai`)](./prompts/03-visual-styles/README.md#s09) · [360° 琥珀香水+开盒卡扣音+模特口型](./prompts/03-visual-styles/README.md#s10) · [滑板帆布鞋广告](./prompts/03-visual-styles/README.md#s11) · [磨砂精华水珠滑落](./prompts/03-visual-styles/README.md#s12) |
+| **Traditional Chinese Ink-Wash (`Shuimo`)** | Absorbent xuan-paper bleed, dry-brush flying-white strokes, wide negative space between duelists | [Ink-Wash Sword Duel 45s (`AI追光`)](./prompts/03-visual-styles/README.md#s01) |
+| **High-End 3D Chinese Anime / Xianxia CG** | Re-render 2D layouts into UE5-grade 3D stills (volumetric fog, metallic armor plates, zero 2D black outlines) | [3D Xianxia Spell Duel 45s](./prompts/03-visual-styles/README.md#s02) · [Dark 3D Short Films (`community/`)](./community/README.md) |
+| **Exaggerated TV Anime Slapstick / Flat Ink** | Elastic facial expressions (clean brand logos off Frame 0 first!) or `100% flat solid color fills, zero gradients` | [Midnight Courier Comedy Chase 45s](./prompts/03-visual-styles/README.md#s03) · [Flat Sketchy Ink (`@IamEmily2050`)](./prompts/02-camera-choreography/README.md#c03) |
+| **16mm Found Footage / Cosmic Sci-Fi / Poetic** | `Found footage, 16mm grain, gate weave` / colossal subterranean scale anchors | [16mm Salem Witch (`@techhalla`)](./prompts/03-visual-styles/README.md#s04) · [Subterranean Alien Astronaut (`@Alin_Reaper05`)](./prompts/03-visual-styles/README.md#s05) · [Child Pruning & Giant Shadow (`@umesh_ai`)](./prompts/03-visual-styles/README.md#s06) |
+| **B&W Manga Strip → Full-Colour Anime Fight** | 3-panel B&W manga strip → colourise single panel into theatrical keyframe → animate in Kling 4.5 | [Mirror Dancer (`@madmadhere`)](./prompts/03-visual-styles/README.md#s07) · [Water vs Light Mage (`@axultan`)](./prompts/03-visual-styles/README.md#s08) · [11 Manga Keyframe Prompts](./prompts/05-keyframe-imagegen/README.md) |
+| **Luxury Product Commercials & iPhone AI UGC Ads** | Dual-reference face+label lock; sweeping light reflection on stationary glass | [15s iPhone AI UGC Ad (`@heyitskevinai`)](./prompts/03-visual-styles/README.md#s09) · [360° Amber Perfume + Box Click + Lip-Sync](./prompts/03-visual-styles/README.md#s10) · [Skate Sneaker Ad](./prompts/03-visual-styles/README.md#s11) · [Frosted Serum Droplet](./prompts/03-visual-styles/README.md#s12) |
 
-| 中国传统水墨比剑 (`45s`) | 日式搞笑颜艺追车 (`45s`) | 3×3 九宫格故事板前置生图 |
+| Chinese `Shuimo` Ink-Wash Duel (`45s`) | TV Anime Slapstick Car Chase (`45s`) | 3×3 Storyboard Grid Pre-Production |
 | :---: | :---: | :---: |
 | ![Shuimo](./assets/cases/zhui_shuimo_ink.webp) | ![Gag](./assets/cases/zhui_gag_start.webp) | ![Storyboard](./assets/cases/zhui_grid_storyboard_2.webp) |
 
 ---
 
-### 4. 按「口型对白、微演技与原生唱跳」检索 → [`prompts/04-acting-dialogue-music/`](./prompts/04-acting-dialogue-music/README.md)
+### D. Lookup by Lip-Sync Dialogue, Micro-Acting & Native Singing → [`prompts/04-acting-dialogue-music/`](./prompts/04-acting-dialogue-music/README.md)
 
-| 声音与表演需求 | 核心避坑要点 | 可直接复制的实测模板 / 完整案例 |
+| Audio & Performance Goal | Critical Pitfall Avoidance | Verified Copy-Ready Templates & Cases |
 | :--- | :--- | :--- |
-| **单镜头锁脸说话（严防乱切手部特写）** | 说话窗口内**省去手部/道具操作描写**（防 Cutaway Trap），末尾加 `Audio: ..., no background music` | [4s 锁脸动漫口型对白公式](./prompts/04-acting-dialogue-music/README.md#tpl-dialogue) |
-| **45s 写实韩剧情侣争吵一镜到底 / 电影感情戏** | 首尾帧锁走位 + 秒级情绪转折（克制→爆发→哭转笑→平静离场） | [首尔豪宅午夜情侣吵架 45s JSON (`@IamEmily2050`)](./prompts/04-acting-dialogue-music/README.md#d08) · [修车铺兄弟 45s](./prompts/04-acting-dialogue-music/README.md#d01) · [1888 伦敦客厅喜剧 1.3万字完整 JSON](./prompts/04-acting-dialogue-music/README.md#d02) · [深夜便利店女孩落泪 45s](./prompts/04-acting-dialogue-music/README.md#d11) |
-| **不喂音频！纯提示词驱动女团唱跳 / 说唱 Beatbox** | 在 Prompt 中直接写入曲风、BPM 与分段歌词，模型自动自唱自跳并对准唇齿口型 | [霓虹舞团动漫偶像 MV 45s](./prompts/04-acting-dialogue-music/README.md#d03) · [地下隧道 45s 口技说唱 (`@plasm0`)](./prompts/04-acting-dialogue-music/README.md#d04) |
-| **多角色中文漫剧配音秒表 1:1 咬合** | 急吼 `≤4.0字/秒`、慢叙 `2.9–3.7字/秒`、濒死 `1.45字/秒`；**拟声词严禁加引号** | [声画 1:1 秒表工程手册](./docs/02-audio-visual-1to1-timeline.md) |
+| **Face-Locked Speech (Zero Unwanted Cutaways)** | **Omit hand/prop sub-actions** during speech windows (prevents the Cutaway Trap); end with `Audio: ..., no background music` | [4s Face-Locked Anime Dialogue Template](./prompts/04-acting-dialogue-music/README.md#tpl-dialogue) |
+| **45s Unbroken K-Drama Argument / Period Comedy** | Start+End frame lock + timed emotional escalation (restraint → outburst → sob-to-laugh → exit) | [Seoul Penthouse 45s K-Drama JSON (`@IamEmily2050`)](./prompts/04-acting-dialogue-music/README.md#d08) · [Auto-Shop Brothers 45s](./prompts/04-acting-dialogue-music/README.md#d01) · [1888 London Comedy 13k-Char Full JSON](./prompts/04-acting-dialogue-music/README.md#d02) · [Twilight Astronomer Lip-Sync MP4](./prompts/04-acting-dialogue-music/README.md#d09) |
+| **Zero External Audio! Native Idol Singing & Beatbox** | Embed genre, BPM, and sectioned lyrics directly in the prompt—Kling 4.5 sings, raps, and dances natively | [Neon Idol Group Concert MV 45s](./prompts/04-acting-dialogue-music/README.md#d03) · [Subway Graffiti Beatbox Rap 45s (`@plasm0`)](./prompts/04-acting-dialogue-music/README.md#d04) |
+| **1:1 Stopwatch Lip-Sync for Multi-Character Drama** | Urgent shout `≤4.0 CJK chars/s`, choked recall `2.8–3.5/s`, dying whisper `1.45/s`; **NEVER quote SFX** | [1:1 Audio-Visual Timeline Playbook](./docs/02-audio-visual-1to1-timeline.md) |
 
 ---
 
 <a id="categories"></a>
-## 二、五大分类提示词库总览 (`prompts/`)
+## 2. Five Curated Prompt Galleries (`prompts/`)
 
-1. **[`prompts/01-action-combat/`](./prompts/01-action-combat/README.md)**：1 套 4-Beat 通用打戏公式 + 17 条完整打戏/混战/漫画转动画实测 Prompt。
-2. **[`prompts/02-camera-choreography/`](./prompts/02-camera-choreography/README.md)**：1 套 5–45s 连续长镜头公式 + 7 条一镜到底、极限鱼眼、跑酷双帧锁落点与跨风格转场 Prompt。
-3. **[`prompts/03-visual-styles/`](./prompts/03-visual-styles/README.md)**：8 条涵盖中国水墨、3D 仙侠、搞笑颜艺、16mm 伪纪录片、克苏鲁科幻与漫改动画的代表性风格 Prompt。
-4. **[`prompts/04-acting-dialogue-music/`](./prompts/04-acting-dialogue-music/README.md)**：1 套锁脸口型对白公式 + 7 条写实对手戏、年代戏剧、原生女团唱跳 MV 与 Beatbox 说唱案例。
-5. **[`prompts/05-keyframe-imagegen/`](./prompts/05-keyframe-imagegen/README.md)**：28 条配套前置首尾帧、无损去车标改图、3×3 九宫格分镜与黑白漫画转全彩剧场版关键帧生图 Prompt（Nano Banana 3 / Seedream 5.5）。
+1. **[`prompts/01-action-combat/`](./prompts/01-action-combat/README.md)**: 4-Beat fight formula + 17 verified melee, multi-fighter brawl, JSON sakuga, and manga-to-anime combat scripts.
+2. **[`prompts/02-camera-choreography/`](./prompts/02-camera-choreography/README.md)**: 5–45s continuous long-take formula + 7 single-take, extreme fisheye, dual-keyframe parkour, and cross-style transition scripts.
+3. **[`prompts/03-visual-styles/`](./prompts/03-visual-styles/README.md)**: 8 showcase scripts spanning Chinese ink-wash, 3D xianxia CG, slapstick anime comedy, 16mm found footage, cosmic sci-fi, and manga workflows.
+4. **[`prompts/04-acting-dialogue-music/`](./prompts/04-acting-dialogue-music/README.md)**: Face-locked dialogue formula + 7 dramatic dialogue, Victorian comedy, native idol singing MV, and beatbox rap cases.
+5. **[`prompts/05-keyframe-imagegen/`](./prompts/05-keyframe-imagegen/README.md)**: 28 companion keyframe, logo-removal, 3×3 storyboard grid, and B&W-manga-to-colour prompts (Nano Banana 3 & Seedream 5.5).
 
 ---
 
 <a id="playbooks"></a>
-## 三、独家导演工法与避坑实战手册 (`docs/`)
+## 3. Director's Engineering Playbooks (`docs/`)
 
-将大量真金白银抽卡与长片交付踩出的坑浓缩为 4 篇工程文档：
-
-- 📘 **[`01 · 动作作画与长镜头调度语法`](./docs/01-sakuga-and-camera-grammar.md)**：首尾帧设计五铁律、地面位移标尺、冲击帧/拖影帧显式触发词、以及 **480p 草稿先行 → 一键确定性升 1080p 省 60% 预算** 的计算公式。
-- 📘 **[`02 · 声画 1:1 秒表咬合、0 白字幕与口型语速工程学`](./docs/02-audio-visual-1to1-timeline.md)**：单一分镜台词闭环法则、中文各情绪语速红线表、引号禁区（防 TTS 误读拟声词）、全频静音抽空反差法与 0 烧录白字幕抑制指令。
-- 📘 **[`03 · 单首帧直驱破局与内容风控避坑实录`](./docs/03-policy-bypass-and-single-frame.md)**：尾帧卡静态审核时的“前段终帧超分单首帧接力法”，以及**英文缩写 `POV` 触发 12 秒前置成人标签误杀**的实测排雷表与东方奇幻电影化替代词表。
-- 📘 **[`04 · 多段长片无缝缝合、J/L-Cut 声音搭桥与 1080p 超分混音管线`](./docs/04-post-production-seamless-cutting.md)**：量化裁除 AI 视频开头 `3–11 帧` 启动微冻结、脉冲叠化、0.38s 闭眼沉黑 + J-Cut 呼吸先行、以及毫秒包络闪避混音标准。
+- 📘 **[`01 · Sakuga Action & Long-Take Camera Grammar`](./docs/01-sakuga-and-camera-grammar.md)**: Five keyframe design rules, spatial speed rulers, explicit impact/smear triggers, and **480p draft → deterministic 1080p upgrade math (~60% credit savings)**.
+- 📘 **[`02 · 1:1 Audio-Visual Timeline, Zero-Subtitles & Speech Rates`](./docs/02-audio-visual-1to1-timeline.md)**: Single-shot dialogue closure rule, syllable-per-second speech caps, quote-free SFX hygiene, dramatic audio vacuums, and zero-burned-subtitle guards.
+- 📘 **[`03 · Single-Frame Relay & Content-Policy False-Positive Guide`](./docs/03-policy-bypass-and-single-frame.md)**: Upscaled final-frame relay for complex transformations, plus why standalone **`POV`** tokens trigger 12-second pre-filter rejections and how to replace them cleanly.
+- 📘 **[`04 · Seamless Multi-Clip Cutting, J/L-Cuts & 1080p Mastering`](./docs/04-post-production-seamless-cutting.md)**: Trimming AI startup micro-freezes (`3–11 frames`), shockwave flashes, `0.38s` Dip-to-Black + J-Cut pre-breaths, and millisecond envelope ducking.
 
 ---
 
 <a id="community"></a>
-## 四、社区开源长片与实战项目专区 (`community/`)
+## 4. Community Open-Source Productions (`community/`)
 
-[`community/`](./community/README.md) 收录完整开源的多镜头连续短片与漫剧实战全案（含**全套万字分镜脚本、导演审片纠偏演进、风控拦截正反对照稿、轻量动图预览及 GitHub Release 1080p 高清成片**）：
+[`community/`](./community/README.md) hosts complete, open-source multi-shot short films and experimental packs (with **unedited 10,000-character scripts, director's iteration notes, policy-rejected vs. approved contrast drafts, animated WebP previews, and lossless 1080p GitHub Release masters**):
 
-| 开源实战项目 | 时长 / 画风 | 核心开源内容与预览 |
+| Open-Source Production | Specs & Style | Included Assets & Highlights |
 | :--- | :--- | :--- |
-| **[《全球死考》第 521–522 章 · 双门与麦克](./community/global-exam-ch521-522-164s/README.md)** | `164.33s` · `1080p`<br>暗黑写实 3D 国漫 | 12 条导演第一性原理纠偏全记录 + 5 段定稿万字 Prompt（49,909 字）+ `POV` 风控误杀对照原稿 + 方案 A 精剪对比图 + Release 1080p 母带 |
-| **[《全球死考》黄泉路逃杀与巨棺战（3D/2D 双版）](./community/global-exam-huangquan-98s/README.md)** | `98s 3D` + `95s 2D`<br>同题双画风对照 | 4 段黑版 3D 实切定稿（53,033 字）+ 5 段 2D 剧场版一镜到底（含 120° 黑白万索慢环绕）+ 10 关键帧生图词 + Release 1080p 母带 |
-| **[Codex 多场景 30s/45s/90s 动作实验集](./community/codex-action-experiments/README.md)** | `30s–90s`<br>2D 作画 / 3D 国漫 | 20 段去重原创实战 Prompt：《战歌起》高空交叉冲击帧、《机库对决》黄线标尺、《彼岸之城·换位》、《酆都天劫》90s 上下篇及万字标杆母本 |
+| **[Global Exam Ch.521–522 · Dual Gates & Mike](./community/global-exam-ch521-522-164s/README.md)** | `164.33s` · `1080p`<br>Dark 3D Chinese CG | 12 first-principles directorial corrections + 5 final 10k-char scripts (49,909 chars) + `POV` false-positive contrast drafts + Plan A seam diagnostics + 1080p Release Master |
+| **[Global Exam · Huangquan Road (3D & 2D Dual Editions)](./community/global-exam-huangquan-98s/README.md)** | `98s 3D` + `95s 2D`<br>Dual-Style Benchmark | 4 dark 3D multi-shot scripts (53,033 chars) vs. 5 theatrical 2D single-take scripts (with a `120°` monochrome bullet-time orbit) + 10 keyframe prompts + 1080p Release Master |
+| **[Codex 30s / 45s / 90s Action Lab](./community/codex-action-experiments/README.md)** | `30s–90s`<br>2D Sakuga / 3D CG | 20 deduplicated experimental scripts: *ZhangGe* aerial X-cross impact frames, *Hangar Duel* yellow-line speed ruler, *Spatial Swap*, and *Fengdu Tribulation* 90s two-parter |
 
-| 45s 一镜到底双门反杀 (`ch521-522 Seg01`) | 紧迫夺珠与裂隙断声一刀 (`ch521-522 Seg02`) | 一人一棺镇压百万阴差 (`huangquan 98s`) |
+| 45s Unbroken Dual-Gate Counterattack (`ch521-522 Seg01`) | Urgent Orb Grab & Silent Rift Betrayal (`ch521-522 Seg02`) | One Coffin Freezing Millions of Demons (`huangquan 98s`) |
 | :---: | :---: | :---: |
 | ![Seg01](./assets/community/ch521-522/preview_01_onetake_counterattack.webp) | ![Seg02](./assets/community/ch521-522/preview_02_rift_betrayal_cut.webp) | ![Huangquan](./assets/community/huangquan/preview_huangquan_coffin_climax.webp) |
 
 ---
 
 <a id="tooling"></a>
-## 五、AI Agent 专属 Skill 与自动化工具链 (`skills/` · `scripts/` · `index/`)
+## 5. AI Agent Skill, Post-Production Scripts & JSON Index
 
-### 🤖 一键安装 `kling-4-5-prompt-director` Skill（支持 Antigravity / Claude Code / Codex）
+### 🤖 Install `kling-4-5-prompt-director` Skill (Antigravity / Claude Code / Codex)
 
-本仓库内置了专门编写与审计 **Kling 4.5 Preview** 导演级提示词的 Agent Skill [`skills/kling-4-5-prompt-director/`](./skills/kling-4-5-prompt-director/SKILL.md)（内含 4-Beat 作画打戏、5–45s 长镜头空间地标、1:1 声画秒表语速公式、0 白字幕抑制、`POV` 风控排雷表及自动语速校验器）：
+This repo bundles [`skills/kling-4-5-prompt-director/`](./skills/kling-4-5-prompt-director/SKILL.md) so your coding/creative AI agent automatically applies 4-Beat sakuga timing, 1:1 speech-rate math, zero-subtitle guards, and pre-filter safety checks:
 
 ```bash
-# 安装到 Antigravity 全局 Skills 目录
+# Install to Antigravity global skills
 cp -R skills/kling-4-5-prompt-director ~/.gemini/config/skills/
 
-# 或安装到通用 .agents / Claude Code Skills 目录
+# Or install to universal .agents / Claude Code skills directory
 mkdir -p ~/.agents/skills && cp -R skills/kling-4-5-prompt-director ~/.agents/skills/
 ```
 
-### 🛠️ 自动化脚本与机器索引
+### 🛠️ Automation Scripts & Machine-Readable Catalog
 
-- **[`scripts/validate_prompt_timing.py`](./scripts/validate_prompt_timing.py)**：生成前一键预检提示词——自动核算每个时间窗内引号台词字数/秒是否超速、揪出误加引号的拟声词、检测 `POV` 误杀词与防白字幕条款。
-- **[`scripts/seamless_cuts_j_l_cut.py`](./scripts/seamless_cuts_j_l_cut.py)**：多段 AI 视频首尾微冻结帧裁切、4 帧微叠化与 J/L-Cut 跨镜声音搭桥参考实现。
-- **[`scripts/mix_and_upscale_pipeline.py`](./scripts/mix_and_upscale_pipeline.py)**：多轨配乐毫秒包络闪避混音与 Real-ESRGAN (`realesr-animevideov3`) 断点续跑 1080p 超分管线。
-- **[`index/prompts_index.json`](./index/prompts_index.json)**：全仓结构化机器可读 Prompt 索引（方便 Claude Code / Codex / Antigravity 等 AI Agent 按动作、运镜、画风标签检索调用）。
-- **[`index/community_cases_catalog.csv`](./index/community_cases_catalog.csv)**：去重汇总的 **760 条**全球社区（附原帖与原片 MP4 预览直链） Kling 4.5 Preview 实测视频目录与原帖链接。
+- **[`scripts/validate_prompt_timing.py`](./scripts/validate_prompt_timing.py)**: Pre-flight validator auditing dialogue syllable speed (`chars/sec`), quoted SFX traps, standalone `POV` risks, and anti-subtitle clauses.
+- **[`scripts/seamless_cuts_j_l_cut.py`](./scripts/seamless_cuts_j_l_cut.py)**: Trims AI startup micro-freezes and bridges cuts with 4-frame micro-dissolves and J/L-Cut audio overlaps.
+- **[`scripts/mix_and_upscale_pipeline.py`](./scripts/mix_and_upscale_pipeline.py)**: Multi-stem BGM keyframe ducking mixer and resumable Real-ESRGAN (`realesr-animevideov3`) 1080p mastering pipeline.
+- **[`index/prompts_index.json`](./index/prompts_index.json)**: Machine-readable JSON index of **122** full scripts across curated galleries and community productions.
+- **[`index/community_cases_catalog.csv`](./index/community_cases_catalog.csv)**: Deduplicated catalog of **760** global community (with direct MP4 stream preview URLs) Kling 4.5 Preview test videos with creator attributions and source URLs.
 
 ---
 
 <a id="contributing"></a>
-## 六、贡献指南与版权致谢
+## 6. Contributing & Credits
 
-- 欢迎提交经过实测的 Kling 4.5 提示词或完整开源短片案例！请参阅 [`CONTRIBUTING.md`](./CONTRIBUTING.md) 与 [`CASE_TEMPLATE.md`](./CASE_TEMPLATE.md)。
-- 特别致谢公开分享实测提示词与评测基准的全球创作者与团队：`@IamEmily2050`、`@axultan`、`@zhouluobo`、`@towya_aillust`、`@CurieuxExplorer`、`@techhalla`、`@aiIgnatius`、`@plasm0`、`@jerrod_lew`、`@Alin_Reaper05`、`@umesh_ai`、`@gillesguerraz`、`@madmadhere`、`@opener_ai`、AI 追光、The Workflow Lab、Blubiu 及 WaytoAGI 社区。第三方收录提示词版权归原作者所有，仓库架构、原创工程手册、工具脚本与 `community/` 开源制片资产采用 [MIT License](./LICENSE) 开源。
+- Contributions of verified Kling 4.5 prompts and open-source short films are welcome! See [`CONTRIBUTING.md`](./CONTRIBUTING.md) and [`CASE_TEMPLATE.md`](./CASE_TEMPLATE.md).
+- Special thanks to the creators and teams who shared public test prompts and benchmarks: `@IamEmily2050`, `@axultan`, `@zhouluobo`, `@towya_aillust`, `@CurieuxExplorer`, `@techhalla`, `@aiIgnatius`, `@plasm0`, `@jerrod_lew`, `@Alin_Reaper05`, `@umesh_ai`, `@gillesguerraz`, `@madmadhere`, `@opener_ai`, AI追光, The Workflow Lab, Blubiu, and the WaytoAGI community. Curated third-party prompts remain copyright of their original authors; repository architecture, engineering playbooks, scripts, Agent Skill, and `community/` productions are released under the [MIT License](./LICENSE).

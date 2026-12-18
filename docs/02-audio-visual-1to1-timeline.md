@@ -1,62 +1,59 @@
-> 🌐 **语言切换**: **简体中文 (当前)** | [English](./02-audio-visual-1to1-timeline.en.md) · [⬅ 返回首页](../README.md)
+> 🌐 **Language**: **English (Current)** | [简体中文](./02-audio-visual-1to1-timeline.zh-CN.md) · [⬅ Back to Home](../README.md)
 
-# 02 · 声画 1:1 秒表咬合、0 白字幕与口型语速工程学 (Audio-Visual 1:1 Timeline)
+# 02 · 1:1 Audio-Visual Timeline, Zero-Subtitles & Speech-Rate Engineering
 
-在制作 15–45 秒带密集剧情对白与系统播报的长镜头漫剧时，最常见三大崩坏是：**① 台词念不完或倍速赶嘴、跨镜串嘴；② 画面底部莫名烧录出白色伪字幕或 UI 框；③ 拟声词被配音员当台词硬念出来**。本指南总结实测百发百中的量化控制规范。
-
----
-
-## 一、长提示词信息密度甜区
-
-在 30–45 秒复杂戏剧段落中：
-- 过短提示词（`< 3,000` 字）难以约束微表情、眼神转移、呼吸起伏与声场层次，容易演成呆板站桩；
-- 实测高还原度的中文导演级分镜脚本甜区为 **9,000～13,500 汉字**（英文约 **15,000～28,000 字符**，远低于 Kling 4.5 的 22,000 非英文 / 52,000 英文字符上限），把笔墨花在**喉结滚动、指节发力、瞳孔失焦、发声腔体共鸣与环境残响**上。
+When producing 15–45s narrative anime clips with multi-character dialogue and system broadcasts, three failures ruin otherwise great renders: **① rushed or spilled-over lip-sync across cuts; ② garbled white subtitles or UI boxes burned into the bottom of the frame; ③ sound-effect words spoken aloud by the voice actor**. Here are the exact quantitative fixes.
 
 ---
 
-## 二、声画时间轴 1:1 绝对闭环铁律
+## 1. Script Length Sweet Spot for 30–45s Drama
 
-### 1. 单一分镜闭环原则（零跨镜拖尾）
-**任何一句带引号的有声对白，必须 100% 在它所属的单一分镜时间窗口内从开口到收音完整演完！**
-- **错误示范**：在一个标着 `01.25–01.75s`（仅 0.5 秒）的分镜小节里塞入 40 字长台词，指望模型自动跨后面 4 个分镜慢慢念完——结果模型要么在 0.5 秒内鬼畜倍速念完，要么切镜后把台词安到不张嘴的对手脸上。
-- **正确示范**：先按语速算出这句台词需要 `3.6 秒`，就把该镜头时间窗设为 `01.20–05.10s`，留出前 `0.2s` 吸气起口与后 `0.25s` 合唇余韵。
-
-### 2. 防意外切特写陷阱（The Cutaway Trap）
-当角色正在露脸讲关键台词时，**切勿在同一时间秒表内描写手部操作或远处道具特写动作**（如 *"边说边伸手推下发光操纵杆"*），否则模型会立刻切一个手部特写打断露脸口型。需要锁脸表演时，该窗口只写面部肌肉、眼神与呼吸；若角色本就在画外或背对，须明确注明 `（画外左侧男声）` 或 `（背对镜头嘶吼，仅见肩背剧烈起伏）`。
+- Under-specified prompts (`< 3,000` CJK / `< 6,000` English chars) leave micro-acting empty, resulting in stiff poses.
+- Our tested high-fidelity sweet spot for 30–45s dramatic segments is **9,000–13,500 Chinese characters** (or **15,000–28,000 English characters**, well within Kling 4.5's 22k/52k limits), investing detail in **throat swallows, knuckle tension, pupil focus shifts, vocal resonance, and room decay**.
 
 ---
 
-## 三、真人电影配音语速红线表
+## 2. The 1:1 Single-Shot Dialogue Closure Rule
 
-写每一句中文对白前，严格按以下实测语速公式核验时长预算：
+### Rule A: Zero Cross-Shot Spillover
+**Every quoted spoken line must start and finish 100% inside its own single camera beat.**
+- **Broken pattern**: Placing a 40-character speech inside a `01.25–01.75s` (`0.5s`) shot header and explaining reactions over the next four shots—the model either speed-raps at 4× speed or animates the wrong character's mouth after the cut.
+- **Correct pattern**: Compute the required duration from the speech-rate table first (e.g., `3.6s`), then size that camera beat to `01.20–05.10s` with `0.2s` inhale lead-in and `0.25s` mouth-close hold.
 
-$$\text{所需最少秒数} = \frac{\text{纯汉字数}}{\text{目标语速}} + N_{\text{省略号/破折号}} \times 0.5\text{s} + 0.3\text{s（起收口余量）}$$
-
-| 情绪与发声状态 | 实测安全语速红线 | 节奏控制要点 |
-| :--- | :---: | :--- |
-| **紧急警告 / 暴怒急吼** | **`≤ 4.0 字/秒`** | 短句顿挫有力，超过 4.2 字/秒即开始吞字粘连 |
-| **正常叙事 / 冰冷系统女声播报** | **`3.2 – 3.8 字/秒`** | 编号数字须注明“按单数字逐位清晰报读”，句间留 `0.3s` 干脆停顿 |
-| **愧疚独白 / 哽咽回忆 / 惊骇齿颤** | **`2.8 – 3.5 字/秒`** | 每个省略号 `……` 必须实打实预留 **`0.4 – 0.6 秒`** 物理换气或抽气停顿 |
-| **重伤濒死 / 漏气嘶哑低语** | **`1.3 – 1.8 字/秒`** | 极慢、夹杂喉间气音，字数宜精简在 2–6 字以内 |
-
-> 仓库附带自动化校验工具 [`scripts/validate_prompt_timing.py`](../scripts/validate_prompt_timing.py)，可一键扫描 `.txt` 提示词中所有时间窗与台词字数比，自动标红超速分镜。
+### Rule B: Avoid the Cutaway Trap
+During a face-locked spoken line, **do not describe hand operations or prop close-ups in the same beat** (e.g., *"pushes the twin glowing throttle levers with gloved hands while speaking"*), or Kling 4.5 will treat that sub-action as an insert cut away from the speaker's face. Keep face-locked dialogue beats strictly focused on facial expression and gaze.
 
 ---
 
-## 四、引号禁区与声音轨道精细编排
+## 3. Empirical Speech-Rate Redlines
 
-1. **严禁给拟声词与无声口型加引号**：
-   - 一旦把 `"咔嚓"`、`"轰隆"`、`"噗嗤"` 或无声口型 `"抱歉"` 放进双引号 `“...”` 或直角引号 `「...」`，Kling 4.5 的语音合成器有极高概率让角色用人声念出“咔嚓”两个字！
-   - **铁律**：全文**只有需要角色/系统真正用嗓子说出口的有声台词才允许使用引号**；物理声效直接用散文描述（如：`伴随清脆的金属碎裂声`、`嘴唇无声张合做出抱歉的口型，不发出一丝人声`）。
-2. **用“全频抽空（Audio Vacuum）”制造核弹级戏剧反差**：
-   - Kling 4.5 默认全程铺满环境音或配乐。最高级的声音设计不是从头响到尾，而是**在致命爆发或诡异反转前 0.5–2.5 秒显式下令抽空低频或全频静音**（例如：`音乐与雷鸣在一帧之内彻底抽空归零，整整 2.5 秒只留铁环滚落深坑的干燥磕碰声` / `末尾加显式 Audio: ..., no background music`）。
+$$\text{Min Window (s)} = \frac{\text{Spoken Units}}{\text{Target Rate}} + N_{\text{ellipsis}} \times 0.5\text{s} + 0.3\text{s (mouth lead/tail)}$$
+
+| Emotional & Vocal State | Safe Max Rate (Mandarin CJK) | Safe Max Rate (English) | Pacing Notes |
+| :--- | :---: | :---: | :--- |
+| **Urgent shout / battle warning** | **`≤ 4.0 chars/s`** | `≤ 2.8 words/s` | Crisp plosives; >4.2 CJK chars/s smears syllables |
+| **Calm dialogue / cold system voice** | **`3.2 – 3.8 chars/s`** | `2.2 – 2.6 words/s` | Instruct IDs to be read digit-by-digit; zero reverb |
+| **Guilt monologue / trembling recall** | **`2.8 – 3.5 chars/s`** | `1.8 – 2.2 words/s` | Reserve **`0.4 – 0.6s`** real breath pause per `……` / `...` |
+| **Mortal wound / breathless whisper** | **`1.3 – 1.8 chars/s`** | `0.9 – 1.3 words/s` | Keep to 2–6 words max; emphasize airflow |
+
+> Run [`scripts/validate_prompt_timing.py`](../scripts/validate_prompt_timing.py) on any `.txt` prompt to audit dialogue rates automatically.
 
 ---
 
-## 五、100% 零烧录白字幕与零 UI 面板抑制指令
+## 4. Strict Quote Hygiene & Dramatic Audio Vacuums
 
-为彻底杜绝画面下方出现 AI 乱码白字幕、人物头顶冒名字框或系统弹窗，请在提示词**开篇总纲**与**系统播报段落**双重加固以下约束：
+1. **NEVER Put Quotes Around Onomatopoeia or Silent Mouthing**:
+   - Wrapping `"clang"`, `"boom"`, `"咔嚓"`, or a silently mouthed `"sorry"` inside quotation marks causes Kling 4.5's TTS synthesizer to read the word aloud as dialogue!
+   - **Rule**: Only lines spoken aloud by a vocal cord belong inside quotes; write foley and silent lip movements in plain prose.
+2. **Weaponize Audio Vacuums (`0.5–2.5s` Total Silence)**:
+   - Command an explicit sub-bass drop or full-spectrum silence right before a fatal strike or shocking reveal, and end dialogue/foley clips with `Audio: ..., no background music`.
+
+---
+
+## 5. 100% Zero-Burned-Subtitle & Anti-UI Guard Block
+
+Place this guard at the top of every narrative prompt (and reiterate on system-voice beats):
 
 ```text
-全片纯净电影宽银幕画面：无标题、无旁白字幕、无底部烧录白字、无屏幕文字、无系统UI弹窗面板、无水印、无片尾卡。提到任何人物姓名、编号或分数时，仅由声音念出，严禁在画面任何位置生成文字或数字。
+Clean edge-to-edge theatrical widescreen frame: no titles, no burned-in white subtitles, no captions, no on-screen text, no HUD/UI windows, no watermarks, no end cards. Any character names, ID numbers, or scores mentioned must be spoken in audio only and never rendered visually on screen.
 ```

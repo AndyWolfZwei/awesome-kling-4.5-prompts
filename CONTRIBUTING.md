@@ -1,3 +1,5 @@
+> 🌐 **语言切换**: **简体中文 (当前)** | [English](./CONTRIBUTING.en.md) · [⬅ 返回首页](./README.md)
+
 # 贡献指南 (Contributing Guide)
 
 欢迎向 **`awesome-kling-4.5-prompts`** 提交你在 **Kling 4.5 Preview** 上实测跑通的高质量提示词、分镜方法论或完整短片开源案例！

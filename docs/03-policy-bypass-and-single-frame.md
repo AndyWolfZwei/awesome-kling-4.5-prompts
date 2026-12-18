@@ -1,3 +1,5 @@
+> 🌐 **语言切换**: **简体中文 (当前)** | [English](./03-policy-bypass-and-single-frame.en.md) · [⬅ 返回首页](../README.md)
+
 # 03 · 单首帧直驱破局与内容风控避坑实录 (Policy Bypass & Single-Frame Strategy)
 
 在制作暗黑奇幻、硬核动作打戏、怪谈惊悚题材时，创作者常遇到两类非预期风控拦截：**① 含激烈战损或怪诞奇观的尾帧在静态图上传/绑定阶段直接被拒；② 明明完全正规的热血/悬疑剧本，提交 12 秒即触发前置文本词表误杀（`content_policy_rejected`）**。以下为经过多轮对照实验验证的合规破局法则。

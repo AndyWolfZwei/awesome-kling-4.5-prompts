@@ -1,3 +1,5 @@
+> 🌐 **语言切换**: **简体中文 (当前)** | [English](./README.en.md) · [⬅ 返回首页](../README.md)
+
 # 社区开源长片与实战项目专区 (Community Open-Source Productions)
 
 这里收录完全开源的多镜头 **Kling 4.5 Preview** 连续短片与漫剧实战项目（包含**未删改万字分镜提示词、输入关键帧、导演审片纠偏笔记、风控避坑对照稿与 1080p 成片 Release 下载**）。欢迎通过 PR 在本目录下提交你的原创短片项目！

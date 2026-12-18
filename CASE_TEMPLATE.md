@@ -1,3 +1,5 @@
+> 🌐 **语言切换**: **简体中文 (当前)** | [English](./CASE_TEMPLATE.en.md) · [⬅ 返回首页](./README.md)
+
 # 标准案例卡片模板 (Case Template)
 
 提交单条 Kling 4.5 Preview 提示词时，请使用以下结构：

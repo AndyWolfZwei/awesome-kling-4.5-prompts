@@ -1,3 +1,5 @@
+> 🌐 **语言切换**: **简体中文 (当前)** | [English](./04-post-production-seamless-cutting.en.md) · [⬅ 返回首页](../README.md)
+
 # 04 · 多段长片无缝缝合、J/L-Cut 声音搭桥与 1080p 超分混音管线 (Post-Production Pipeline)
 
 单次 45 秒虽强，但要合成 **90 秒～3 分钟以上** 的院线级连续叙事短片，若只是用 `ffmpeg concat` 把几段 AI 视频简单硬拼，接缝处必然出现明显的“卡顿停滞、亮度跳变、声音断崖”。本指南提供经逐帧量化检测验证的好莱坞级本地精剪方案（配套脚本见 [`scripts/`](../scripts/)）。

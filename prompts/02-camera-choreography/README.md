@@ -1,3 +1,5 @@
+> 🌐 **语言切换**: **简体中文 (当前)** | [English](./README.en.md) · [⬅ 返回首页](../../README.md)
+
 # 02 · 镜头调度、一镜到底与特殊运镜图鉴 (Camera & Choreography)
 
 本目录聚焦 **Kling 4.5 Preview** 的空间运镜控制：15–45 秒真一镜到底（Single Continuous Take）、首尾双帧落点锁定、极限鱼眼挤压拉伸、手持快切（Smash Cuts）与跨画风无缝转场。

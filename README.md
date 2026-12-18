@@ -1,11 +1,18 @@
+<div align="center">
+
 # Awesome Kling 4.5 Preview Prompts
+
+**可灵 Kling 4.5 Preview 结构化导演级提示词图鉴 · 动作作画与声画同步工程手册 · 开源漫剧实战库**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Model: Kling 4.5 Preview](https://img.shields.io/badge/Model-Kling%204.5%20Preview-00c853.svg)](https://klingai.com)
-[![Curated Prompts](https://img.shields.io/badge/Verified%20Prompts-85%2B%20Full%20Scripts-ff6f00.svg)](#matrix)
+[![Curated Prompts](https://img.shields.io/badge/Verified%20Prompts-101%20Full%20Scripts-ff6f00.svg)](#matrix)
 [![Community Catalog](https://img.shields.io/badge/Indexed%20Cases-397%20Videos-7c4dff.svg)](./index/community_cases_catalog.csv)
 
-**[简体中文](./README.md) | [English](./README.en.md)**
+[![简体中文](https://img.shields.io/badge/🌐_语言-简体中文_(当前)-1f6feb?style=for-the-badge)](./README.md)
+[![English](https://img.shields.io/badge/🌐_Language-English-2ea043?style=for-the-badge)](./README.en.md)
+
+</div>
 
 面向 **可灵 Kling 4.5 Preview**（单次原生 **3–45 秒**、最高 **52,000 英文字符 / 22,000 中文字符** 导演级长剧本、原生 **44.1 kHz 立体声对白/唱跳/拟音**、**480p 草稿确定性升 1080p**）的结构化开源提示词图鉴与实战工程仓库。
 

@@ -1,3 +1,5 @@
+> 🌐 **语言切换**: **简体中文 (当前)** | [English](./README.en.md) · [⬅ 返回首页](../../README.md)
+
 # 04 · 微演技、口型对白与原生唱跳图鉴 (Acting, Lip-Sync & Native Music)
 
 **Kling 4.5 Preview** 默认全片同步生成 `44.1 kHz` 立体声音轨（含角色口型同步语音、环境拟音 Foley 与原生歌声）。本目录收录写实文戏对手戏、年代喜剧对白、地下说唱 Beatbox 与动漫偶像原生唱跳案例。

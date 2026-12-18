@@ -1,3 +1,5 @@
+> 🌐 **语言切换**: **简体中文 (当前)** | [English](./README.en.md) · [⬅ 返回首页](../../README.md)
+
 # 01 · 动作与高密度打戏提示词图鉴 (Action & Sakuga Combat)
 
 本目录收录经 **Kling 4.5 Preview** 实测验证的高密度冷兵器交锋、多人混战、日式 2D 作画（Sakuga）冲击帧与漫画转打戏完整提示词。

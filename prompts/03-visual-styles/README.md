@@ -1,3 +1,5 @@
+> 🌐 **语言切换**: **简体中文 (当前)** | [English](./README.en.md) · [⬅ 返回首页](../../README.md)
+
 # 03 · 多元画风与美学质感图鉴 (Visual Styles & Aesthetics)
 
 本目录按视觉媒介分类收录 **Kling 4.5 Preview** 的风格化标杆案例：中国传统水墨（Shuimo）、高规格 3D 仙侠 CG、日式夸张搞笑颜艺、16mm 复古伪纪录片胶片、克苏鲁科幻巨物与漫画页动态化。

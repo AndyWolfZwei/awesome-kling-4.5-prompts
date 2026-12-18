@@ -1,0 +1,1303 @@
+id,title,creator,category,duration,has_full_prompt,source_url,summary
+C001,漫画页转动画插件工作流演示,Madi ✦,WaytoAGI Verified Case,15s-45s,Yes,https://x.com/madmadhere/status/2132277503318462803,作者让 Astra 调用 Higgsfield 插件生成舞者与镜中自我对打的漫画页，再用 Kling 4.5 转成动画，功能即将上线。
+C002,水法师对光法师：Kling 4.5 动漫打斗,Axultan,WaytoAGI Verified Case,15s-45s,Yes,https://x.com/axultan/status/2132538020817711615,作者用一句提示词让 Higgsfield 插件绘制水法师与光法师的漫画对决，再用 Kling 4.5 动画化并附上视频。
+C003,手绘墨线平涂鱼眼镜头角色变身视频,Emily,WaytoAGI Verified Case,15s-45s,Yes,https://x.com/IamEmily2050/status/2132268398503772345,作者公开 Kling 4.5 Preview 的结构化提示词，定义手绘墨线平涂、鱼眼畸变与角色武器变身，并附上生成视频。
+C004,45 秒日式 2D 动画：神社少女战恶鬼,Emily,WaytoAGI Verified Case,15s-45s,Yes,https://x.com/IamEmily2050/status/2132223767879569417,作者用结构化 JSON 提示词驱动 Kling 4.5 Preview，产出 45 秒日式 2D 动画片段，含少女换装白漆金饰甲胄、薙刀缠风的变身设计。
+C005,外骨骼助行 45 秒一镜到底短片,Dev Khanna,WaytoAGI Verified Case,15s-45s,Yes,https://x.com/CurieuxExplorer/status/2131371895547363675,作者抢先体验 Kling 4.5 Preview，用首尾关键帧提示词单次连续生成 45 秒 1080p 外骨骼协助出行的温情短片。
+C006,Kling 4.5 生成异星生物地底宇航员场景,Alin,WaytoAGI Verified Case,15s-45s,Yes,https://x.com/Alin_Reaper05/status/2131407100454768841,作者用 Kling 4.5 Preview 做出宇宙恐怖风短片，并公开完整英文提示词，含异星有机拱门、半透明膜与头盔微光。
+C007,孩童剪枝与巨大树影的诗意短片,Umesh,WaytoAGI Verified Case,15s-45s,Yes,https://x.com/umesh_ai/status/2131292990962549182,作者用 Kling 4.5 Preview 生成 15 秒诗意庭院短片：孩子举剪刀剪枝，巨大树影的枝条先一步断落、鸟影四散，浇水后复原。
+C008,45 秒一镜到底：东京雨夜走廊的静默与爆发,Emily,WaytoAGI Verified Case,15s-45s,Yes,https://x.com/IamEmily2050/status/2131397988937506943,作者首次测试 Kling 4.5 Preview，用长提示词生成 45 秒一镜到底的东京高层走廊雨夜对峙戏。
+C009,45 秒 18 个快切的忍者武打短片,とうや,WaytoAGI Verified Case,15s-45s,Yes,https://x.com/towya_aillust/status/2131720079981310390,用 Kling 4.5 Preview 生成 45 秒半写实 2.5D 忍者武打戏，18 个快切镜头几乎不停顿，完整提示词已在回复中公开。
+C010,16mm 伪纪录片风格女巫镜头实测,TechHalla,WaytoAGI Verified Case,15s-45s,Yes,https://x.com/techhalla/status/2131864794600812605,作者用 Kling 4.5 Preview 做出 16mm 伪纪录片质感的女巫飞行片段，并在回复贴出含颗粒、漏光与镜头晃动的完整世界设定提示词。
+C011,可灵 4.5 复现 1888 年伦敦客厅喜剧,Emily,WaytoAGI Verified Case,15s-45s,Yes,https://x.com/IamEmily2050/status/2132455644225749331,作者公开结构化 JSON 提示词，用 Kling 4.5 Preview 生成 45 秒英式年代喜剧，两位女士在伦敦客厅对坐饮茶。
+C012,单图生成 33 秒超能力对战短片,Jerrod Lew,WaytoAGI Verified Case,15s-45s,Yes,https://x.com/jerrod_lew/status/2131492523864683001,作者以一张图和一段提示词让 Kling 4.5 Preview 生成 33 秒片段，含对话、悬浮飞行与城市爆炸打斗，动作与切换都很流畅。
+C013,珠宝铜盔少女街头舞剑 30 秒短片,Ignatius,WaytoAGI Verified Case,15s-45s,Yes,https://x.com/aiIgnatius/status/2131774813974696376,作者分享 30 秒电影感提示词案例：戴珠宝铜盔、穿橙色丝绸宇航服的少女在黄昏郊区十字路口挥剑，分镜与光影细节写满。
+C014,Kling 4.5 抢先实测斗牛多镜头,Gilles Guerraz,WaytoAGI Verified Case,15s-45s,Yes,https://x.com/gillesguerraz/status/2131416055134216523,作者用 Kling 4.5 Preview 早期访问版生成斗牛多镜头视频，提到单次最长 45 秒与草稿模式，并原样分享了所用的英文提示词。
+C015,Kling 4.5 生成 45 秒口技说唱,ρŁ𝐀𝔰Ｍʘ,WaytoAGI Verified Case,15s-45s,Yes,https://x.com/plasm0/status/2132137848446804431,作者用两版提示词各生成 45 秒 beatbox 与即兴说唱视频，其中一版完全不给歌词，并公开了包含分镜与镜头运动描述的完整提示词。
+C016,可灵 4.5 Preview 武侠打戏实测,zhouluobo,WaytoAGI Verified Case,15s-45s,Yes,https://x.com/zhouluobo/status/2132689606764003782,作者用可灵 4.5 Preview 生成 30 秒中国古代武侠双人打戏，展示近身搏斗、快慢镜头与真实物理反馈，并附完整提示词。
+C017,六分钟漫画分镜转动画演示,Adil Alimzhanov,WaytoAGI Verified Case,15s-45s,Index,https://x.com/adilinthewild/status/2132317680632009024,作者称用 GPT-6.3 Astra 调 Kling 4.5 Preview，6 分钟先出漫画分镜再转成动画，纯提示词零素材，功能即将上线。
+C018,Kling 4.5 生成 45 秒动漫反派短片,Danioros,WaytoAGI Verified Case,15s-45s,Index,https://x.com/Dani__oros/status/2132211524928508017,作者用 Kling 4.5 Preview 一次性生成 45 秒动漫片段，展示新剧《DO NOT WAKE HER》中反派角色的造型与动态。
+C019,Kling 4.5 单图生成日系动画风短片,JIN,WaytoAGI Verified Case,15s-45s,Index,https://x.com/akuai33/status/2132032184437637246,作者用 Kling 4.5 测试版搭配 Astra 6.3 写提示词，仅凭一张图做出日系动画风短片，坦言风格借鉴 Tapnow 创作者 KF。
+C020,Kling 4.5 图生视频连续实验片段,ArtsvisionGB,WaytoAGI Verified Case,15s-45s,Index,https://x.com/Artsvisiongb/status/2132185229800730888,作者用 Kling 4.5 反复进行图生视频实验，称效果惊人并附上成片片段，但未公开具体提示词与参数细节。
+C021,Kling 4.5 线画风角色表情动画实测,NOBU,WaytoAGI Verified Case,15s-45s,Index,https://x.com/nbykos/status/2131285748259393914,作者仅用提示词在 Kling 4.5 Preview 生成线画风格角色视频，线条风格保持稳定，面部表情细微变化丰富，观感流畅。
+C022,Kling 4.5 新片段效果提升，0:19 处画面逻辑崩坏,Skye Freeman,WaytoAGI Verified Case,15s-45s,Index,https://x.com/Skyebrows/status/2132574470049255778,作者用 Kling 4.5 生成一段视频，认为整体质量比之前明显更好，但 0:19 处出现不合逻辑的画面。
+C023,博主展示称全由 Kling 4.5 生成的动画,ANIME SHOT,WaytoAGI Verified Case,15s-45s,Index,https://x.com/ASCom0/status/2132425731565294060,阿拉伯语博主分享一段称完全由 Kling 4.5 模型生成的动画视频，感叹 AI 水平惊人，并向观众征集看法。
+C024,Kling 4.5 生成视频效果展示,Ryueii,WaytoAGI Verified Case,15s-45s,Index,https://x.com/NatsukaRyueii/status/2132686282782658884,作者发布一段由 Kling 4.5 生成的视频，仅以“is crazy”表达惊叹，未提供具体提示词或制作细节。
+C025,Kling 4.5 打造 45 秒一镜到底动漫短片,Agony,WaytoAGI Verified Case,15s-45s,Index,https://x.com/Agonyframe/status/2132568781553615057,作者与 KodogaAnimation 团队用 Kling 4.5 Preview 做技术向测试，产出 45 秒一镜到底动漫短片，检验长镜头连贯性。
+C026,Kling 4.5 Preview 保持动画角色一致性,Jeff.Studio,WaytoAGI Verified Case,15s-45s,Index,https://x.com/The_3spy_Studio/status/2132577110619463729,作者称用 Kling 4.5 Preview 让 AI 动画中的角色保持一致性，并附上生成的视频片段，认为 2027 年 AI 动画会非常疯狂。
+C027,漫画分镜动画：跳跃化作黑色拖影再回正,Madi ✦,WaytoAGI Verified Case,15s-45s,Index,https://x.com/madmadhere/status/2132286174949695669,作者把 Astra 生成的漫画分镜用 Kling 4.5 Preview 做成动画，第一秒跳跃变黑拖影再回弹，模拟手绘动画技巧。
+C028,Kling 4.5 视频效果获作者称赞,UNKNWN,WaytoAGI Verified Case,15s-45s,Index,https://x.com/404UNKNWN_/status/2132637867381768536,作者发布一段 Kling 4.5 生成的视频并称其为“goat”，正文未说明具体内容，也未提供提示词或制作步骤。
+C029,可灵 4.5 生成的 CG 级镜头演示,焰火,WaytoAGI Verified Case,15s-45s,Index,https://x.com/niulaibaola/status/2132334738216296730,作者用可灵 4.5 Preview 生成影像，称其在镜头调度、动作设计与视觉表现上超出预期，不再机械执行提示词。
+C030,带原始音频输出的法国主题短片,Patrick,WaytoAGI Verified Case,15s-45s,Index,https://x.com/patrickassale/status/2131395415664734523,作者用 Kling 4.5 Preview 制作一支法国主题短片，声音全部来自模型的原始音频输出，并在回复中分享细化情绪描写的建议。
+C031,简洁线条角色与 2.5D 素材操控对比,NOBU,WaytoAGI Verified Case,15s-45s,Index,https://x.com/nbykos/status/2131298472322298022,作者用 Kling 4.5 Preview 对比简洁线条角色与 2.5D、3D 素材，发现前者更易操控，后者动作幅度偏大，怀疑与 Preview 阶段有关。
+C032,Kling 4.5 生成三句日语台词短片,h64g,WaytoAGI Verified Case,15s-45s,Index,https://x.com/h64g_/status/2131573656107332050,作者用 Kling 4.5 Preview 做出一段包含「任務完了」「ニャ」「じゃ逃げよっか？」三句日语台词的短片，并直呼效果超出预期。
+C033,Kling 4.5 让两名外星人讲虚构语言,Patrick,WaytoAGI Verified Case,15s-45s,Index,https://x.com/patrickassale/status/2132118747120804032,作者把一段并不存在的语言交给 Kling 4.5 Preview，生成两名外星人用它对话的视频，配音与画面配合自然。
+C034,Kling 4.5 二维动画背景与景深实测,NOBU,WaytoAGI Verified Case,15s-45s,Index,https://x.com/nbykos/status/2132295216824721850,作者用 Kling 4.5 Preview 生成 2D 动画片段，认为背景信息量、色彩设计与更深的景深更影响最终成片效果。
+C035,用 Suno 配乐试玩 Kling 4.5 短片,Timeless,WaytoAGI Verified Case,15s-45s,Index,https://x.com/Timeless_aiart/status/2132557376536625293,作者用 Suno 搭配 Kling 4.5 做了一次试玩，并附上生成的视频片段，未透露具体提示词与流程细节。
+C036,博主晒 Kling 4.5 生成动画短片,INK,WaytoAGI Verified Case,15s-45s,Index,https://x.com/0xInk_/status/2132316492444377377,作者附上一段 Kling 4.5 生成的动画视频并感叹效果惊人，但未给出提示词与制作细节，难以复现。
+C037,Kling 4.5 生成角色眼部特写镜头,NOBU,WaytoAGI Verified Case,15s-45s,Index,https://x.com/nbykos/status/2131291897218117801,作者用 Kling 4.5 Preview 做出一段角色眼部特写视频，重点呈现眼神的情绪表达与细腻质感。
+C038,AI 动漫打斗能推到多远？Kling 4.5 演示,DStudioproject,WaytoAGI Verified Case,15s-45s,Index,https://x.com/D_studioproject/status/2132509219450765490,视频展示 GPT-6.3 Astra 与 Higgsfield Kling 4.5 组合生成的 AI 动漫打斗场景，作者称其成为新宠并强调低价。
+C039,Kling 4.5 生成视频音效演示,Patrick,WaytoAGI Verified Case,15s-45s,Index,https://x.com/patrickassale/status/2132415891757236635,作者附上 Kling 4.5 Preview 生成的视频，提醒开声音并看到结尾，并在回复中称音质表现令人惊讶。
+C040,同提示词对比：Kling 4.5 动画更稳,qav,WaytoAGI Verified Case,15s-45s,Index,https://x.com/qavhel/status/2132540001959501993,作者用同一提示词对比 HappyWan 与 Kling 4.5，称 Kling 人物不形变、编舞更到位，并附对比视频。
+C041,Kling 4.5 抢先实测大规模战斗场面,Fathela Esq,WaytoAGI Verified Case,15s-45s,Index,https://x.com/AmControo/status/2131359281182077313,作者抢先体验 Kling 4.5 Preview，生成大规模战斗与华丽特效场面，认为其视觉冲击接近大银幕级别制作水准。
+C042,创作者用 Kling 4.5 Preview 生成角色短片,enigmatic_e,WaytoAGI Verified Case,15s-45s,Index,https://x.com/8bit_e/status/2132593409974034909,X 用户 @8bit_e 发布一段标注 Kling 4.5 Preview 的角色生成视频，正文只表达对 Doomsday 的期待，未给出提示词。
+C043,Kling 4.5 生成机甲入侵日本短片,ojiji,WaytoAGI Verified Case,15s-45s,Index,https://x.com/ojiji2025/status/2131881049869402559,作者用 Kling 4.5 Preview 生成机甲入侵日本的短片，片中角色以流利日语开口说话，整体完成度颇高。
+C044,Kling 4.5 成片逼真到被质疑,NOBU,WaytoAGI Verified Case,15s-45s,Index,https://x.com/nbykos/status/2131304368188330094,作者发布用 Kling 4.5 Preview 生成的视频，画面真实到发帖反问哪里像 AI 生成，并推测其可能融合了 3D 运动输出。
+C045,Kling 4.5 制作日式恐怖短片,Hideyuki Ashizawa,WaytoAGI Verified Case,15s-45s,Index,https://x.com/h_ashizawaJP/status/2131798530524410233,作者使用 Kling 4.5 Preview 生成一支日式恐怖风格短片并附上成片，原文与回复均未公开具体提示词。
+C046,漫画页一键动画化：Kling 4.5 效果展示,Tess,WaytoAGI Verified Case,15s-45s,Index,https://x.com/tessmoro/status/2132508682747261372,作者展示用 Kling 4.5 将漫画页转成动画的片段，称现在任何人都能上手，并附上生成视频。
+C047,Kling 4.5 抢先实测大片级战斗场面,Lily Collins,WaytoAGI Verified Case,15s-45s,Index,https://x.com/Lily_collins3/status/2131380023256842666,作者在正式发布前抢先体验 Kling 4.5 Preview，生成大规模战斗、爆炸特效与高强度动作镜头，并与 Seedance 2.5 对比。
+C048,Kling 4.5 一次生成 45 秒画风稳定,松丸 彗吾(keigo matsumaru),WaytoAGI Verified Case,15s-45s,Index,https://x.com/k_matsumaru/status/2131549642278281398,作者用 Kling 4.5 Preview 一次生成 45 秒视频，称画风一致性与动作流畅度提升明显，并期待后续 60 秒版本。
+C049,抢先实测 Kling 4.5 Preview 的 2D 动画表现,Jin.B,WaytoAGI Verified Case,15s-45s,Index,https://x.com/opener_ai/status/2132459490075164842,作者用 Kling 4.5 Preview 的早期权限实测写实画面，认为其真正强项在动漫，并展示自己制作的 2D 动画作品。
+C050,Kling 4.5 生成油彩风动画短片,NOBU,WaytoAGI Verified Case,15s-45s,Index,https://x.com/nbykos/status/2131333549622218893,作者用 Kling 4.5 Preview 生成油彩风动画短片，称模型可能性无限；回复中提到只对过度运动的部分做了微调。
+C051,机甲摧毁城市的动态场景直出演示,ojiji,WaytoAGI Verified Case,15s-45s,Index,https://x.com/ojiji2025/status/2132243128476426499,作者用 Kling 4.5 Preview 生成了机甲在城市中大肆破坏的动态视频场景，展示模型直出的画面质感与运动表现。
+C052,剪纸拼贴动画演示，层叠光影与纸感深度,Yaseen Khan Gul,WaytoAGI Verified Case,15s-45s,Index,https://x.com/YaseenK7212/status/2131805856761004141,使用 Kling 4.5 Preview 生成剪纸拼贴风格动态画面，纸张层叠光影与纵深质感突出，作者称已达 SOTA 水平。
+C053,Kling 4.5 内测上手：45 秒长镜头生成,TechHalla,WaytoAGI Verified Case,15s-45s,Index,https://x.com/techhalla/status/2131699904825184617,作者获 Kling 4.5 Preview 早期权限并放出成品，称提示词遵循与电影化叙事强，单次可生成 45 秒，支持 480p 草稿到 1080p。
+C054,Kling 4.5 视频显 3D 动画式动态,NOBU,WaytoAGI Verified Case,15s-45s,Index,https://x.com/nbykos/status/2131296003777294407,作者观察 Kling 4.5 Preview 生成的片段，指出结尾手部颤抖等动作带有明显的 3D 动画特征，怀疑它不只是纯视频生成模型。
+C055,Kling 4.5 Preview 镰仓夏日海岸短片,𝗦𝗮𝗻𝗶𝗮,WaytoAGI Verified Case,15s-45s,Index,https://x.com/saniaspeaks_/status/2131725179638157774,Kling 4.5 Preview 生成镰仓海岸、弹珠汽水、少女与驶过列车的夏日画面，色彩清透、光线细腻，节奏松弛富有电影感。
+C056,Kling 4.5 摇镜越过百叶窗接住笑声,Manish Kumar Shah,WaytoAGI Verified Case,15s-45s,Index,https://x.com/manishkumar_dev/status/2131658851086995938,作者分享实测片段，Kling 4.5 Preview 用快速摇镜越过百叶窗切入人物笑声，镜头调度与角色表演被赞导演级。
+C057,Kling 4.5 首测 45 秒 1080p 视频,OrctonAI,WaytoAGI Verified Case,15s-45s,Index,https://x.com/OrctonAI/status/2131341408787116173,作者首次测试 Kling 4.5 Preview，用首帧生成 45 秒 1080p 视频，称久违地被作品逗笑，认为 Kling 强势回归。
+C058,Kling 4.5 风格化 2D 动画与角色表演,Sarah,WaytoAGI Verified Case,15s-45s,Index,https://x.com/SyntheSarah/status/2131675707235328434,作者放出 Kling 4.5 Preview 生成的风格化 2D 动画，动态图形干净利落、角色表演有表现力，称其重回 SOTA 竞争行列。
+C059,CapCut 展示 Kling 4.5 生成中国奇幻场景,Grace AI,WaytoAGI Verified Case,15s-45s,Index,https://x.com/Grace_AI_/status/2132557038173761613,Grace_AI_ 发布一段中国奇幻风视频，含飘逸丝绸、发光器物与古寺场景，并预告 Kling 4.5 Preview 即将上线 CapCut，未附提示词。
+C060,Kling 4.5 预览版角色表演与运镜演示,Kevin,WaytoAGI Verified Case,15s-45s,Index,https://x.com/KevinVailAI/status/2131851242016239761,作者分享 Kling 4.5 Preview 生成的演示视频，认为角色表演、镜头运动与画面控制已达 SOTA 水准，可与 Seedance 2.5 竞争。
+C061,Kling 4.5 一次成片 45 秒 480p 预览,Ozan Sihay,WaytoAGI Verified Case,15s-45s,Index,https://x.com/ozansihay/status/2131425477701308842,作者称用 Kling 4.5 Preview 一次性生成 45 秒 480p 视频并晒出成品，回复中提到参考视频生视频功能尚未上线。
+C062,Kling 4.5 电影化短片实测,Patrick,WaytoAGI Verified Case,15s-45s,Index,https://x.com/patrickassale/status/2131526475207655849,作者附上用 Kling 4.5 Preview 生成的电影化视频，称把影像尝试推得更远，正文未展开具体画面细节。
+C063,Kling 4.5 预览版多帧画面留后期空间,A.I.Warper,WaytoAGI Verified Case,15s-45s,Index,https://x.com/AIWarper/status/2132277919460495847,作者用 Kling 4.5 Preview 生成视频并展示多帧画面，坦言仍有瑕疵，但可用于修复的优质素材最多，评为同类最佳。
+C064,Kling 4.5 生成东方庆典群像,Dipti Sharma,WaytoAGI Verified Case,15s-45s,Index,https://x.com/Diptish09/status/2131735440579506319,作者展示用 Kling 4.5 Preview 生成的东方庆典大场面，服装、面部细节、层叠传统装饰与人群同步仪式动作均由模型完成。
+C065,Kling 4.5 手绘风 2D 片段实测,Emma,WaytoAGI Verified Case,15s-45s,Index,https://x.com/Emmma___0/status/2131664242067783704,作者用 Kling 4.5 生成手绘风格 2D 片段，称笔触与细节保持一致、运镜控制强，可与 HappyWan 竞争。
+C066,Kling 4.5 极限动作短片实测,ArtsvisionGB,WaytoAGI Verified Case,15s-45s,Index,https://x.com/Artsvisiongb/status/2132271957051916341,作者用 Kling 4.5 Preview 尽可能堆入高密度动作，画面依旧稳定成立，并表示会继续压测模型极限。
+C067,42 秒霓虹线条 2D 动画：公寓墙内多户故事,Melisa♡,WaytoAGI Verified Case,15s-45s,Index,https://x.com/xmliisu/status/2131797976766963834,Kling 4.5 Preview 生成 42 秒霓虹线条风格 2D 动画，同一公寓墙内多户故事并行，运镜与动作连续性流畅。
+C068,Kling 4.5 一次生成父子四格照视频,Bitgurny,WaytoAGI Verified Case,15s-45s,Index,https://x.com/beatjurny/status/2131380818996277604,作者提前体验 Kling 4.5 Preview，一次生成 45 秒视频，记录与爸爸拍四格照的日常，感叹拍成一张合照真不容易。
+C069,Kling 4.5 抢先实测 45 秒无配乐生成,ICO,WaytoAGI Verified Case,15s-45s,Index,https://x.com/ICO_AIvideo/status/2131500033526960208,日本创作者以关键帧在 Kling 4.5 Preview 生成 45 秒视频，参考图风格保持更稳，成片不再附带多余 BGM，速度感讨喜。
+C070,Kling 4.5 生成歌词对口型演唱片段,Melis✨,WaytoAGI Verified Case,15s-45s,Index,https://x.com/miilesus/status/2131785424183996543,先用 Midjourney V9 出图、GPT Astra 6.3 撰写含歌词的提示词，再由 Kling 4.5 Preview 生成口型精准的演唱视频。
+C071,Kling 4.5 生成巨龙摧毁城堡场面,Vipin Gautam (Viipin I Gautam),WaytoAGI Verified Case,15s-45s,Index,https://x.com/viipin8/status/2131720744417845364,用 Kling 4.5 Preview 生成巨龙、骑士与城堡的奇幻片段，建筑倒塌与碎石飞溅自然，规模与压迫感透过屏幕可感。
+C072,Kling 4.5 Preview 联手 Astra 6.3 首次测试,HAL2400 | AI Visual Creator,WaytoAGI Verified Case,15s-45s,Index,https://x.com/HAL2400_AI/status/2132376756342677575,作者首次用 Kling 4.5 Preview 配合 Astra 6.3 做测试，直言 KLING 的表现依旧强悍。
+C073,Kling 4.5 Preview 三段电影感测试,Nelly;,WaytoAGI Verified Case,15s-45s,Index,https://x.com/nrqa__/status/2132057385887990154,抢先体验 Kling 4.5 Preview 完成三段测试：45 秒一镜城市倾斜、雾中双骑士交锋、雨中手持追火车，称已可比 Seedance 2.5。
+C074,Kling 4.5 中国龙降临古建筑雷电场面,Leonardo,WaytoAGI Verified Case,15s-45s,Index,https://x.com/MrOnsase/status/2131725453903774033,中国龙降临古建筑场景，雷电缠绕龙身、闪电划破天空，复杂特效大幅运动时背景建筑纹理与细节依然清晰。
+C075,azed_ai 首发实测 Kling 4.5 生成视频,Amira Zairi,WaytoAGI Verified Case,15s-45s,Index,https://x.com/azed_ai/status/2131850417709679081,作者用 Kling 4.5 完成首次测试并放出生成视频，直言效果很好，但未公开具体提示词。
+C076,随手丢素材测试 Kling 4.5 生成片段,Glitter Gal,WaytoAGI Verified Case,15s-45s,Index,https://x.com/GlitterPixely/status/2132308542375837805,作者称只是随手把东西丢给 Kling 4.5 Preview 测试并附上生成视频，正文未描述画面内容，提示词表示放在评论区但未附上。
+C077,Kling 4.5 首尾帧生成变身战斗动画,さんかくてん,WaytoAGI Verified Case,15s-45s,Index,https://x.com/sankakuten91256/status/2132072305782395336,用 Kling 4.5 Preview 的首尾帧功能制作变身战斗动画，作者表示 1080p 渲染耗时较长。
+C078,Kling 4.5 街头舞蹈生成与无痕转场,Chidanand Tripathi,WaytoAGI Verified Case,15s-45s,Index,https://x.com/thetripathi58/status/2131753198268645842,一段街舞片段展现高难度动作、节奏化运镜与几乎无痕的转场，编舞与剪辑节奏紧贴视觉节拍。
+C079,Kling 4.5 Preview 生成高速凌厉打斗场面,Doreen,WaytoAGI Verified Case,15s-45s,Index,https://x.com/dee_naliaks/status/2132498622650671365,作者展示 Kling 4.5 Preview 生成的打斗片段，动作快速凌厉、衔接流畅，画面满屏动作仍能真实对招。
+C080,Kling 4.5 Preview 角色表情自然度体验,Mr Alex Bitoshi,WaytoAGI Verified Case,15s-45s,Index,https://x.com/ALT_WHALES_/status/2131400426381856977,作者提前体验 Kling 4.5 Preview，认为角色表情、反应与情绪变化自然不僵硬，细节改变整场氛围。
+C081,巨型机器人正面对撞的生成视频,Hannah Brooks,WaytoAGI Verified Case,15s-45s,Index,https://x.com/HBrooksLive/status/2131721115387245030,Kling 4.5 Preview 生成未来城市全景与两台巨型机器人正面对撞，机械运动、冲击力与重量感表现超出预期。
+C082,漫画分镜转恋爱喜剧动画短片,Axultan,WaytoAGI Verified Case,15s-45s,Index,https://x.com/axultan/status/2132441935650672660,作者用 GPT-6.3 Astra 搭配 Higgsfield Kling 4.5 Preview，把漫画分镜转成恋爱喜剧动画，称这套组合的表现超出预期。
+C083,双巨型机甲剑刃对撞动画，镜头过渡顺滑,Deborah,WaytoAGI Verified Case,15s-45s,Index,https://x.com/n__deborah/status/2132499637143732538,作者用 Kling 4.5 Preview 生成两具巨型机甲挥剑对撞的视频，火花与金属撞击的重量感突出，镜头转场顺滑自然。
+C084,试玩 Kling 4.5 手绘动画打斗片段,Madi ✦,WaytoAGI Verified Case,15s-45s,Index,https://x.com/madmadhere/status/2132616929206755554,作者实测 Kling 4.5 动画，称手绘节奏到位、画面无变形，打斗编排出色，并附上生成视频。
+C085,直升机空战 45 秒连贯跟拍长镜头,Ace,WaytoAGI Verified Case,15s-45s,Index,https://x.com/nijokestu/status/2132526349344530564,作者用 Kling 4.5 Preview 生成直升机空中缠斗，镜头跟随动作、机体机动衔接自然，45 秒内无明显乱动与硬切，整体电影感强。
+C086,漫画页转动画：一条提示词出成片,Tess,WaytoAGI Verified Case,15s-45s,Index,https://x.com/tessmoro/status/2132619326587113668,作者先用 GPT-6.3 Astra 生成漫画页，再用一条提示词在 Higgsfield Kling 4.5 上把漫画页做成动画视频。
+C087,45 秒油画质感提线木偶长镜头,Lex,WaytoAGI Verified Case,15s-45s,Index,https://x.com/lexx_aura/status/2131800277359489059,作者用 Kling 4.5 Preview 生成 45 秒深红油画风格提线木偶长镜头，笔触全程稳定，认为其风格化输出已可比肩 Seedance 2.5。
+C088,喷火女郎的一天：Kling 4.5 早期测试,Theoretically Media,WaytoAGI Verified Case,15s-45s,Index,https://x.com/TheoMediaAI/status/2131483865239740846,作者用 Kling 4.5 Preview 早期权限制作 45 秒喷火女郎短片，并分享用分镜图配合忽略首帧提示词伪造多镜头的旧技巧。
+C089,Kling 4.5 多风格恐惧主题转换,Koldo Huici,WaytoAGI Verified Case,15s-45s,Index,https://x.com/koldo2k/status/2131847671451357377,作者以「拥抱恐惧」为主题，用 Kling 4.5 Preview 将同一画面切换成多种视觉风格并放出成片。
+C090,Kling 4.5 动漫风格生成片段,Sofey,WaytoAGI Verified Case,15s-45s,Index,https://x.com/Sofey_AI/status/2132449140449906998,作者放出用 Kling 4.5 生成的动漫风格视频片段，仅以一句感叹表达对画面表现的惊讶，未附提示词。
+C091,Kling 4.5 生成做意面视频,Amira Zairi,WaytoAGI Verified Case,15s-45s,Index,https://x.com/azed_ai/status/2132150511684182388,作者用 Kling 4.5 Preview 生成一段做意面的视频，并在回复中称这次手部小动作处理比以往明显更好。
+C092,Kling 4.5 先行体验动画画风,Mankyu | AI動画生成,WaytoAGI Verified Case,15s-45s,Index,https://x.com/manaimovie/status/2131320508398575853,作者放出 Kling 4.5 Preview 先行体验生成的动画风片段，称该画风在多款模型中试过，首次得到这样的表现。
+C093,45 秒武侠动画一次生成箭雨打斗,KOLOVESKI,WaytoAGI Verified Case,15s-45s,Index,https://x.com/koloveski/status/2131721146731257959,作者展示一次生成的 45 秒武侠动画，从箭雨齐发到流畅打斗和人物表情全程保持一致，运镜有专业导演感。
+C094,Kling 4.5 复刻 80 年代赛璐珞驾驶舱,角煮星丸,WaytoAGI Verified Case,15s-45s,Index,https://x.com/_3912657840/status/2131407771799265732,作者以单张图作起始帧，用 Kling 4.5 Preview 生成驾驶舱玻璃笔刷抖动、赛璐珞阴影与色块错位的 80 年代动画质感片段。
+C095,旧书特写测试字体清晰与光影控制,Elara Grace,WaytoAGI Verified Case,15s-45s,Index,https://x.com/ElaraGrace_AI/status/2131674320930050423,用 Kling 4.5 Preview 生成旧书特写镜头，检验画面中字体清晰度与风格化光影，并与 Seedance 2.5 对比效果。
+C096,Kling 4.5 抢先实测：480p 草稿流程,TSUBAKI,WaytoAGI Verified Case,15s-45s,Index,https://x.com/AI__TSUBAKI/status/2131282292756852950,作者抢先实测 Kling 4.5 Preview，认为画质较 4.0 明显提升，并演示先用 480p 草稿验证构思、再以 1080p 渲染同一镜头的流程。
+C097,Kling 4.5 预览版 45 秒长视频实测,Déborah,WaytoAGI Verified Case,15s-45s,Index,https://x.com/dvorahfr/status/2131393364805235195,作者获得 Kling 4.5 Preview 测试资格，展示 3 至 45 秒时长及 480p 草稿转 1080p 成片的实测视频，并向网友征集看法。
+C098,Kling 4.5 让角色跨出画框的梦境短片,Raj,WaytoAGI Verified Case,15s-45s,Index,https://x.com/raj89694/status/2131736594839392321,作者用 Kling 4.5 Preview 把荒诞梦境做成完整短片，角色跨出画框边界，动作自然、运镜有设计。
+C099,作者用 Kling 4.5 生成短片称效果不错,はさまるスタジオ (Hasamaru Studio),WaytoAGI Verified Case,15s-45s,Index,https://x.com/hasamaru_studio/status/2131461471959949502,作者用 Kling 4.5 Preview 生成一段视频并附在帖中，正文仅以日文表示效果相当不错，未披露具体制作细节。
+C100,Kling 4.5 与 4.0 同提示词动态对比,Int.Lab,WaytoAGI Verified Case,15s-45s,Index,https://x.com/IntLab0000/status/2131351328920392128,作者用相同提示词分别以 Kling 4.0 与 4.5 Preview 生成视频，4.5 版动作更丰富、更具动态感。
+C101,Kling 4.5 特写镜头内三种造型自然切换,WasifAI,WaytoAGI Verified Case,15s-45s,Index,https://x.com/doctorwasif/status/2131651827297132767,作者分享预览版生成的特写视频：同一镜头里角色完成三种造型切换，表演细腻自然，认为其重回 SOTA，与 Seedance 2.5 并列。
+C102,Kling 4.5 雨夜天台一镜到底打斗场面,Iris,WaytoAGI Verified Case,15s-45s,Index,https://x.com/xIrissy/status/2131782949830041863,预览版生成雨夜天台一镜到底打斗，镜头环绕跟随金属手提箱对峙两名蒙面人，动作编排清晰、细节稳定，作者认为胜过 Seedance 2.5。
+C103,Kling 4.5 擂台格斗场景第二支实测,ojiji,WaytoAGI Verified Case,15s-45s,Index,https://x.com/ojiji2025/status/2131707378940727722,作者用 Kling 4.5 Preview 生成第二支视频，在擂台格斗场景中实测打斗表现，称结果没有让人失望。
+C104,Kling 4.5 预览版大场面动作戏抢先看,Luis Enzo,WaytoAGI Verified Case,15s-45s,Index,https://x.com/techluisenzo/status/2131730486523494452,作者提前体验预览版动作片段，涵盖大规模战斗、近身格斗与高速追逐，场面规模宏大、特效充足，动作激烈却保持连贯。
+C105,Kling 4.5 一句话提示词生成高张力打斗,南鸢 nuyoah,WaytoAGI Verified Case,15s-45s,Index,https://x.com/nanyuan0412/status/2132500804649271638,作者称只用一段简单粗暴的提示词，就让 Kling 4.5 Preview 直出打斗视频，打斗张力、特效演出与镜头表现力都超出预期，并附上成片。
+C106,Kling 4.5 简单提示词生成电影感场面,Nijol,WaytoAGI Verified Case,15s-45s,Index,https://x.com/Nijol71/status/2131746218803941853,作者称预览版只需简单创意提示，就能生成角色走入戏剧场景、城市追逐与电影感动作段落，无需逐帧描述每个动作。
+C107,Kling 4.5 单图生成 45 秒赛博朋克片,OrctonAI,WaytoAGI Verified Case,15s-45s,Index,https://x.com/OrctonAI/status/2131813447860191238,作者用 Kling 4.5 Preview 从单张图生成 45 秒 1080p 赛博朋克视频，称动作、一致性与声音较旧版提升明显。
+C108,第一人称末世战场坦克巨兽混战,Buba Koda,WaytoAGI Verified Case,15s-45s,Index,https://x.com/BubaKoda/status/2131721185490854385,作者发布全屏末世战场视频，坦克、战机、巨兽与爆炸交叠，第一人称运镜依旧平稳，关键动作清晰可辨。
+C109,红蓝警灯第一人称 POV 紧张感演示,COLAW,WaytoAGI Verified Case,15s-45s,Index,https://x.com/ColawMide/status/2131733823528575284,作者用红蓝闪烁警灯与第一人称视角演示，环境光随运镜变化，仅几个镜头便营造出被捕般的紧张沉浸感。
+C110,Kling 4.5 预览版动作演示抢先看,AI FREAK@AI最新情報をお届け,WaytoAGI Verified Case,15s-45s,Index,https://x.com/AiFreak_tool/status/2131337188466217262,日本创作者提前试用 Kling 4.5 Preview，附上一段动作场面演示视频，惊叹其动作表现并期待重回视频生成王座。
+C111,单图生成 30 秒餐厅广告短片,Jerrod Lew,WaytoAGI Verified Case,15s-45s,Index,https://x.com/jerrod_lew/status/2131612050162102355,仅凭一张首帧图，Kling 4.5 Preview 生成 30 秒餐厅广告，包含全部画面、背景音乐与主厨采访镜头。
+C112,Kling 4.5 与 HappyWan 动画对比实测,Sac,WaytoAGI Verified Case,15s-45s,Index,https://x.com/Saccc_c/status/2132569826673766787,作者用相同提示词对比 Higgsfield Kling 4.5 与 HappyWan，认为前者镜头更具电影感，速度、惯性、受力与转场处理更自然，并附对比视频。
+C113,可灵 4.5 Preview 风格化视频实测,歸藏(guizang.ai),WaytoAGI Verified Case,15s-45s,Index,https://x.com/op7418/status/2132688835054354440,X 用户 op7418 实测可灵 4.5 Preview，称其风格化视频表现不错并附上生成片段，但未提供可复现的提示词。
+C114,手绘动画风夕阳打水漂对决,Renoise,WaytoAGI Verified Case,15s-45s,Index,https://x.com/renoiseai/status/2132393858000646239,Renoise 用可灵 4.5 Preview 制作手绘动画短片，夕阳下一石一河，与对岸对手展开打水漂较量，并配有音效。
+C115,GPT-6.3 Astra 联手 Kling 4.5 做动画短片流,余温,WaytoAGI Verified Case,15s-45s,Index,https://x.com/gkxspace/status/2132687416901386448,作者演示 Astra 出分镜漫画、Kling 4.5 转成动画的多画风打斗短片，并给出先用 480p 草稿、后用 1080p 出成片的两步流程。
+C116,Kling 4.5 Preview 动画效果演示,南鸢 nuyoah,WaytoAGI Verified Case,15s-45s,Index,https://x.com/nanyuan0412/status/2132546160942363039,作者用 Kling 4.5 Preview 展示了可实现多种效果的动画画面，称人人都能制作动画的时代即将到来。
+C117,单提示词生成 45 秒原创动画修补夜空的人,kinnacheung,WaytoAGI Verified Case,15s-45s,Index,https://x.com/kinnacheung/status/2132717723935494311,作者用 GPT-6.3 Astra 与 Higgsfield 的 Kling 4.5，仅凭一段提示词、无参考图，就生成 45 秒原创动画短片。
+C118,Kling 4.5 Preview 一张图生成 45 秒一镜到底,波妞PONYO,WaytoAGI Verified Case,15s-45s,Index,https://x.com/ponyodong/status/2132666757714411672,实测用一张图单次生成 45 秒连贯镜头，高爆发动作、追逐翻腾中主体锁定稳定，人物与画面连贯度表现突出。
+C119,三小时用可灵 4.5 搓出短片,sleepy,WaytoAGI Verified Case,15s-45s,Index,https://x.com/sleepy0x13/status/2131589746812129759,作者拿到可灵 4.5 内测资格后，花 3 小时做出一部短片，直言效果超出预期，看到成片后震惊瘫坐。
+C120,可灵 4.5 生成便利店题材动画短片,루팅TV,WaytoAGI Verified Case,15s-45s,Index,https://x.com/RootingTV/status/2132776217548144753,创作者用 Renoise 上的 Kling 4.5 Preview 一次生成 45 秒动画，呈现便利店店员遭混混骚扰后反击的强动感场面与复杂运镜。
+C121,可灵 4.5 制作火星登陆反转短片,ojiji,WaytoAGI Verified Case,15s-45s,Index,https://x.com/ojiji2025/status/2132458613843345474,作者用可灵 4.5 Preview 制作火星主题短片，画面中的人并非首批火星居民，作者打趣未来定居会更轻松。
+C122,可灵 4.5 配 GPT 写分镜做动画,Berryxia.AI,WaytoAGI Verified Case,15s-45s,Index,https://x.com/berryxia/status/2132706147828384061,作者称 Kling 4.5 Preview 在动画生成上表现突出，并搭配 GPT-6.3 Astra 撰写分镜，附上一段动画成片作为演示。
+C123,Midjourney V9 加可灵 4.5 视频实测,Michael Lee,WaytoAGI Verified Case,15s-45s,Index,https://x.com/MichaelLee009/status/2132758918732329393,创作者把 Midjourney V9 生成的画面交给可灵 4.5 做成视频，称整段拉完进度条仍难淡定，展示图生视频的实际观感。
+C124,Kling 4.5 一条直出 45 秒打斗短片,古一,WaytoAGI Verified Case,15s-45s,Index,https://x.com/MANISH1027512/status/2132747960882807076,作者用 Higgsfield Kling 4.5 一次生成 45 秒动作打斗，切镜、跟拍与拳脚打击音效同步产出，中间不剪，仅另配 Suno 音乐。
+C125,两张图一条过：可灵 4.5 首尾帧实测,古一,WaytoAGI Verified Case,15s-45s,Index,https://x.com/MANISH1027512/status/2132774632201847127,作者用两张图配合可灵 4.5 一次成片，认为目前仅支持首尾帧、尚缺全能参考，分镜与提示词交由 GPT-6.3 Astra 完成。
+C126,可灵 4.5 演绎焦虑与冲突的情感动画,루팅TV,WaytoAGI Verified Case,15s-45s,Index,https://x.com/RootingTV/status/2132786271428960632,创作者用 Kling 4.5 Preview 生成情绪向动画，刻画不安与矛盾交织的心理状态，展示细腻表演与复杂镜头调度。
+C127,Kling 4.5 一次生成 30 秒日漫短片,Jack,WaytoAGI Verified Case,15s-45s,Index,https://x.com/Jackmudr/status/2132424610163327108,30 秒日漫风格短片由 Kling 4.5 Preview 一次性生成、无后期剪辑，人物动作、分镜切换与追逐硬币的剧情连贯，角色一致性稳定。
+C128,Kling 4.5 抢先体验生成视频,猫投鹰 (鹰哥),WaytoAGI Verified Case,15s-45s,Index,https://x.com/ThanksuTrump/status/2132444439029379338,作者分享一段 Kling 4.5 生成的视频，直言效果离谱看到发愣，并向网友征集试用后的第一感受。
+C129,巨型鼠标追打社畜的 45 秒脑洞短片,楊哥 | Yang Onchain,WaytoAGI Verified Case,15s-45s,Index,https://x.com/YangOnchain/status/2132734833529082271,Renoise 首发 Kling 4.5 Preview：打工人被巨型鼠标拖着满城跑，四种光标轮番登场，45 秒一次直出，人脸与大场面运镜都稳。
+C130,45 秒一镜到底的卧室起飞镜头,波妞PONYO,WaytoAGI Verified Case,15s-45s,Index,https://x.com/ponyodong/status/2132667444850499629,用 Kling 4.5 Preview 生成 45 秒一镜到底的起飞戏，高速动作的挤压拉伸、拖影与画面连贯度表现稳定，由 Renoise 首发。
+C131,Kling 4.5 动漫实测：6 组产出配完整提示词,ADK(AI Anime),WaytoAGI Verified Case,15s-45s,Index,https://www.youtube.com/watch?v=3MxG2a_ddoM,作者用 Kling 4.5 做 4 段文生视频与 2 段图生视频测试，每段片段旁同步展示完整提示词，并给出工具定位判断。
+C132,Kling 4.5 对决 Seedance 2.5：九轮同题首测,AI Videos Lab,WaytoAGI Verified Case,15s-45s,Index,https://www.youtube.com/watch?v=qtYNGM9tfd4,同一提示词逐字不变跑满九轮，两个模型各只取首条生成结果，画面同步展示完整提示词与九组对比片段。
+C133,场面,WaytoAGI 模型档案,WaytoAGI Verified Case,15s-45s,Index,https://www.waytoagi.com/p/model-archive/kling45-preview/#case-daba17225baa,战火中的下午茶 ：30 秒。爆炸的火光里，戴面纱的女子端着茶杯，穿盔甲的骑士从烟尘中起身，窗台上的猫守着一只茶杯。
+C134,Kling 4.5 电影运镜与动作特效（@AI__TSUBAKI · 45s）,@AI__TSUBAKI,Cinematic Camera & Action VFX,45s,Index,https://x.com/AI__TSUBAKI,"Kling 4.5 Preview
+- Up to 45s in one generation
+- Stronger motion and camera work
+- Better texture, text, music and SFX
+- Draft Mode: test i"
+C135,日区创作者 @studio_oneroom：电影运镜与动作特效（45s）,@studio_oneroom,Cinematic Camera & Action VFX,45s,Index,https://x.com/studio_oneroom,"Kling 4.5 Preview 先行体験
+
+結構、何本も生成して試しましたけど Kling 4.5 マジで素晴らしいです。
+
+・まず絵が素晴らしいです。この映像は完全にt2vでプロンプトのみで生成しています。
+・プロンプトの通りがとてもいいです。この映像もかなりのカット数にな"
+C136,日区创作者 @renataro9：电影运镜与动作特效（45s）,@renataro9,Cinematic Camera & Action VFX,45s,Index,https://x.com/renataro9,"THE FLOWER THIEF｜花泥棒 🌼
+
+たった一輪の花を摘んだだけなのに、世界が思いもよらない方向へ……。
+
+Kling 4.5 Previewで制作した45秒のファンタジーアドベンチャー。
+
+今回特に驚いたのは、音楽の表現力。
+
+プロンプトには、
+「Transition"
+C137,Kling 4.5 电影运镜与动作特效（@steftranquillin · 45s）,@steftranquillin,Cinematic Camera & Action VFX,45s,Index,https://x.com/steftranquillin,"Here's my latest short video made using the latest flagship model from @Kling_ai : Kling 4.5 Preview.
+
+This time, a ""chanbara"" movie, where "
+C138,Kling 4.5 电影运镜与动作特效（@davincisdigital · 167s）,@davincisdigital,Cinematic Camera & Action VFX,167s,Index,https://x.com/davincisdigital,"Kling 4.5 @Kling_ai first look - and it is incredible!
+
+We have been given early access to the newest updated model from Kling - Kling 4.5. "
+C139,Kling 4.5 电影运镜与动作特效（@imvn_noir · 45s）,@imvn_noir,Cinematic Camera & Action VFX,45s,Index,https://x.com/imvn_noir,"made with Kling 4.5 preview. The official Kling 4.5 flagship model is coming soon!
+@Kling_ai 
+
+prompt in the comment!
+#KlingAI #aitools #aif"
+C140,日区创作者 @xc5_：电影运镜与动作特效（60s）,@xc5_,Cinematic Camera & Action VFX,60s,Index,https://x.com/xc5_,"💖🧡💚 
+人気のAIモデルがぜんぶCapCutの中で使えちゃうよっ🎥
+Kling 4.5 Preview もうすぐ登場っ📣
+💖🧡💚 
+
+地下に広がる森・・・
+逆さまに生えた木々と、ふしぎに光る種🌱✨
+これSF映画のワンシーンってなるやつだよねっ💫
+みんなもこの世界観、作ってみてね"
+C141,Kling 4.5 电影运镜与动作特效（@sheyladess · 15s）,@sheyladess,Cinematic Camera & Action VFX,15s,Index,https://x.com/sheyladess,"this flamenco dancer doesn't exist and neither does the rain
+
+one prompt into Higgsfield Kling 4.5. same face through every spin, and you ca"
+C142,日区创作者 @not_fukuda：电影运镜与动作特效（45s）,@not_fukuda,Cinematic Camera & Action VFX,45s,Index,https://x.com/not_fukuda,"そりゃ、動かすんですけども🤭
+
+Kling 4.5 Preview、これヤバいですね💦
+
+今まで動画生成AIでは難しかった「コマ撮り風（静止画の連続）」です。
+スケートムービーやMVで昔から使われてきた手法ですが、それが動画生成の一発で出てしまいました🎉
+
+あとからffmpegで"
+C143,Kling 4.5 电影运镜与动作特效（@technoundrworld · 45s）,@technoundrworld,Cinematic Camera & Action VFX,45s,Index,https://x.com/technoundrworld,"**SOUL.exe**
+
+When the body becomes a machine, where does the soul go?
+
+Created with **Kling 4.5 Preview** — cinematic camera control, natur"
+C144,Kling 4.5 电影运镜与动作特效实测（45s）,Community,Cinematic Camera & Action VFX,45s,Index,https://x.com/Minsi_AI,"想象一下 AI 和机器人能为人类行动能力与独立性带来什么。
+
+这是真正的“科技向善”。
+
+用 Kling 4.5 Preview 一次连续生成了 45 秒 1080p 电影感短片：
+
+从一只赤裸的脚悬停在外骨骼平台上方开始，
+镜头全程不切，跟着机械结构精密组装——
+脚部接触、脚踝"
+C145,Kling 4.5 电影运镜与动作特效（@NiramanaAI · 23s）,@NiramanaAI,Cinematic Camera & Action VFX,23s,Index,https://x.com/NiramanaAI,"Kling 4.5 Preview is in early testing: –45s clips, per testers.
+The bigger detail: Draft Mode. Test at 480p, finalize the same shot at 1080p"
+C146,Kling 4.5 电影运镜与动作特效（@BeyondCtx · 8s）,@BeyondCtx,Cinematic Camera & Action VFX,8s,Index,https://x.com/BeyondCtx,"Test the shot at 480p first, then render the keeper in 1080p.
+
+Kling 4.5 Preview's lower-cost Draft Mode is live for subscribers. The previe"
+C147,Kling 4.5 电影运镜与动作特效（@FellMentKE · 45s）,@FellMentKE,Cinematic Camera & Action VFX,45s,Index,https://x.com/FellMentKE,"Who knew AI-generated action scenes could get THIS intense?!
+
+Just look at this mech battle.
+
+The scale, the explosions, the movement, the d"
+C148,日区创作者 @DTcoporation：电影运镜与动作特效（45s）,@DTcoporation,Cinematic Camera & Action VFX,45s,Index,https://x.com/DTcoporation,"Kling 4.5 previewの480pで動画化しました。
+臨場感のあるアクションシーンです。"
+C149,Kling 4.5 电影运镜与动作特效（@AIwithkhan · 15s）,@AIwithkhan,Cinematic Camera & Action VFX,15s,Index,https://x.com/AIwithkhan,"Kling 4.5 Preview will soon join the video model lineup on @dzine_ai
+The ability to follow complex prompts with multiple shots and changes i"
+C150,日区创作者 @agi_aibusi：电影运镜与动作特效（45s）,@agi_aibusi,Cinematic Camera & Action VFX,45s,Index,https://x.com/agi_aibusi,"Kling 4.5 Previewが良すぎる
+この45秒の動画はt2vで一撃ポン出しです
+
+これまで苦手だった
+・スローモーションを伴うアクション
+・水に濡れる表現
+も改善されているしプロンプトに忠実
+
+#KlingAI はMCP/CLIにも対応してるので 
+Codexから制御で"
+C151,日区创作者 @neco1751662：电影运镜与动作特效（15s）,@neco1751662,Cinematic Camera & Action VFX,15s,Index,https://x.com/neco1751662,"Kling 4.5 preview draft 480p
+自然言語箇条書きプロンプトでここまで動かしてくれた
+混み合っているのでとりあえずdraft版
+#KlingAI @Kling_ai"
+C152,日区创作者 @Toshi_nyaruo_AI：电影运镜与动作特效（20s）,@Toshi_nyaruo_AI,Cinematic Camera & Action VFX,20s,Index,https://x.com/Toshi_nyaruo_AI,"[PR] Kling 4.5 Previewを一足先に体験🎦
+
+Klingの次期バージョン【Kling 4.5 Preview】で作成。
+
+さすがフォトリアルに強いKlingです。
+T2Vでここまで出てきます。
+#KlingAI  @Kling_ai"
+C153,Kling 4.5（45s）,Community,Cinematic Camera & Action VFX,45s,Index,https://x.com/xiaohu,"Kling 4.5 预览版发布
+支持单次直出 45 秒视频并新增草稿模式
+
+支持 18 种语言和世界各种方言
+理解与叙事能力进阶，无需复杂提示词
+
+支持高速运动与大幅动作连贯展开，跟拍、环绕、穿行等复杂运镜保持稳定"
+C154,Kling 4.5 电影运镜与动作特效（@iamrealsnow · 15s）,@iamrealsnow,Cinematic Camera & Action VFX,15s,Index,https://x.com/iamrealsnow,"One feature that shouldn't be overlooked in Kling 4.5 Preview is its new draft workflow
+480p previews for exploring ideas before generating "
+C155,Kling 4.5 电影运镜与动作特效（@FlyoverBase · 11s）,@FlyoverBase,Cinematic Camera & Action VFX,11s,Index,https://x.com/FlyoverBase,"Kling does not give up. I tried to get this shot correct on a different platform for 3 hours yesterday... yes, I want it how I want it. The "
+C156,Kling 4.5 电影运镜与动作特效（@opener_ai · 15s）,@opener_ai,Cinematic Camera & Action VFX,15s,Index,https://x.com/opener_ai,"Wow, Kling 4.5 Preview is way beyond what I expected. 
+
+Its prompt adherence is insane, and the motion/delivery feels so natural. As someone"
+C157,日区创作者 @wtry1102：电影运镜与动作特效（45s）,@wtry1102,Cinematic Camera & Action VFX,45s,Index,https://x.com/wtry1102,"Kling 4.5 Preview で45秒一発生成を検証その2
+
+またしてもNiji8で作ったキャラシートから
+キャラクター紹介ムービーっぽいものを作成。
+いや、ヤバいね。絵柄の保持完璧です。
+しかも指示した演出パターンやカット割り、
+カメラワークもしっかり反映されてて
+もうこ"
+C158,Kling 4.5 电影运镜与动作特效（@88C888 · 15s）,@88C888,Cinematic Camera & Action VFX,15s,Index,https://x.com/88C888,"The camera control in Kling 4.5 Preview is what caught my attention
+Fast movement, complex angles, and action that's still easy to follow
+Ca"
+C159,Kling 4.5 电影运镜与动作特效（@felixsanzm · 45s）,@felixsanzm,Cinematic Camera & Action VFX,45s,Index,https://x.com/felixsanzm/status/2131463355365732422,"Kling 4.5 Preview by @Kling_ai  is coming to Runware soon! what I like most is the length, up to 45s in one generation. in a few years 45s w"
+C160,日区创作者 @SSSS_CRYPTOMAN：电影运镜与动作特效（42s）,@SSSS_CRYPTOMAN,Cinematic Camera & Action VFX,42s,Index,https://x.com/SSSS_CRYPTOMAN/status/2132279412309848560,"板野サーカスを目指してマクロスっぽいシーンに挑戦
+Kling 4.5 Preview めちゃくちゃいい！
+
+プロンプトはGemini Neonで構築、テキストから動画生成
+
+@Kling_ai
+#KlingAI"
+C161,Kling 4.5 电影运镜与动作特效（@Kling_ai · 180s）,@Kling_ai,Cinematic Camera & Action VFX,180s,Index,https://x.com/Kling_ai/status/2132489260481613928,"Who needs speed ramps when the action hits this hard?
+
+Kling 4.5 Preview is here! Now open to subscribers, with API access for select enterp"
+C162,日区创作者 @ryo05m：电影运镜与动作特效（45s）,@ryo05m,Cinematic Camera & Action VFX,45s,Index,https://x.com/ryo05m/status/2132042476542456159,"Kling 4.5 Previewを早速試してみました。
+一発生成でこの45秒の映像はすごい。
+
+プロンプトの追従性、キャラクターや画風の一貫性、アクションの動き、音の演出まで、かなりレベルが高い。
+
+ここ最近、動画生成AIがまた一段階レベルアップしているのを感じる。
+
+#Kli"
+C163,日区创作者 @nbykos：电影运镜与动作特效（10s）,@nbykos,Cinematic Camera & Action VFX,10s,Index,https://x.com/nbykos/status/2131301244316868647,"ストップモーションもめっちゃ可愛い！
+カートゥーンスタイルのプロンプトが効きます
+Kling 4.5 Preview #KlingAI"
+C164,"4.5,AI（45s）",Community,Cinematic Camera & Action VFX,45s,Index,https://x.com/niulaibaola/status/2132298635987808754,"可灵4.5预览版体验，只能用惊艳来形容，这个动感，这个镜头感,很难想象这是AI能达到的"
+C165,Kling 4.5 电影运镜与动作特效（@WuxiaRocks · 45s）,@WuxiaRocks,Cinematic Camera & Action VFX,45s,Index,https://x.com/WuxiaRocks/status/2131554038642847857,Early Access: My first test with the new Kling 4.5 Preview. I think the king is back. The prompt adherence is fantastic. The framerate is pe
+C166,日区创作者 @dave392750：电影运镜与动作特效（30s）,@dave392750,Cinematic Camera & Action VFX,30s,Index,https://x.com/dave392750/status/2131688903170273295,"「姫様、がんばって！」
+「今度は、私が守る！」
+
+氷の港に、二度目の鐘が響く。
+ぺんぎんちゃんが空へ跳ぶために、フェンルルが差し出したのは、さっきまでふたりを守っていた盾でした。
+
+『三度目の鐘が鳴る前に』
+映像｜Kling 4.5 Preview
+音楽｜Suno
+#KlingA"
+C167,Kling 4.5 电影运镜与动作特效（@AIwithSynthia · 14s）,@AIwithSynthia,Cinematic Camera & Action VFX,14s,Index,https://x.com/AIwithSynthia/status/2132512547358335419,"AI filmmaking gets a lot more interesting when you can control both the action and how the camera captures it
+Kling 4.5 Preview looks promis"
+C168,Kling 4.5 电影运镜与动作特效（@WuxiaRocks · 45s）,@WuxiaRocks,Cinematic Camera & Action VFX,45s,Index,https://x.com/WuxiaRocks/status/2131636748774166987,"Early Access: More Wuxia fight test with Kling 4.5 Preview. This model just knows how to follow my prompt. It's impressive. 
+
+@Kling_ai #Kli"
+C169,Kling 4.5（45s）,Community,Cinematic Camera & Action VFX,45s,Index,https://x.com/xiaohu/status/2131362694494388585,"正在参与内部测试 Kling 4.5 Preview
+一次直出 45 秒的视频
+
+有点牛 P 啊
+
+Kling 4.5 Preview 大幅提升了视频的动态表现，高速运动与大幅度动作能连贯展开，跟拍、环绕、穿行等复杂运镜看的我有点震撼啊
+
+在尝试做一个 3-5 分钟的片子看看.."
+C170,Kling 4.5 电影运镜与动作特效（@felixsanzm · 45s）,@felixsanzm,Cinematic Camera & Action VFX,45s,Index,https://x.com/felixsanzm/status/2131771843698630947,"Kling 4.5 Preview is coming to @runware soon! up to 45s in one generation, insanely good physics"
+C171,日区创作者 @onofumi_AI：电影运镜与动作特效（23s）,@onofumi_AI,Cinematic Camera & Action VFX,23s,Index,https://x.com/onofumi_AI/status/2131265906336796853,"新モデルKling(@Kling_ai )4.5 Preview、
+
+今後リリース予定の動画生成モデル「Kling 4.5」のプレビュー版です。
+
+1回の生成で45秒の動画が作れるようになりました。
+
+直近話題のツールを上回るクオリティ。
+
+#KlingAI"
+C172,日区创作者 @Nokosu_kansoku：电影运镜与动作特效（46s）,@Nokosu_kansoku,Cinematic Camera & Action VFX,46s,Index,https://x.com/Nokosu_kansoku/status/2131901925570556329,"Kling 4.5 Previewで先行体験中😆キャラクターの 演技、カメラワーク、映像表現の制御が印象的です。そして一発でこのクオリティ！！Kling 4.5 Preview #KlingAI
+
+45秒最後まできっちり仕上げてくる。ちょっと別次元🤣
+長めにプロンプト書いたかいが"
+C173,Kling 4.5 电影运镜与动作特效（@SimplyAnnisa · 15s）,@SimplyAnnisa,Cinematic Camera & Action VFX,15s,Index,https://x.com/SimplyAnnisa/status/2132505181917249790,"45 seconds in a single generation is already interesting
+Add better prompt understanding and cinematic camera control, and Kling 4.5 Preview"
+C174,Kling 4.5 电影运镜与动作特效（@mariwyul · 15s）,@mariwyul,Cinematic Camera & Action VFX,15s,Index,https://x.com/mariwyul/status/2132560036224205291,"a robot just made the cleanest latte art i've seen all year
+
+Higgsfield Kling 4.5, one prompt, 15 seconds. three arms moving at once and not"
+C175,Kling 4.5 电影运镜与动作特效（@Thiagorguez · 15s）,@Thiagorguez,Cinematic Camera & Action VFX,15s,Index,https://x.com/Thiagorguez/status/2132560431034360000,"wait, this is one prompt??
+
+Higgsfield Kling 4.5 animated a full downhill skate run. same girl in every shot, the pigeons, the stair gap, th"
+C176,Kling 4.5 电影运镜与动作特效（@zodchiii · 10s）,@zodchiii,Cinematic Camera & Action VFX,10s,Index,https://x.com/zodchiii/status/2132518452141416514,"how many tries do you think this took? 
+
+one. 
+
+25 credits on Higgsfield Kling 4.5, and you won't find Kling 4.5 cheaper than on Higgsfield"
+C177,Kling 4.5 电影运镜与动作特效（@os_orabi · 20s）,@os_orabi,Cinematic Camera & Action VFX,20s,Index,https://x.com/os_orabi/status/2132513449150173410,"Awakening of the Frost Titan 🐉❄️
+
+Made with Kling 4.5 Preview (beta)
+@Kling_ai #KlingAI45Preview #KlingAIECP"
+C178,Kling 4.5 电影运镜与动作特效（@RizwanAly07 · 15s）,@RizwanAly07,Cinematic Camera & Action VFX,15s,Index,https://x.com/RizwanAly07/status/2132511464317747506,"Kling 4.5 Preview has some interesting improvements for scenes with a lot of movement
+The camera needs to keep up without losing the importa"
+C179,日区创作者 @challenger_ND：电影运镜与动作特效（15s）,@challenger_ND,Cinematic Camera & Action VFX,15s,Index,https://x.com/challenger_ND/status/2132257804249620661,"Kling 4.5 Previewで大魔法演出
+
+以前grokimagenで実験した開始フレームとプロンプトはそのまま使って実験。
+
+これだけ派手な演出なのにほとんど線の崩れが無いのが驚きました😳
+
+今回のKlingは相当進化してますね
+
+#KlingAI"
+C180,Kling 4.5 电影运镜与动作特效（@TechieBySA · 45s）,@TechieBySA,Cinematic Camera & Action VFX,45s,Index,https://x.com/TechieBySA/status/2132584999790735855,"Never interrupt a chef mid-wok🔥🍳
+
+Higgsfield Kling 4.5 animated this whole fight, and every move lands with no faces morphing.
+
+Nowhere is i"
+C181,日区创作者 @nagin2ko：电影运镜与动作特效（10s）,@nagin2ko,Cinematic Camera & Action VFX,10s,Index,https://x.com/nagin2ko/status/2132575045960814941,ケチケチKling 4.5 Preview
+C182,日区创作者 @SSSS_CRYPTOMAN：电影运镜与动作特效（45s）,@SSSS_CRYPTOMAN,Cinematic Camera & Action VFX,45s,Index,https://x.com/SSSS_CRYPTOMAN/status/2132396136497553791,"Kling 4.5 Preview で大阪のおばちゃんGTAリメイク
+やっぱKlingはアクションのキレとテンポ感が良いですね
+同じプロンプトでも他社より躍動感ある味付けになったw
+
+@Kling_ai
+#KlingAI"
+C183,Kling 4.5 电影运镜与动作特效（@Dayzer__ · 20s）,@Dayzer__,Cinematic Camera & Action VFX,20s,Index,https://x.com/Dayzer__/status/2132558371215814823,"Kling 4.5
+1 prompt 0 input image 
+
+That’s the tweet"
+C184,Kling 4.5 电影运镜与动作特效（@AlexM12jx · 15s）,@AlexM12jx,Cinematic Camera & Action VFX,15s,Index,https://x.com/AlexM12jx/status/2132510121930740112,"The way Kling 4.5 Preview handles movement is worth paying attention to
+Especially in scenes where both the subjects and the camera are movi"
+C185,Kling 4.5 电影运镜与动作特效（@mirali6is · 15s）,@mirali6is,Cinematic Camera & Action VFX,15s,Index,https://x.com/mirali6is/status/2132515804881314234,"Toshi’s @ToshiArte Daily Challenge: Ramen
+
+Extra Spicy
+
+A little haute couture, a little chili and an unconventional approach to self-care.
+"
+C186,日区创作者 @yarakashiyama_：电影运镜与动作特效（69s）,@yarakashiyama_,Cinematic Camera & Action VFX,69s,Index,https://x.com/yarakashiyama_/status/2132585168032407958,"「鶴は、折れないよ」
+
+女の子を助けた折り鶴は、
+一枚の赤い紙に戻ってしまいました。
+
+Kling 4.5 Previewの
+アクション映画コンテストに挑戦。
+
+@Kling_ai
+#KlingAI #Kling45Preview #ActionFilmChallenge"
+C187,日区创作者 @getkomusen：电影运镜与动作特效（45s）,@getkomusen,Cinematic Camera & Action VFX,45s,Index,https://x.com/getkomusen/status/2132581395377635630,"Kling 4.5 Preview、さっそく試してみました！
+
+史上最大の、かわいすぎる大決戦。
+
+街は壊れても、心は癒やされる。
+
+The cutest kaiju battle ever.
+The city may crumble, but your heart will m"
+C188,Kling 4.5 45s（30s）,Community,Cinematic Camera & Action VFX,45s,Index,https://x.com/lanshu/status/2132255865206092234,卷起来了，Kling 4.5 Preview 打斗让人印象深刻，也支持45s了
+C189,日区创作者 @nbykos：电影运镜与动作特效（25s）,@nbykos,Cinematic Camera & Action VFX,25s,Index,https://x.com/nbykos/status/2132585191768232394,"今日も元気にいってらっしゃい！
+Kling 4.5 Preview #KlingAI"
+C190,Kling 4.5 电影运镜与动作特效（@jji1jj · 15s）,@jji1jj,Cinematic Camera & Action VFX,15s,Index,https://x.com/jji1jj/status/2132510392689869093,"One simple idea, an entire sequence of shots
+That's probably the part of Kling 4.5 Preview I'm most curious about
+Looking forward to its rel"
+C191,Kling 4.5（15s）,Community,Cinematic Camera & Action VFX,15s,Index,https://x.com/mmlong8/status/2131406760749785491,"Kling 4.5 Preview 内测
+@Kling_ai 
+#KlingAI45Preview"
+C192,Kling 4.5 电影运镜与动作特效（@b1rkh0ff · 45s）,@b1rkh0ff,Cinematic Camera & Action VFX,45s,Index,https://x.com/b1rkh0ff/status/2132582510374650235,"Kling 4.5 is sick!
+
+Tell me how this is different from any high-budget sci-fi movie released in the past couple of years
+
+The video quality "
+C193,Kling 4.5 电影运镜与动作特效（@ivnways · 44s）,@ivnways,Cinematic Camera & Action VFX,44s,Index,https://x.com/ivnways/status/2132515172606460233,"Here's another thing I find interesting about Kling 4.5 Preview: how well it handles everyday interactions.
+
+Take this gas station scene.
+
+I"
+C194,日区创作者 @applete77191758：电影运镜与动作特效（15s）,@applete77191758,Cinematic Camera & Action VFX,15s,Index,https://x.com/applete77191758/status/2132497402846400946,"higgsfieldでKling4.5生成してみました!
+０時くらいだったんですが、生成早かったかも…!
+テストのつもりでよくわからんプロンプトにしてしまった…!"
+C195,日区创作者 @Mayone_Iz12：电影运镜与动作特效（45s）,@Mayone_Iz12,Cinematic Camera & Action VFX,45s,Index,https://x.com/Mayone_Iz12/status/2132506373015691274,"Kling 4.5 Preview 実写バトルをつくってみた！
+レベルが上がりすぎて笑ってしまった凄い笑
+コスト安いしなんだこれ楽しい⚡️🔥
+#KlingAI #KlingAI45Preview"
+C196,Kling 4.5 电影运镜与动作特效（@girlxid · 15s）,@girlxid,Cinematic Camera & Action VFX,15s,Index,https://x.com/girlxid/status/2132506463390035983,"Kling 4.5 Preview is coming to @dzine_ai
+More control over camera movement, better motion handling and up to 45 seconds per
+generation
+This "
+C197,Kling 4.5（20s）,Community,Cinematic Camera & Action VFX,20s,Index,https://x.com/mmlong8/status/2131296798467879206,"Kling 4.5 Preview 内测
+@kling_ai
+
+#klingai"
+C198,韩区创作者 @grrrr619：电影运镜与动作特效（15s）,@grrrr619,Cinematic Camera & Action VFX,15s,Index,https://x.com/grrrr619/status/2132330041929580633,"사실 마기나 해피완 나왔을 때에도
+잘 만들었다 수준이었는데
+이번에 아스트라 6.3 연구하면서 레퍼런스 찾는다고
+클링 4.5 프리뷰 영상을 보는데
+이건 좀 '말이 안되는 수준'이네요.
+
+스미어 프레임을 구현할 정도라니요...
+너무 놀랍습니다.
+
+더불어 "
+C199,Kling 4.5 电影运镜与动作特效（@Bisma7465 · 15s）,@Bisma7465,Cinematic Camera & Action VFX,15s,Index,https://x.com/Bisma7465/status/2132513071583080892,"Kling 4.5 Preview is joining the @dzine_ai lineup soon
+The ability to turn a simple idea into a sequence with multiple shots could make AI f"
+C200,Kling 4.5 电影运镜与动作特效（@ai_anothony · 15s）,@ai_anothony,Cinematic Camera & Action VFX,15s,Index,https://x.com/ai_anothony/status/2132512107057078553,"Fast action scenes are a pretty good test of any AI video model
+Kling 4.5 Preview looks promising when it comes to keeping the movement cohe"
+C201,Kling 4.5 电影运镜与动作特效（@ryanCarerhq1 · 15s）,@ryanCarerhq1,Cinematic Camera & Action VFX,15s,Index,https://x.com/ryanCarerhq1/status/2132513417147580422,"45 seconds changes the way you think about writing video prompts
+You're no longer limited to describing a single moment
+Kling 4.5 Preview is"
+C202,Kling 4.5 电影运镜与动作特效（@Claireb_Ai · 18s）,@Claireb_Ai,Cinematic Camera & Action VFX,18s,Index,https://x.com/Claireb_Ai/status/2132515316177731918,"Generating action is one thing, making that action easy to follow is another
+Kling 4.5 Preview looks like it's making progress in both areas"
+C203,Kling 4.5 电影运镜与动作特效（@NigelWatsonTFTC · 3s）,@NigelWatsonTFTC,Cinematic Camera & Action VFX,3s,Index,https://x.com/NigelWatsonTFTC/status/2132511405748478240,"So Kling 4.5 Preview managed to get me simple motions not even SD2.5 could, see this double tap on the door frame, I never managed to get ex"
+C204,Kling 4.5 #AI（45s）,Community,Cinematic Camera & Action VFX,45s,Index,https://x.com/jiajunfree/status/2132350277462470914,刷到一段用可灵 4.5 Preview 做的汤浅政明风格视频，一镜到底 45 秒，大动作和表情都很稳。#AI视频 #可灵AI
+C205,Kling 4.5 电影运镜与动作特效（@Mr_Aiden_Ai · 15s）,@Mr_Aiden_Ai,Cinematic Camera & Action VFX,15s,Index,https://x.com/Mr_Aiden_Ai/status/2132519804686966877,"Wait, Kling 4.5 Preview can handle all that movement without losing control of the camera?
+Definitely interested in this one
+It'll be availa"
+C206,Kling 4.5 动漫与风格化动画（@lakaipro · 30s）,@lakaipro,2D Anime & Sakuga,30s,Index,https://x.com/lakaipro,"Kling 4.5 Preview is LIVE on LAKAI
+
+Next-level anime, 2D and stylized 3D animation, with hand-drawn timing and real impact.
+
+> Crisp 1080p o"
+C207,Kling 4.5 动漫与风格化动画实测（30s）,Community,2D Anime & Sakuga,30s,Index,https://x.com/Jackmudr,"可灵4.5这次怕是要让不少做动画的人睡不着觉了。
+
+这段30秒的日漫风格短片，由 Kling 4.5 Preview 一次性生成，没有任何后期剪辑。
+
+人物动作、分镜切换、运镜、角色一致性，甚至连追逐一枚硬币的剧情都能串起来。
+
+这还只是预览版。
+
+以前一个人想做一部动画，最大的"
+C208,Kling 4.5 动漫与风格化动画（@OfirBrown · 50s）,@OfirBrown,2D Anime & Sakuga,50s,Index,https://x.com/OfirBrown,"5 minutes until midnight. One impossible deadline. One cursed spell. 😈☕
+I wanted to push @Kling_ai  4.5 Preview to its absolute limit—so I t"
+C209,日区创作者 @SLT_OFFICIAL_JP：动漫与风格化动画（28s）,@SLT_OFFICIAL_JP,2D Anime & Sakuga,28s,Index,https://x.com/SLT_OFFICIAL_JP,"🎞 Kling 4.5 Previewの、AI生成アニメーションの動きが紹介されています。
+
+投稿者は、AI特有の「ぬるっと感」がなくなり、キャラクターが生き生きと動くと評価しています。一方で、弱点にも触れています。
+
+✅ AI特有の「ぬるっと感」がなくなった
+🎭 キャラクターが"
+C210,日区创作者 @sankakuten91256：动漫与风格化动画（20s）,@sankakuten91256,2D Anime & Sakuga,20s,Index,https://x.com/sankakuten91256,"Kling 4.5 Preview（First frame）
+
+実験
+日本語×英字「歌詞の建築」× 2〜4 分割ポップアニメ MV・BPM 128 インスト音ハメあり
+
+#klingai @Kling_ai"
+C211,Kling 4.5 动漫与风格化动画（@YaseenK7212 · 42s）,@YaseenK7212,2D Anime & Sakuga,42s,Index,https://x.com/YaseenK7212/status/2132440228300214604,"Holy shit THIS AI Anime is giving me goosebumps 🤯
+
+Animators are so cooked.
+
+Gpt 6.3 + Kling 4.5"
+C212,日区创作者 @28inkya：动漫与风格化动画（11s）,@28inkya,2D Anime & Sakuga,11s,Index,https://x.com/28inkya/status/2131775924614152685,"壁尻のアニメです。
+
+新動画生成AIモデルKling 4.5 Previewの仕業です！！！！
+#KlingAI @Kling_ai"
+C213,Kling 4.5 动漫与风格化动画（@SarcasticIsabel · 42s）,@SarcasticIsabel,2D Anime & Sakuga,42s,Index,https://x.com/SarcasticIsabel/status/2132575699001389339,"This AI Anime Attack on Titan is mind blowing 🤯 🔥
+
+Kling 4.5 can make any anime scene look perfect."
+C214,Kling 4.5 动漫与风格化动画（@saizarkzs · 62s）,@saizarkzs,2D Anime & Sakuga,62s,Index,https://x.com/saizarkzs/status/2132514488046018661,"This AI anime fight is absolutely insane 🤯
+
+Animators are cooked Rn
+
+GPT-6.3 + Kling 4.5"
+C215,日区创作者 @towya_aillust：动漫与风格化动画（45s）,@towya_aillust,2D Anime & Sakuga,45s,Index,https://x.com/towya_aillust/status/2131787007588438502,"これはすごい古い感じのアニメスタイル？
+Kling 4.5 Preview
+ #KlingAI @Kling_ai"
+C216,Kling 4.5 动漫与风格化动画实测（311s）,Community,2D Anime & Sakuga,311s,Index,https://x.com/xiaohu/status/2131410134723383471,"兄弟们  你们熟悉的Kling 回来了...
+
+日本高达机甲动画电影片段
+
+《天柱》
+
+全片完全由 Claude 驱动 Kling 4.5 Preview 生成...
+
+手机横屏观看更佳
+
+高达这个很多细节也很酷，包括里面的机甲操控，很多细节都很还原..."
+C217,日区创作者 @dave392750：动漫与风格化动画（120s）,@dave392750,2D Anime & Sakuga,120s,Index,https://x.com/dave392750/status/2131956540777341136,"「いってらっしゃい。」
+その声を背に、少年は蒼い翼をひらく。
+
+短編アニメ『託す翼』全2分
+
+Kling 4.5 Previewで映像も日本語の台詞も効果音も生成。30秒ずつ作った4本に、発進や戦闘のカットを加えて仕上げました。
+
+音楽『Rising Dawn』／Suno
+@Kl"
+C218,日区创作者 @nbykos：动漫与风格化动画（19s）,@nbykos,2D Anime & Sakuga,19s,Index,https://x.com/nbykos/status/2132384024283005093,"オバケ浄化装置
+AIクレイアニメスタイル
+Kling 4.5 Preview #KlingAI"
+C219,日区创作者 @SSSS_CRYPTOMAN：动漫与风格化动画（40s）,@SSSS_CRYPTOMAN,2D Anime & Sakuga,40s,Index,https://x.com/SSSS_CRYPTOMAN/status/2132267559143842075,"Kling 4.5 日本語と感情表現のテスト！
+前はアニメの日本語よわよわだったのにここまでいけるなんて…！
+
+@Kling_ai
+#KlingAI"
+C220,日区创作者 @SSSS_CRYPTOMAN：动漫与风格化动画（45s）,@SSSS_CRYPTOMAN,2D Anime & Sakuga,45s,Index,https://x.com/SSSS_CRYPTOMAN/status/2132025915878388020,"Kling 4.5を先行でお試し中✨️
+
+これ、従来モデルから進化しすぎじゃないですか！？
+アニメ系がめっっっちゃ強くなった気がする。定評のアクションもさらに磨きがかかった感
+最長45秒でも破綻なく出てきました
+
+🎬️テキストから生成
+
+@Kling_ai
+#KlingAI"
+C221,日区创作者 @masukarasulove：动漫与风格化动画（14s）,@masukarasulove,2D Anime & Sakuga,14s,Index,https://x.com/masukarasulove/status/2132435704206798862,"お疲れさまでしたーーー🍻
+もう年末
+忘年会シーズンですね
+うさ王様とクロも･･･そしてうさぎ達も！乾杯🍻
+
+クリング4.5プレビューお試しさせていただきました。
+実写専門だと思ったらアニメ系もうまい！
+
+Kling 4.5 Preview│KlingCPP
+#klingai @K"
+C222,日区创作者 @TechTalkNAVI：动漫与风格化动画（85s）,@TechTalkNAVI,2D Anime & Sakuga,85s,Index,https://x.com/TechTalkNAVI/status/2132042278189642216,"十年前、村を焼いた竜。
+その首には、父の槍が刺さったままだった。
+『灰牙 ― ASHFANG』
+
+動画：Kling 4.5 Preview（台詞・効果音も同時生成）
+
+※Kling 4.5 のプレビュー版です。正式版は引き続き開発・改善中
+
+#anime 
+#KlingAI"
+C223,45 ++Renoise Kling 4.5 @renoiseai（32s）,@renoiseai,2D Anime & Sakuga,32s,Index,https://x.com/happy20250912/status/2132487510727229754,啊啊啊这个动效也太炸了！45 秒单段直接冲，追逐+翻转+镜头死死跟住，张力拉满。动漫风角色表情也到位，感觉短片创作门槛又要被砸了。等Renoise 上线Kling 4.5 Preview第一时间冲！@renoiseai
+C224,Kling 4.5 动漫与风格化动画（@dyfwsammy · 10s）,@dyfwsammy,2D Anime & Sakuga,10s,Index,https://x.com/dyfwsammy/status/2132520949283184941,"BRO. I DID NOT EXPECT THAT EYE AT THE END.
+
+same face from the first frame to the last. zero morphing.
+
+Higgsfield Kling 4.5 animated my man"
+C225,4.5 Priview（45s）,Community,2D Anime & Sakuga,45s,Index,https://x.com/derek_wall90176/status/2131312225348723151,"再来一条，可灵4.5 Priview真的是许愿式生成视频了！
+没有复杂的提示词，直接将文字变为视频的能力太强了。
+画风也对味！
+我的提示词是：用富有特色的中式梦核3D动画风格，根据你的创意演绎这个故事：“卖梨人不肯施舍。一位路人买梨送给道士，道士吃完把核种下，一浇水，街心就长出一"
+C226,Kling 4.5 动漫与风格化动画（@TechyTricksAI · 45s）,@TechyTricksAI,2D Anime & Sakuga,45s,Index,https://x.com/TechyTricksAI/status/2132532390484463806,"Kling 4.5 is seriously impressive. 🤯
+
+45 seconds of anime combat.
+
+No character references.
+No weapon references.
+No storyboard.
+
+Just an em"
+C227,Kling 4.5 动漫与风格化动画（@dinggenius2202 · 45s）,@dinggenius2202,2D Anime & Sakuga,45s,Index,https://x.com/dinggenius2202/status/2132512438847185272,"OMG
+Amazing Anime
+Every could make this with Kling4.5!!! 
+#AIGCANIME
+#AIGCFILM"
+C228,日区创作者 @TechTalkNAVI：动漫与风格化动画（50s）,@TechTalkNAVI,2D Anime & Sakuga,50s,Index,https://x.com/TechTalkNAVI/status/2132508645753803132,"「速攻！」  
+
+バスケアニメを作ってみました。  
+
+※こちらはKLING4.5 Previewで制作したデモ映像
+
+#アニメ  #KlingAICPP
+#KlingAI #Kling45Preview
+@Kling_ai
+
+使用したカットなんかはリプ欄にあります🐈"
+C229,Kling 4.5 动漫与风格化动画（@ForAllaNov · 15s）,@ForAllaNov,2D Anime & Sakuga,15s,Index,https://x.com/ForAllaNov/status/2131846679360119004,"Kling 4.5 Preview. 
+Testing how the neural network generates speech from a simple prompt without dialogue—checking Russian speech generation"
+C230,Kling 4.5 动漫与风格化动画（@HeTeng66261 · 45s）,@HeTeng66261,2D Anime & Sakuga,45s,Index,https://x.com/HeTeng66261/status/2132369502231023704,"Early creator clip from Kling 4.5 Preview: 45 seconds straight of 2D cyberpunk anime combat without the character melting halfway through 👀
+"
+C231,Kling 4.5 动漫与风格化动画实测（183s）,Community,2D Anime & Sakuga,183s,Index,https://x.com/ADKinsoMaD/status/2132537491395907815,可灵4.5二次元测试，大玩具一个！没有全能参考不适合生产但适合玩，动作极其精准！
+C232,Kling 4.5 动漫与风格化动画（@cyberbose_ai · 9s）,@cyberbose_ai,2D Anime & Sakuga,9s,Index,https://x.com/cyberbose_ai/status/2132516332189196565,"Kling 4.5 Preview is wild. One prompt, pure 2D sketch energy breaking straight through the screen."
+C233,Kling 4.5 动漫与风格化动画（@kwirk_ai · 32s）,@kwirk_ai,2D Anime & Sakuga,32s,Index,https://x.com/kwirk_ai/status/2132513363611836520,"Kling 4.5 Preview is now live on Kwirk.
+
+3 manga panels. 1 prompt. Pure anime.
+
+Only on Kwirk:
+-&gt; from 1.5 cents/sec
+-&gt; up to 90 secon"
+C234,日区创作者 @MoveHiro1219：动漫与风格化动画（45s）,@MoveHiro1219,2D Anime & Sakuga,45s,Index,https://x.com/MoveHiro1219/status/2132529329087353149,"Higgsfield で Kling 4.5 Preview の動画を作ってみたけど、アニメもいいね🖌️
+
+#AI動画 #Kling #Higgsfield"
+C235,Kling 4.5 动漫与风格化动画（@R8CH8Yang · 45s）,@R8CH8Yang,2D Anime & Sakuga,45s,Index,https://x.com/R8CH8Yang/status/2132582720056565774,Kling 4.5 preview is so good at anime and dynamic movement.
+C236,Kling 4.5（30s）,Community,2D Anime & Sakuga,30s,Index,https://x.com/AyccAI/status/2132296019044134937,Kling 4.5 Preview 动漫风格的实测画面，看这成片效果，动态质感做的太好了，二次元和漫剧赛道又要多一个主力模型了。
+C237,kling 4.5（15s）,Community,2D Anime & Sakuga,15s,Index,https://x.com/0xCaib/status/2132521899423080537,kling 4.5 有点厉害，随便一句提示词就能做出这么流畅的动画，很有张力
+C238,日区创作者 @nanohana_hanana：动漫与风格化动画（30s）,@nanohana_hanana,2D Anime & Sakuga,30s,Index,https://x.com/nanohana_hanana/status/2132495435734646943,"Kling 4.5 Previewほんとにイラスト維持すごい！楽しい！
+Klingはやっぱりアニメーションより実写だよね。っていうのをここまで覆してくれるとは。さすが。
+
+ファーストフレームだけで甘酸っぱいMV❤️
+
+#KlingAI #Kling45Preview"
+C239,Kling 4.5 动漫与风格化动画实测（45s）,Community,2D Anime & Sakuga,45s,Index,https://x.com/esrhengwu/status/2132518061173510460,"动画行业就这样被AIGC终结了！！！ 
+
+这是用Kling 4.5 preview 内测更新的纯文生45秒动画 风格保持能力极强，捕鱼小动画希望大家喜欢！ 
+
+动画和人物面部刻画能力对提示词理解能力 剪辑节奏都上了一个台阶，如果不说，谁能知道这是AI制作的动画？
+
+ 年底了，行业"
+C240,Kling 4.5 动漫与风格化动画（@StableArtAI · 10s）,@StableArtAI,2D Anime & Sakuga,10s,Index,https://x.com/StableArtAI/status/2132500795106922844,"So with prompt, is it really needed to have: Kling 4.5 Preview Delivers Stunning Anime-Style AI Videos, when other generators can do it alre"
+C241,Kling 4.5 动漫与风格化动画实测（45s）,Community,2D Anime & Sakuga,45s,Index,https://x.com/0x5668/status/2132459550012063998,"45秒看完，AI乒乓球打出热血番压迫感
+作者说这套手绘风磨了1年，用的是 Kling 4.5
+做AI动画的存下来拆运镜，比看教程直观"
+C242,Kling 4.5 动漫与风格化动画（@dinggenius2202 · 24s）,@dinggenius2202,2D Anime & Sakuga,24s,Index,https://x.com/dinggenius2202/status/2132580134800736640,"Love this Anime
+Kling4.5 King
+#AIGCANIME"
+C243,Kling 4.5 图生视频与首尾帧实测（@miilesus · 45s）,@miilesus,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/miilesus,"There has never been a lip-sync model this good. The song lyrics are included in the prompt  🎶
+
+Image: Midjourney V9
+Prompt: GPT Astra 6.3
+V"
+C244,Kling 4.5 图生视频与首尾帧实测（@sulfursz · 24s）,@sulfursz,Image-to-Video & Start/End Keyframes,24s,Index,https://x.com/sulfursz,"how to turn a manga page into anime with GPT-6.3 Astra + Higgsfield Kling 4.5:
+
+> draw: ask GPT-6.3 Astra for an original manga page, your o"
+C245,日区创作者 @IntLab0000：图生视频与首尾帧实测（45s）,@IntLab0000,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/IntLab0000,"Test (Kling 4.5 preview)
+
+出来ること、出来ないことなどわかってきて、よりダイナミックに動かせるようになりました。45秒無編集の動画素材で、今回は音楽も動画のものそのままです。
+
+せっかくなので、少し絵柄のスタイルも変えて、もはや少し懐かしい「絵コンテ手法"
+C246,日区创作者 @VRGSKtaQwz7ECBb：图生视频与首尾帧实测（45s）,@VRGSKtaQwz7ECBb,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/VRGSKtaQwz7ECBb,"Kling 4.5 Previewを先行体験させていただきました。
+
+1枚のイラストから、45秒の動画を生成してもらいました。AI動画は「雨」や「風に揺れる木」の表現が苦手なのですが、今回はかなり自然な感じですね！ ※手からこぼれる雫の表現が大盛ですね😊
+
+カットを重ねるとキャラ"
+C247,Kling 4.5 图生视频与首尾帧实测实测（16s）,Community,Image-to-Video & Start/End Keyframes,16s,Index,https://x.com/CuiMao,"做 AI 动漫的时候，最难的一直是手绘感和物理重量能同时到位。
+用 GPT-6.3 Astra 画漫画页，再交给 Higgsfield Kling 4.5 做成动画，动作节奏和打击感比以前稳很多。拳头不会飘着的感觉，单条最长能到45秒，够做一个完整小场景。
+我一直合作的 Higg"
+C248,Kling 4.5 图生视频与首尾帧实测（@neviannn · 29s）,@neviannn,Image-to-Video & Start/End Keyframes,29s,Index,https://x.com/neviannn,"here's how to make an anime fight scene that actually holds together... start from manga, not from a prompt
+
+idea is simple: draw story as m"
+C249,Kling 4.5 图生视频与首尾帧实测（@JohnnyWang8802 · 45s）,@JohnnyWang8802,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/JohnnyWang8802,"What will humanity remember when Mars becomes home?
+
+One image. One prompt. 45 seconds of cinema.
+
+My first experiment with Kling 4.5 Previe"
+C250,日区创作者 @yuuuki_ai：图生视频与首尾帧实测（46s）,@yuuuki_ai,Image-to-Video & Start/End Keyframes,46s,Index,https://x.com/yuuuki_ai,"Kling 4.5触ってみた感想。
+@Kling_ai 
+
+他モデルより完全に勝ってるかと言われるとまだ微妙。
+
+リファレンスが使えないから
+「これ！」って映像をピンポイントで作るのはまだ厳しい。
+
+ただカメラワークと動きのクオリティは今のところ頭一つ抜けてる気がする。
+
+ただ結"
+C251,Kling 4.5 图生视频与首尾帧实测（@ClaraOnAI · 45s）,@ClaraOnAI,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/ClaraOnAI,"There has never been a lip-sync model this good. The song lyrics are included in the prompt  🎶
+
+Image: Midjourney V9
+Prompt: GPT Astra 6.3
+V"
+C252,日区创作者 @333mic999：图生视频与首尾帧实测（45s）,@333mic999,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/333mic999,"#KlingAI @Kling_ai 
+以前生成した動画を、Web から Kling 4.5 Preview を使い再生成しました。
+
+プロンプトを少し修正。
+前回は15秒×3本だったのを、通して7シーンに。
+この動画の場合、8以上だと指定のタイミングよりかなり前倒しになってしま"
+C253,日区创作者 @ICO_AIvideo：图生视频与首尾帧实测（45s）,@ICO_AIvideo,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/ICO_AIvideo,"【Kling 4.5 Preview 正式リリース！】@Kling_ai
+今回は少し難しそうな構成を試してみたくて、２画面でそれぞれ別の人物の物語が同時進行し、最後にひとつの画面で合流する映像を作ってみました。
+
+左右それぞれの人物や背景の一貫性を保ちながら、メッセージや小道具が"
+C254,日区创作者 @ai_mitosan：图生视频与首尾帧实测（30s）,@ai_mitosan,Image-to-Video & Start/End Keyframes,30s,Index,https://x.com/ai_mitosan,"私を楽しませるのは、私。
+
+🎄 Christmas, My Way.
+────────────
+Kling 4.5 Previewを
+先行体験させていただきました！
+
+Midjourneyで作った1枚の画像から、
+30秒のショートフィルムを一気に生成。
+
+カット割り、カメラワーク"
+C255,Kling 4.5 图生视频与首尾帧实测（@TapNow_AI · 60s）,@TapNow_AI,Image-to-Video & Start/End Keyframes,60s,Index,https://x.com/TapNow_AI,"TapNow is the global first launch for Kling 4.5 Preview!
+Kling 4.5 Preview X TapNow global co-launch is live 🚀
+
+Up to 45 seconds of storytel"
+C256,日区创作者 @nanat_anna：图生视频与首尾帧实测（45s）,@nanat_anna,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/nanat_anna,"【今日のAIニュース｜12/15】
+なんか…すごいことが起きている…！
+
+動画AIのKlingで、新しい「Kling 4.5 Preview」の先行テストが始まっています。画像1枚から、45秒の物語の動画がつくれると話題です！
+
+まだ正式公開の前で、一部のクリエイターが先に試して"
+C257,日区创作者 @TechTalkNAVI：图生视频与首尾帧实测（85s）,@TechTalkNAVI,Image-to-Video & Start/End Keyframes,85s,Index,https://x.com/TechTalkNAVI,"宝箱が光っているのは、夜のうちに誰かが光を入れて回っているから。
+『THE NIGHT SHIFT ― 宝箱の灯』
+
+Kling 4.5 Preview で作りました！
+※Kling動画モデル「Kling 4.5」のプレビュー版です。正式版は引き続き開発・改善中とのことです。
+
+"
+C258,Kling 4.5 图生视频与首尾帧实测（@ethanorbe · 15s）,@ethanorbe,Image-to-Video & Start/End Keyframes,15s,Index,https://x.com/ethanorbe,"spent way too long tonight just rerunning shots for fun
+
+GPT-6.3 Astra for the first frame, Higgsfield Kling 4.5 for everything that moves. "
+C259,日区创作者 @akiyoshisan：图生视频与首尾帧实测（69s）,@akiyoshisan,Image-to-Video & Start/End Keyframes,69s,Index,https://x.com/akiyoshisan,"Kling 4.5 Preview を、4.0 と同じ画像・同じプロンプト・1080p・一発出しで比べました。
+
+4課題とも、どちらもプロンプトのカット割りどおりに着地。違いは「同じ一文の出し方」に出ました。
+・「雪と風が顔に吹きつける」→ 4.0は背中から／4.5は顔の寄り
+・"
+C260,日区创作者 @makeryinc：图生视频与首尾帧实测（44s）,@makeryinc,Image-to-Video & Start/End Keyframes,44s,Index,https://x.com/makeryinc,"John W さん @PocketScreenAI による、動画生成AIの Kling 4.5 で作られた美しいアニメ作品が話題になっています。
+
+制作手法を作者本人が言及していたのでメモ。
+なお、プロンプトは中国語と日本語が混ざった非常に長い文章でここでは共有しない、と本人が書"
+C261,Kling 4.5 图生视频与首尾帧实测（@WanderingC76 · 45s）,@WanderingC76,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/WanderingC76,"There has never been a lip-sync model this good. The song lyrics are included in the prompt  🎶 
+
+Image: Midjourney V9 
+Prompt: GPT Astra 6.3"
+C262,Kling 4.5 图生视频与首尾帧实测（@MartinSzerment · 45s）,@MartinSzerment,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/MartinSzerment,"45 seconds in a single pass, with audio, means no more stitching four short shots into one scene. Kuaishou's Kling 4.5 Preview landed this w"
+C263,Kling 4.5 early access（45s）,Community,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/hbzanclub,"可灵的下一代视频模型，先以 Kling 4.5 Preview 的形式给部分创作者 early access 试用，最近不少人在晒成片。
+
+第三方平台 Runware 的文档写：这是可灵下一代视频模型的早期版本，一段能生成 3 到 45 秒，带原生声音；可以从文字生成，也可以给首"
+C264,Kling 4.5 图生视频与首尾帧实测（@CurieuxExplorer · 34s）,@CurieuxExplorer,Image-to-Video & Start/End Keyframes,34s,Index,https://x.com/CurieuxExplorer,"Who knew table football could feel this intense? 😅
+
+Loved playing with camera angles and anime action using GPT-6.3 Astra + Higgsfield Kling"
+C265,Kling 4.5 图生视频与首尾帧实测（@artimindArt · 45s）,@artimindArt,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/artimindArt,"An 80s-style harbour robot that splits a tidal wave with its arms, and not a single panel morphs
+
+GPT-6.3 Astra + Higgsfield Kling 4.5 are i"
+C266,Kling 4.5 图生视频与首尾帧实测（@ForAllaNov · 25s）,@ForAllaNov,Image-to-Video & Start/End Keyframes,25s,Index,https://x.com/ForAllaNov,"Generated from a single image and a text prompt in Kling 4.5 Preview. The model follows the prompt precisely—no background music, just sound"
+C267,日区创作者 @akuai33：图生视频与首尾帧实测（45s）,@akuai33,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/akuai33,"Kling 4.5 x Astra 6.3
+これははっきり言って、
+1年かけてやっと実現できたスタイルですw
+海外兄貴の動画を色々と学ばせていただき、
+真似させていただきました。
+ですので、オリジナルではないです！
+OriginalはTapnowのスーパーエリートクリエイター K"
+C268,Kling 4.5 图生视频与首尾帧实测（@D_studioproject · 37s）,@D_studioproject,Image-to-Video & Start/End Keyframes,37s,Index,https://x.com/D_studioproject,"How far can we push AI generated anime fight scenes?
+
+GPT-6.3 Astra × Higgsfield Kling 4.5 might be my new favorite animation combo.
+
+Especi"
+C269,日区创作者 @Ryuki_Yano：图生视频与首尾帧实测（45s）,@Ryuki_Yano,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/Ryuki_Yano,"Kling 4.5 Preview（1080p）で生成してみました。
+
+表現の幅が他のAIに比べて、かなりいろんな表現ができる印象。
+
+1枚の画像とちょっとしたプロンプトだけで、このようなカメラワークや身体の動きを表現できるのは、他の動画生成AIにはないだろう。これからのAIアニ"
+C270,Kling 4.5 图生视频与首尾帧实测（@PocketScreenAI · 45s）,@PocketScreenAI,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/PocketScreenAI,Astra 6.3+Kling 4.5 1080p: Building scenes with 45s of room is just so much smoother.
+C271,日区创作者 @KEETY2591756：图生视频与首尾帧实测（55s）,@KEETY2591756,Image-to-Video & Start/End Keyframes,55s,Index,https://x.com/KEETY2591756,"こりゃ楽しい🔥Kling 4.5 Preview 使ったよー。詳細は⬇️実写版は引用にて🎬
+
+✅ キーフレームのみ
+✅ 45秒生成/180クレジット消費
+✅ 480pドラフトモードあり
+✅ 1080pもあり。現在はかなり時間かかる（2時間越え）
+#KlingAI @Kling_a"
+C272,日区创作者 @boke_ai：图生视频与首尾帧实测（50s）,@boke_ai,Image-to-Video & Start/End Keyframes,50s,Index,https://x.com/boke_ai,"Midjourney v9 × Kling 4.5 × Seedaudio 1.5
+
+エモ動画にSeedaudio 1.5でBGMとSEをつけてもらった！
+
+急ぎで音つけたいときにめちゃ便利！
+Capcutからサクッと使えました
+
+#capcutseedaudio15 #capc"
+C273,日区创作者 @h64g_：图生视频与首尾帧实测（45s）,@h64g_,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/h64g_,"Kling 4.5 Preview #KlingAI @Kling_ai 
+45秒生成。480pでプレビュー生成してから気に入ったら1080pで本編生成可能に。
+今はOmniが使えず最初最後の2枚生成で動画生成できるみたい。今回は画像1枚で生成。"
+C274,日区创作者 @ai_nove：图生视频与首尾帧实测（45s）,@ai_nove,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/ai_nove,"Astra 6.3 + Kling 4.5 480p 45秒 ほぼテスト動画
+キャラ並んでいるだけの一枚画像から。
+スタート・エンドフレームの二枚でどれだけ上手くできるかだな・・・"
+C275,日区创作者 @os_shim：图生视频与首尾帧实测（45s）,@os_shim,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/os_shim,"最近リリースラッシュですが、Kling 4.5も近日公開らしいです👀
+
+ひと足先にKling 4.5 Previewをテストさせてもらいました。
+今回はT2Vで編集なし、一発でこの45秒が出ました！
+
+日本語の理解がかなり良くなった印象です。
+参照画像無しでも本のタイトルの文字ま"
+C276,Kling 4.5 图生视频与首尾帧实测（@garlotic · 30s）,@garlotic,Image-to-Video & Start/End Keyframes,30s,Index,https://x.com/garlotic,"THE MOVEMENT IS THE WHOLE POINT.
+
+you can have the prettiest image in the world, but getting the animation to actually work is another story"
+C277,日区创作者 @yarakashiyama_：图生视频与首尾帧实测（45s）,@yarakashiyama_,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/yarakashiyama_,"走れなくなった老犬のお話。
+『もういっかい』45秒。
+
+GPT-6.3 Astra × Higgsfield Kling 4.5
+アニメ、めちゃくちゃうまい！
+
+公式によると、このモデルは
+Higgsfieldが市場最安です。
+
+#higgsfieldpartner"
+C278,Kling 4.5 45 秒 480P（45s）,Community,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/derek_wall90176,"可灵4.5 preview 开始内测，也可以做到单次最长 45秒了，并且还上了480P样片模式，同时提示词理解叙事能力大幅提升，我试着就用一句话就生成了这个小影片，我的提示词是：“构思一个武侠故事，充满金庸小说的情节”
+真的，AI视频的竞争太激烈了！ 游戏还没有结束！
+#klin"
+C279,Kling 4.5 图生视频与首尾帧实测（@GLOBALCENTER14 · 20s）,@GLOBALCENTER14,Image-to-Video & Start/End Keyframes,20s,Index,https://x.com/GLOBALCENTER14,"I’ve tested the ""first and last frame"" mode in the Kling 4.5 preview—since the ""Omni"" mode isn’t available yet—and I have two observations. "
+C280,日区创作者 @RockzAiLab：图生视频与首尾帧实测（64s）,@RockzAiLab,Image-to-Video & Start/End Keyframes,64s,Index,https://x.com/RockzAiLab,"GPT-Astra 6.3 × Higgsfield Kling 4.5
+アニメ風との相性、めっちゃ良き✨
+しかもHiggsfieldは最安値！"
+C281,日区创作者 @kapiaijp：图生视频与首尾帧实测（45s）,@kapiaijp,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/kapiaijp,"『その時間で、何をする？』｜45秒ドラマ
+一発で生成した
+
+読書に興味のない20代の主人公は、
+調べものも課題の下調べもAIに頼む。
+今夜も課題は早く片づいた。久しぶりに絵を描けると思ったのに、気づけば30分、スマホをスクロールしている。机の上の絵は、昨日から一線も増えていない。"
+C282,Kling 4.5 图生视频与首尾帧实测（@OpenDesignDevs · 6s）,@OpenDesignDevs,Image-to-Video & Start/End Keyframes,6s,Index,https://x.com/OpenDesignDevs,"Day 0 support for Kling 4.5 Preview on OpenDesign.
+
+→ Text-to-video and image-to-video
+→ Up to 45s with native audio in a single generation
+"
+C283,Kling 4.5 图生视频与首尾帧实测（@jojoosol · 45s）,@jojoosol,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/jojoosol,"Kling 4.5 x Astra 6.3
+
+45 seconds, one shot. No reference image, just a prompt. (480p)
+
+There are a few inconsistencies that are easy to fix"
+C284,日区创作者 @CHIBIKURO_QnQ：图生视频与首尾帧实测（15s）,@CHIBIKURO_QnQ,Image-to-Video & Start/End Keyframes,15s,Index,https://x.com/CHIBIKURO_QnQ,"電撃バトル × ドラム内の回転撮影 × 静電気
+
+こういう開始1秒で独自の世界観をぶちまける系のアニメも大好物！
+コインランドリーバトル、めっちゃ楽しい！
+GPT-6.3 Astra + Higgsfield Kling 4.5で作ったアニメーション
+
+HiggsfieldのKl"
+C285,Kling 4.5 图生视频与首尾帧实测（@1stLight_Ai · 45s）,@1stLight_Ai,Image-to-Video & Start/End Keyframes,1s,Index,https://x.com/1stLight_Ai,My first little test with Kling 4.5 x 6.3 Astra featuring my OCs. Prompting this model is very reminiscent of prompting Grok Imagine 2. Espe
+C286,日区创作者 @aiehon_aya：图生视频与首尾帧实测（45s）,@aiehon_aya,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/aiehon_aya/status/2132022689724579897,"水彩アニメやりたかったのー！！！
+AIで画像１枚読み込ませるだけでいけた👼
+Kling 4.5 Preview│KlingCPP"
+C287,Kling 4.5 图生视频与首尾帧实测（@madmadhere · 25s）,@madmadhere,Image-to-Video & Start/End Keyframes,25s,Index,https://x.com/madmadhere/status/2132493513162182793,"manga pages on the bottom, anime on top. GPT-6.3 Astra + Higgsfield Kling 4.5 one shotted it
+
+i can't stop feeding it pages
+
+live on @higgsf"
+C288,Kling 4.5 图生视频与首尾帧实测（@ozansihay · 45s）,@ozansihay,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/ozansihay/status/2131491657639956927,"Peki Kling 4.5 Türkçe şarkı konusunda nasılmış diye merak ettim ve sonuç.. 
+Sözleri müziği tamamen kendisi yaptı bu arada ben çok basit bir "
+C289,日区创作者 @boke_ai：图生视频与首尾帧实测（45s）,@boke_ai,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/boke_ai/status/2131361898549633480,"Kling 4.5 Preview登場！
+
+Midjourney V9で作った一枚の画像から45秒のエモいアニメーション
+
+質感キープ力がエグすぎ🤯
+
+「絵柄は好きだけど動かすと崩れちゃう」を解決するモデルだー！
+演技やカット割りも最高だし
+
+好きな絵柄で物語作れるようになる！
+"
+C290,日区创作者 @IntLab0000：图生视频与首尾帧实测（18s）,@IntLab0000,Image-to-Video & Start/End Keyframes,18s,Index,https://x.com/IntLab0000/status/2131319489405018184,"Test (Kling 4.5 Preview)
+CPPとして先行体験させていただいてます。Klingは参照画像から世界観を作るのが良いと思います(実写のリアリズムと動きは、プロンプトのみの方が良いことも多いです)。
+カットは細かめに個別生成するのがコツかもしれません。
+
+#Kl"
+C291,Kling 4.5 图生视频与首尾帧实测（@Omaofweb3 · 25s）,@Omaofweb3,Image-to-Video & Start/End Keyframes,25s,Index,https://x.com/Omaofweb3/status/2132585580663919057,"finally got to experiment with GPT-6.3 Astra and Higgsfield Kling 4.5.
+
+the amount of detail you can bring into an animation with these tool"
+C292,日区创作者 @ABCkenji：图生视频与首尾帧实测（45s）,@ABCkenji,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/ABCkenji/status/2132070398510699000,"ようやく試せた kling 4.5 Preview ✨
+
+なんとコチラ…
+スタートフレーム画像とプロンプトのみ🫪
+
+4.0から0.5だけあがったとは思えぬ
+素晴らしいクオリティ👏
+
+虜になりますね🤤
+
+@Kling_ai #KlingAI"
+C293,日区创作者 @mi7_crypto：图生视频与首尾帧实测（44s）,@mi7_crypto,Image-to-Video & Start/End Keyframes,44s,Index,https://x.com/mi7_crypto/status/2132248313370230797,"Kling 4.5 Preview かなりいい感じ。
+今はまだ、体験版なのでスタートエンドですが、Ominiリファレンスが楽しみです。
+#KlingAI @Kling_ai 
+スタート画像から一貫して45秒キャラを引き継げているので参照は強そうです！
+只、実写質感が途中で、3Dゲ"
+C294,日区创作者 @IntLab0000：图生视频与首尾帧实测（66s）,@IntLab0000,Image-to-Video & Start/End Keyframes,66s,Index,https://x.com/IntLab0000/status/2131494859966157072,"Test (Kling 4.5 Preview + GPT-6.3 Astra)
+
+KlingとSunoで生成した素材をCodexで編集してもらいました。Sunoではプロンプトと併せて作曲のタネになるMIDIもAstraが作成し、コマ落ち速度の調整やテープ切れのリピートなども演出"
+C295,Kling 4.5 图生视频与首尾帧实测（@0xRhinoX · 20s）,@0xRhinoX,Image-to-Video & Start/End Keyframes,20s,Index,https://x.com/0xRhinoX/status/2132511152617775115,"WTF. GPT-6.3 Astra drew one frame and Higgsfield Kling 4.5 turned it into a living ink painting
+
+Paused it mid-chase and every frame still l"
+C296,日区创作者 @studio_oneroom：图生视频与首尾帧实测（45s）,@studio_oneroom,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/studio_oneroom/status/2131734090449916152,"Kling 4.5 Preview 先行体験
+
+Midjourney v9で作った画像を1枚だけリファレンスしてKling 4.5で生成しています。
+
+最初の11秒くらいまでMidjourneyテイストの絵ですけど11秒以降はKling 4.5テイストの絵に完全に変わってしまって"
+C297,Kling 4.5 图生视频与首尾帧实测（@0xOrionVega · 20s）,@0xOrionVega,Image-to-Video & Start/End Keyframes,20s,Index,https://x.com/0xOrionVega/status/2132512990993797475,"what the f*ck… i got emotional over a rusty robot i made from one frame
+
+GPT-6.3 Astra drew him, Higgsfield Kling 4.5 made him walk. with he"
+C298,日区创作者 @towya_aillust：图生视频与首尾帧实测（45s）,@towya_aillust,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/towya_aillust/status/2131335251310121240,"Kling 4.5 Preview お試し中
+ストーリーボード1枚の参照(キーフレーム)から45秒生成でこれが出るのは良いですね！
+#KlingAI @Kling_ai"
+C299,日区创作者 @punkuma_ai：图生视频与首尾帧实测（45s）,@punkuma_ai,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/punkuma_ai/status/2132355167332769860,"Kling 4.5 Previewを先行体験
+1枚のイラストから45秒のアニメを一発生成。
+Kling AIで作った冬はどこか暖かかった
+
+@Kling_ai
+#KlingAI #Kling45 #AIアニメ"
+C300,Kling 4.5 图生视频与首尾帧实测实测（45s）,Community,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/anglina0514/status/2132398739734356076,"震惊瘫坐🤯这是可灵4.5用一句话一张图生成的视频
+
+以前效果不太行，是因为AI不聪明，编的不太好，现在不一样了，聪明的AI编的很好，甚至比你脑中想的还要好……问题就在于，这玩意就不存在人类什么事了，所谓门槛直接降到“零”……"
+C301,日区创作者 @towya_aillust：图生视频与首尾帧实测（45s）,@towya_aillust,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/towya_aillust/status/2131318867758825869,"Kling 4.5 Preview を試させてもらっています
+ストーリーボード1枚の参照(キーフレーム)から45秒生成！
+
+参照力が強いモデルだとストーリーボードのまま出てきてカスカスになってしまいますが、Kling 4.5 Previewは画像に引っ張られない（ストーリーボード"
+C302,Kling 4.5 图生视频与首尾帧实测（@ChrisGwinnLA · 45s）,@ChrisGwinnLA,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/ChrisGwinnLA/status/2131795993519939658,"Open Portal: Live Action Redux. 
+
+Funny accident: when I was creating my Stay Back video (posted yesterday) I accidentally copied and pasted"
+C303,日区创作者 @ai_animer：图生视频与首尾帧实测（45s）,@ai_animer,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/ai_animer/status/2132337785923346558,"Kling 4.5 Preview 先行体験です！✨
+
+スタートフレームとエンドフレーム画像を指定、一括生成45秒アニメです。
+初生成で、ゾクゾクってするほと思った通りに動くのは初めての感覚です。
+(BGMはSUNO楽曲を使っています）
+
+#KlingAI @Kling_ai"
+C304,日区创作者 @seiiiiiiiiiiru：图生视频与首尾帧实测（57s）,@seiiiiiiiiiiru,Image-to-Video & Start/End Keyframes,57s,Index,https://x.com/seiiiiiiiiiiru/status/2132492359388811564,"Kling 4.5 Preview📢登場!!
+今日からご利用可能となりました！
+最大45秒生成でアニメスタイルやアクションなど以前とは比べ物にならないくらい成長したKlingをぜひお試しください🍀
+※この動画は１枚の画像から２回動画を生成して前後につないでいます。
+@KlingA"
+C305,Kling 4.5 图生视频与首尾帧实测（@alextalksai · 22s）,@alextalksai,Image-to-Video & Start/End Keyframes,22s,Index,https://x.com/alextalksai/status/2132566868363776301,"ok i genuinely didn't expect higgsfield Kling 4.5 to generate a mini interstellar series this well
+
+gpt-6.3 astra drew it, higgsfield kling "
+C306,Kling 4.5 图生视频与首尾帧实测（@Noor_ul_ain43 · 45s）,@Noor_ul_ain43,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/Noor_ul_ain43/status/2131744930301432105,"Kling is back at the SOTA level! 🔥 turning a single reference image
+into a cohesive, creator-style vlog sequence shows how sharp Kling 4.5
+P"
+C307,日区创作者 @DeepForest_Inc：图生视频与首尾帧实测（41s）,@DeepForest_Inc,Image-to-Video & Start/End Keyframes,41s,Index,https://x.com/DeepForest_Inc/status/2132217422669300224,"【PR】Kling 4.5 Previewがリリースされましたが、4.0で制作した動画が残っていたので急いで投稿！😅
+
+巨大おばあちゃんゾンビを倒すTPSゲーム風動画です🎮
+
+編集はCodexの6.3 Astraにサクッとお任せ！
+40秒と少し長めですが、お時間のある方はぜひ☺️"
+C308,日区创作者 @hiromi_sound：图生视频与首尾帧实测（30s）,@hiromi_sound,Image-to-Video & Start/End Keyframes,30s,Index,https://x.com/hiromi_sound/status/2132474192562094302,"Kling 4.5 Previewがすごいことになってます…！
+
+大胆な遠近法、疾走感、キャラクターの誇張作画、表情演技、カメラワーク、緩急のあるカット割り。
+
+これが、たった1枚の画像から一発生成。
+
+しかも、45秒用のプロンプトを渡したのに、うっかり30秒に設定してしまいまし"
+C309,Kling 4.5 图生视频与首尾帧实测（@charlenehtz · 45s）,@charlenehtz,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/charlenehtz/status/2132513931407065197,"ZERO edits. not one.
+
+it started as one manga page from GPT-6.3 Astra. Higgsfield Kling 4.5 turned it into this.
+
+the cat never morphs, not "
+C310,日区创作者 @seisei_ai_1st：图生视频与首尾帧实测（45s）,@seisei_ai_1st,Image-to-Video & Start/End Keyframes,1s,Index,https://x.com/seisei_ai_1st/status/2132400354734317575,"同じ台本・同じ画像で、Kling 4.5版に続いてPollo AIの「HappyWan」版も作ってみました🎬
+「絶対、美容かアパレル関係ですよね？」
+声かけから連絡先交換まで45秒ワンカット。
+Kling 4.5とHappyWan、違い分かりますか？どっちが好きですか？
+#Pol"
+C311,日区创作者 @hiromi_sound：图生视频与首尾帧实测（45s）,@hiromi_sound,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/hiromi_sound/status/2132445080174907503,"ひらめき、稼働中💡✨
+
+Midjourney V9で作った機械仕掛けのタイポグラフィを、Kling 4.5 Previewで45秒のワンクリップ🎥
+
+1枚の画像から、ここまで世界が広がるなんて！
+
+#KlingAI"
+C312,Kling 4.5 图生视频与首尾帧实测（@opener_ai · 30s）,@opener_ai,Image-to-Video & Start/End Keyframes,30s,Index,https://x.com/opener_ai/status/2132013361030103531,"Kling 4.5 Preview @Kling_ai 
+Generated a 30-second video with Kling using just a prompt, then asked Astra 6.3 for matching music and produce"
+C313,日区创作者 @Ryuki_Yano：图生视频与首尾帧实测（45s）,@Ryuki_Yano,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/Ryuki_Yano/status/2132350809811882124,"Kling 4.5 Preview 画像1枚からこんなにすごい映像ができるの、マジでAIアニメ一段レベル上がったな。
+
+本当にちょっとした指示でここまでいけるのはすごいな"
+C314,Kling 4.5 图生视频与首尾帧实测（@naldzyul · 30s）,@naldzyul,Image-to-Video & Start/End Keyframes,30s,Index,https://x.com/naldzyul/status/2132517041269875128,"i gave it one manga page and didn't touch anything after.
+
+GPT-6.3 Astra made the page, Higgsfield Kling 4.5 animated it.
+
+the choreography "
+C315,日区创作者 @IntLab0000：图生视频与首尾帧实测（45s）,@IntLab0000,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/IntLab0000/status/2132512632410431659,"Test (Kling 4.5 Preview + GPT-6.3 Astra)
+こういう表現はCGでもなかなか難しいような気がします。
+
+生成した動画の動きに合わせたベースをAstraにMIDIで作ってもらい、そこからSuno生成やフィードバックを繰り返して音楽をつけました。
+"
+C316,Kling 4.5 图生视频与首尾帧实测（@leilamakes · 33s）,@leilamakes,Image-to-Video & Start/End Keyframes,33s,Index,https://x.com/leilamakes/status/2132521910009237640,"WARNING: do not let Higgsfield Kling 4.5 near your manga pages
+
+GPT-6.3 Astra made me one little page about a monkey who has to save the wor"
+C317,Kling 4.5 图生视频与首尾帧实测（@deanwperkins · 30s）,@deanwperkins,Image-to-Video & Start/End Keyframes,30s,Index,https://x.com/deanwperkins/status/2132519964590678322,"WE MIGHT BE LOOKING AT THE GREATEST ANIME MAKER IN HISTORY HOLY SH*T
+
+one manga page from GPT-6.3 Astra, Higgsfield Kling 4.5 animated the r"
+C318,Kling 4.5 图生视频与首尾帧实测（@saidstetic · 30s）,@saidstetic,Image-to-Video & Start/End Keyframes,30s,Index,https://x.com/saidstetic/status/2132578295837303174,"this was a still drawing 10 minutes ago.
+
+I made one manga page with GPT-6.3 Astra and gave it to Higgsfield Kling 4.5.
+
+now it's a full sce"
+C319,日区创作者 @FalconG_J：图生视频与首尾帧实测（46s）,@FalconG_J,Image-to-Video & Start/End Keyframes,46s,Index,https://x.com/FalconG_J/status/2131740563082977762,"GPT-6.3 Astra に新しく付いたのは「目と耳」
+音声はそのまま聞き、動画は必要な場面を自分で見に行きます。
+
+作らせて終わりにせず、出来た物を見せて、直す所を挙げてもらう。ここまで任せると強い。
+
+答えを Kling 4.5 Preview で45秒にしました。
+
+#C"
+C320,Kling 4.5 图生视频与首尾帧实测（@YapayZekaSerisi · 44s）,@YapayZekaSerisi,Image-to-Video & Start/End Keyframes,44s,Index,https://x.com/YapayZekaSerisi/status/2132564960748433773,"45-Second Anime Fight Test
+
+GPT-6.3 Astra + Higgsfield Kling 4.5, live on Higgsfield right now at the lowest price on the market.
+
+DM me if "
+C321,日区创作者 @FalconG_J：图生视频与首尾帧实测（41s）,@FalconG_J,Image-to-Video & Start/End Keyframes,41s,Index,https://x.com/FalconG_J/status/2131953012046446854,"GPT-6.3 Astra で、何が変わった？
+5つを40秒にまとめました。
+
+① 目と耳（音声と動画をそのまま読む）
+② 持続モード（1つの依頼に何時間も）
+③ 使える量の目安が約3倍
+④ 速さ25%アップと、サイトの見た目
+⑤ API の料金は同じ
+
+Kling 4.5 Pr"
+C322,Kling 4.5 图生视频与首尾帧实测（@andresvandal · 44s）,@andresvandal,Image-to-Video & Start/End Keyframes,44s,Index,https://x.com/andresvandal/status/2132574801764155660,"Red Riding Hood doesn't fight.
+She summons.
+
+Two ink wolves, one hunter with a very big axe. Made with GPT-6.3 Astra + Higgsfield Kling 4.5,"
+C323,Kling 4.5 图生视频与首尾帧实测（@wandermist · 20s）,@wandermist,Image-to-Video & Start/End Keyframes,20s,Index,https://x.com/wandermist/status/2132584862657736997,"I gave GPT-6.3 Astra one idea and it drew me a manga page, then handed it to Higgsfield Kling 4.5
+
+it came back as a full rooftop sword figh"
+C324,日区创作者 @DiDiDi0045：图生视频与首尾帧实测（45s）,@DiDiDi0045,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/DiDiDi0045/status/2132428111757402141,"よい。
+オムニリファレンスで生成したい。
+
+Kling 4.5 Preview
+#KlingAI"
+C325,日区创作者 @ai_Tyler_no_bu：图生视频与首尾帧实测（45s）,@ai_Tyler_no_bu,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/ai_Tyler_no_bu/status/2132406953318265139,"Kling 4.5 Preview 使ってみました
+参照は出来ないとのことで
+
+１枚の画像を添付して作った動画になります
+一貫性が凄い・・・・
+１枚の画像なのに・・・
+#KlingAI
+@Kling_ai
+#KlingAI45Preview #KlingAICPP"
+C326,Kling 4.5 图生视频与首尾帧实测（@Mechanismo0 · 30s）,@Mechanismo0,Image-to-Video & Start/End Keyframes,30s,Index,https://x.com/Mechanismo0/status/2132579221230715042,"I can't say I'm the biggest anime fan, but this is so good
+
+GPT-6.3 Astra + Higgsfield Kling 4.5 = INSANE animation quality. 🤯 
+
+And Higgsfi"
+C327,日区创作者 @ryo05m：图生视频与首尾帧实测（43s）,@ryo05m,Image-to-Video & Start/End Keyframes,43s,Index,https://x.com/ryo05m/status/2132319901083914476,"最大45秒を一度に生成できる Kling 4.5 Preview。
+今回も Image to Video で、画像1枚とプロンプトだけでここまでまとまりました。
+
+スタイルの一貫性を保ったまま、大きな動き、複雑なカメラワーク、キャラの細かい演技が強化されているのを、かなり感じます"
+C328,日区创作者 @FalconG_J：图生视频与首尾帧实测（46s）,@FalconG_J,Image-to-Video & Start/End Keyframes,46s,Index,https://x.com/FalconG_J/status/2132228405408280614,"GPT-6.3 Astra、どこで使える？いくらかかる？
+
+・いちばん安いプランは、月20ドルの Plus
+・選ぶ場所は、Work の画面と Codex
+・Plus の目安は、5時間あたり18〜150メッセージ
+
+重い仕事を回す前に、使える量の残りを見ておく。
+
+Kling 4."
+C329,日区创作者 @FalconG_J：图生视频与首尾帧实测（46s）,@FalconG_J,Image-to-Video & Start/End Keyframes,46s,Index,https://x.com/FalconG_J/status/2132091144796557511,"GPT-6.3 Astra の使い方ベスト5。
+X の投稿を読んで数えました。
+
+1位 3D を一発で作らせる
+2位 動画・アニメを一から作らせる
+3位 動画を見せて、解説や編集をさせる
+4位 アプリやサイトを作らせる
+5位 絵・バナー・アートを作らせる
+
+Kling 4.5 P"
+C330,日区创作者 @h64g_：图生视频与首尾帧实测（45s）,@h64g_,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/h64g_/status/2131585686700798318,"Kling 4.5 Preview
+#KlingAI @Kling_ai #KlingAI45Preview #KlingAICPP
+45秒ワンショットロングテイク実験。FL画像指定。
+「白菜、丸まる前に鹿にたべられちゃったんだよ」「なんだよまったく」
+踊り方がおかしいと思ったら"
+C331,日区创作者 @sarasara_aiart：图生视频与首尾帧实测（35s）,@sarasara_aiart,Image-to-Video & Start/End Keyframes,35s,Index,https://x.com/sarasara_aiart/status/2132520069792186865,"話題のKling 4.5 PreviewがHiggsfield に登場！ 早すぎる！
+
+こちらの動画はHiggsfieldさんより！
+「GPT-6.3 Astra」で漫画のページを作り「Higgsfield Kling 4.5」でそれをアニメーション化！
+Higgsfieldなら"
+C332,Kling 4.5 图生视频与首尾帧实测实测（37s）,Community,Image-to-Video & Start/End Keyframes,37s,Index,https://x.com/joshesye/status/2132514495331520601,"一张角色图，生成一条45秒动画，AI视频正式进入单图时代。
+
+可灵4.5 生成。"
+C333,Kling 4.5 图生视频与首尾帧实测（@aripratama293 · 45s）,@aripratama293,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/aripratama293/status/2132581285222867015,"Everyone who challenged Lightning eventually gave up.
+Fire was the first to make him smile.
+
+THUNDERFIRE ⚡🔥
+
+GPT-6.3 Astra + Higgsfield Klin"
+C334,Kling 4.5 图生视频与首尾帧实测（@arceyul · 45s）,@arceyul,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/arceyul/status/2132513905247244480,"I didn't touch a SINGLE frame of this.
+
+I made one manga page with GPT-6.3 Astra and ran it through Higgsfield Kling 4.5.
+
+It came back as a"
+C335,Kling 4.5 图生视频与首尾帧实测实测（29s）,Community,Image-to-Video & Start/End Keyframes,29s,Index,https://x.com/laizhi2001/status/2132498545714532482,"这一次，全球动漫行业可能真要被AI颠覆了！
+
+这段由GPT-6.3 Astra 分镜 + Kling 4.5 Preview 生成的正片
+
+演示张力十分爆炸！！！
+
+第一眼有种看《电锯人》电影片段的感觉
+
+我想以后真别拿“AI生成的视频没灵魂”当挡箭牌了
+
+观众点开番剧，最后只认"
+C336,Kling 4.5 图生视频与首尾帧实测（@VxRender · 45s）,@VxRender,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/VxRender/status/2132575569489309966,"Humanity built its own monster.
+
+GPT-6.3 Astra and Higgsfield Kling 4.5 make an excellent animation duo. Higgsfield also offers the lowest p"
+C337,Kling 4.5 图生视频与首尾帧实测（@HeyThani · 29s）,@HeyThani,Image-to-Video & Start/End Keyframes,29s,Index,https://x.com/HeyThani/status/2132506573205315975,"GPT-6.3 Astra made this in 6 minutes using Higgsfield Kling 4.5 Preview
+
+First it generated the manga panels, then turned them into anime. P"
+C338,Kling 4.5 图生视频与首尾帧实测（@RyuPixelAi · 45s）,@RyuPixelAi,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/RyuPixelAi/status/2132581907149865363,"A tiny flying machine, a whole world of possibilities. ⚙️✨
+
+GPT-6.3 Astra + Higgsfield Kling 4.5 create incredible animations, and Higgsfiel"
+C339,Kling 4.5 图生视频与首尾帧实测（@joshesye · 37s）,@joshesye,Image-to-Video & Start/End Keyframes,37s,Index,https://x.com/joshesye/status/2132513563063501110,"Valkyrie of the Starry Vault
+
+As darkness engulfs the cosmos, she stands alone to safeguard the blue planet behind her.
+
+Kling 4.5 – Single-"
+C340,Kling 4.5 图生视频与首尾帧实测（@FutureVibesAi · 43s）,@FutureVibesAi,Image-to-Video & Start/End Keyframes,43s,Index,https://x.com/FutureVibesAi/status/2132576004099154332,"You can cancel the journey. You can’t cancel her plans.
+That's me 😁
+GPT-6.3 Astra + Higgsfield Kling 4.5 delivered 45 seconds of fluid anima"
+C341,Kling 4.5 图生视频与首尾帧实测（@CHAO2U_AI · 15s）,@CHAO2U_AI,Image-to-Video & Start/End Keyframes,15s,Index,https://x.com/CHAO2U_AI/status/2132581047082909706,"Done before the pizza gets cold. GPT-6.3 Astra + Higgsfield Kling 4.5.
+
+This level of anime, in just a few steps.
+
+The lowest price on Higgs"
+C342,韩区创作者 @hmmmmmm1458：图生视频与首尾帧实测（30s）,@hmmmmmm1458,Image-to-Video & Start/End Keyframes,30s,Index,https://x.com/hmmmmmm1458/status/2132552222168990097,"GPT-6.3 Astra + KLING 4.5 로 애니 한편 만들었습니다. 영상 마지막 반전이 ㄹㅈㄷ..
+
+@higgsfield 에서 내돈내산으로 생성했고 프롬프트는 이거 한줄👇
+KLING 4.5가 나왔다는데 너가 알아서 야무진 애니 만들어와봐 긴장감"
+C343,日区创作者 @Toshi_nyaruo_AI：图生视频与首尾帧实测（126s）,@Toshi_nyaruo_AI,Image-to-Video & Start/End Keyframes,126s,Index,https://x.com/Toshi_nyaruo_AI/status/2132318240022176227,"[PR] Kling 4.5 Previewを一足先に体験🎦 
+
+1クリップ45秒生成で繋ぎました。
+カートゥーン的な動きもよい！
+
+リファレンスから、画風を維持できるパワーがすごい😆
+
+#KlingAI
+@Kling_ai"
+C344,日区创作者 @ai_Tyler_no_bu：图生视频与首尾帧实测（45s）,@ai_Tyler_no_bu,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/ai_Tyler_no_bu/status/2132407008871805296,"Kling 4.5 Preview 使ってみました
+参照は出来ないとのことで
+
+１枚の画像を添付して作った動画になります
+一貫性が凄い・・・・
+１枚の画像なのに・・・
+#KlingAI
+@Kling_ai
+#KlingAI45Preview #KlingAICPP"
+C345,Kling 4.5 图生视频与首尾帧实测（@Arvin010717 · 45s）,@Arvin010717,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/Arvin010717/status/2132580662251339877,"Zero dialogue. Just screaming engines, blind hairpin drifts, headlights off in the fog, and breaking out into a sunrise sea of clouds.
+
+Hone"
+C346,日区创作者 @poruru_ai：图生视频与首尾帧实测（45s）,@poruru_ai,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/poruru_ai/status/2132518498081657014,"Kling 4.5 Previewで45秒の動画を生成！
+スタートフレームとエンドフレームに画像を入れて、GPT-6.3 Astraにプロンプトを作ってもらっただけ。
+お値段はMAGI-2と同額。これは面白いモデルが出ましたね💖
+リファレンス機能には対応していないけど、スタートフ"
+C347,日区创作者 @KEETY2591756：图生视频与首尾帧实测（45s）,@KEETY2591756,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/KEETY2591756/status/2132500884760486032,"これ・・・一枚画像から。
+全員使えるぞ🔥Kling 4.5 Preview㊗️リリース✨
+ドラフト・下書きモードで45秒使い倒そう‼️ プロンプトはリプに☺️ #KlingAI @Kling_ai"
+C348,日区创作者 @szounft：图生视频与首尾帧实测（30s）,@szounft,Image-to-Video & Start/End Keyframes,30s,Index,https://x.com/szounft/status/2132502591322116155,"赤いコートの人と、白いコートの人。
+
+ホームですれ違うだけのはずだったッス。
+
+下のマンガはGPT-6.3 Astra、上のアニメはHiggsfield Kling 4.5。
+
+カットが替わっても、二人はずっと同じ顔のままッス。
+いちばん財布にやさしいのもHiggsfieldッス"
+C349,日区创作者 @HanaPetalAI：图生视频与首尾帧实测（45s）,@HanaPetalAI,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/HanaPetalAI/status/2132120676282904821,"なげやりミュージカル
+『終電、行っちゃった！』🚃💃
+
+Kling 4.5 Previewで日本語ミュージカルに挑戦！1枚の画像から45秒の映像を一括生成。
+
+#KlingAI"
+C350,Kling 4.5 图生视频与首尾帧实测（@whorange__ · 45s）,@whorange__,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/whorange__/status/2132574598453473297,"He only wanted the beach ball 🌊🧡
+
+Made the whole chase in GPT-6.3 Astra + Higgsfield Kling 4.5, one take, 45s.
+
+And Higgsfield has the lowes"
+C351,Kling 4.5 图生视频与首尾帧实测（@carlaarodrigzz · 42s）,@carlaarodrigzz,Image-to-Video & Start/End Keyframes,42s,Index,https://x.com/carlaarodrigzz/status/2132581020105142626,"a lazy cat's whole war against a robot vacuum, drawn as a manga page with GPT-6.3 Astra and brought to life by Higgsfield Kling 4.5
+
+the cat"
+C352,Kling 4.5 图生视频与首尾帧实测实测（45s）,Community,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/joshesye/status/2132512062266134988,"AI 视频正式进入单图时代。
+
+可灵 4.5，一张角色图，生成一条 45 秒动画。
+
+《星穹女武神：最后的羽翼》
+
+她守护了所有人。谁来守护她？
+
+#keling #可灵 #AI视频"
+C353,Kling 4.5 图生视频与首尾帧实测（@cesargomz29 · 45s）,@cesargomz29,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/cesargomz29/status/2132583453225095463,"every new anime world starts with a single idea, and this one became a whole game world
+
+GPT-6.3 Astra set the scene, Higgsfield Kling 4.5 a"
+C354,日区创作者 @szounft：图生视频与首尾帧实测（15s）,@szounft,Image-to-Video & Start/End Keyframes,15s,Index,https://x.com/szounft/status/2132537952354074705,"傘でも剣でもなく、背中の歯車で氷の狼を止めるッス。
+
+GPT-6.3 Astraで描いたマンガがHiggsfield Kling 4.5でそのまま動き出して、最後までキャラが崩れなかったッス。
+しかもこのアニメ作り、Higgsfieldが一番安いんスよ。"
+C355,Kling 4.5 图生视频与首尾帧实测（@CurieuxExplorer · 45s）,@CurieuxExplorer,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/CurieuxExplorer/status/2132578193593037298,"Some dreams are built, not born ❤️
+
+Really enjoying the storytelling possibilities of GPT-6.3 Astra + Higgsfield Kling 4.5 for animation.
+
+A"
+C356,Kling 4.5 图生视频与首尾帧实测（@VxRender · 45s）,@VxRender,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/VxRender/status/2132583319216722395,"That's a rather aggressive way to end a siege.
+
+Medieval action is ridiculously fun with GPT-6.3 Astra and Higgsfield Kling 4.5, especially "
+C357,Kling 4.5 v02（45s）,Community,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/nanyuan0412/status/2132520492133122230,"这是 kling 4.5 preview 的视频效果 v02 
+
+这次我只是用了一张参考图+提示词的输入，就出来了这样的效果
+
+制作使用 @renoiseai  模型 coming soon"
+C358,GPT6.3Astra（42s）,Community,Image-to-Video & Start/End Keyframes,42s,Index,https://x.com/Juntaohello/status/2132510071439704259,"GPT6.3Astra
+直接把影视行业提高一个档次
+下面是GPT6.3Astra+Kling4.5模型生成的动画
+Kling4.5就是目前为止最强的动画模型‼️‼️‼️"
+C359,Kling 4.5 图生视频与首尾帧实测（@crea_dei · 45s）,@crea_dei,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/crea_dei/status/2132578941353484728,"she lost her lyre, then played one note from inside the monster 🎵🪼
+
+GPT-6.3 Astra + Higgsfield Kling 4.5 are insanely good at animation, and"
+C360,Kling 4.5 图生视频与首尾帧实测（@annepando · 32s）,@annepando,Image-to-Video & Start/End Keyframes,32s,Index,https://x.com/annepando/status/2132573301583294480,"how many people would guess this started as one drawing?
+
+GPT-6.3 Astra for the page, Higgsfield Kling 4.5 for everything that moves. frame "
+C361,Kling 4.5 图生视频与首尾帧实测（@darkhourspd · 45s）,@darkhourspd,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/darkhourspd/status/2132577490388525458,"The animation / anime industry is cooked.
+One image. One prompt, That’s all it took to generate this animation with Kling 4.5,
+
+If nobody to"
+C362,日区创作者 @CHIBIKURO_QnQ：图生视频与首尾帧实测（15s）,@CHIBIKURO_QnQ,Image-to-Video & Start/End Keyframes,15s,Index,https://x.com/CHIBIKURO_QnQ/status/2132547587287003407,"超高速寿司バトルなのに最後のオチで笑ったｗ
+
+GPT-6.3 Astra + Higgsfield Kling 4.5のアニメ、最高なんですけど。
+これまでの自分の作風とは違うアニメが簡単に作れました。
+
+HiggsfieldのKling 4.5は市場最安値で使える。"
+C363,日区创作者 @sac_smartai：图生视频与首尾帧实测（45s）,@sac_smartai,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/sac_smartai/status/2132430409883693335,"1枚の絵から、45秒・10カットを
+一度に生成した、
+水中の短編アニメです。
+
+SACメンバーの
+Rocoさんの作品です。
+使用ツール：Kling 4.5 Preview
+
+👇ぜひご覧ください"
+C364,日区创作者 @szounft：图生视频与首尾帧实测（15s）,@szounft,Image-to-Video & Start/End Keyframes,15s,Index,https://x.com/szounft/status/2132550189273751669,"魚の群れの奥で、ガラスのドームの街に灯りがともったッス。
+
+GPT-6.3 Astraで描いたマンガを、Higgsfield Kling 4.5でアニメに。キャラが出てこない風景だけの1本でも、泡や水の音が奥から包んでくる立体的な効果音で没入感がすごいッス。
+Higgsfield"
+C365,日区创作者 @FalconG_J：图生视频与首尾帧实测（46s）,@FalconG_J,Image-to-Video & Start/End Keyframes,46s,Index,https://x.com/FalconG_J/status/2132229569784828127,"GPT-6.3 Astra、覚えておきたいのは次の3つ。
+
+1. 新しく付いたのは「目と耳」
+2. いちばん多かった使い方は、一から作らせること（1位が3D）
+3. 作らせて終わりにしない。出来た物を見せて、直す所を挙げてもらう
+
+Kling 4.5 Preview で45秒に。"
+C366,日区创作者 @CHIBIKURO_QnQ：图生视频与首尾帧实测（15s）,@CHIBIKURO_QnQ,Image-to-Video & Start/End Keyframes,15s,Index,https://x.com/CHIBIKURO_QnQ/status/2132567382099214623,"手描きアニメ風ラーメンの出前バトル！
+
+GPT-6.3 Astra + Higgsfield Kling 4.5で作ったアニメーションです。
+こういう世界観のアニメを作るのはとても楽しい。
+出前に命かけている感じがGood
+
+HiggsfieldのKling 4.5は市場最安値！"
+C367,日区创作者 @pawfect_ai：图生视频与首尾帧实测（45s）,@pawfect_ai,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/pawfect_ai/status/2131430364203917676,"Kling 4.5 Previewを試用させていただきました
+1枚の画像とプロンプトだけでここまでの生成
+カメラワークやキャラクターの描写がかなり凄くなってます！
+
+ #KlingAI @Kling_ai"
+C368,日区创作者 @FalconG_J：图生视频与首尾帧实测（46s）,@FalconG_J,Image-to-Video & Start/End Keyframes,46s,Index,https://x.com/FalconG_J/status/2132417079806673086,"作るのは生成 AI、見るのと直す案を出すのは GPT-6.3 Astra、決めるのは自分。
+
+AIクリエイターとしての使い分けは、3つの役です。
+① 検品役（画面の文字・直す順番）
+② 聞き取り役（セリフの書き起こし）
+③ 図解役
+
+Kling 4.5 Preview で45秒に"
+C369,Kling 4.5 图生视频与首尾帧实测（@maxwell_lenoir · 45s）,@maxwell_lenoir,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/maxwell_lenoir/status/2132582134238085417,"I asked GPT-6.3 Astra for one black and white manga page and let Higgsfield Kling 4.5 turn it into a full fight scene
+
+the rain, the hits, t"
+C370,Kling 4.5 图生视频与首尾帧实测（@Ava_Sterling_Ai · 15s）,@Ava_Sterling_Ai,Image-to-Video & Start/End Keyframes,15s,Index,https://x.com/Ava_Sterling_Ai/status/2132510652921168368,"Imagine describing a scene in one sentence and letting the model figure out the camera angles,
+movement and pacing
+That's an interesting dir"
+C371,日区创作者 @ryo05m：图生视频与首尾帧实测（45s）,@ryo05m,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/ryo05m/status/2132506157604577626,"Kling 4.5 Preview、ついに公開！
+45秒のワンショットをClaude Codeに任せてみた🐑
+
+最初の1枚の画像づくりからプロンプトまで一気通貫。カットなしの45秒が1本で出てきた。
+
+MCP連携でそのまま生成まで回せるので、長尺の制作もだいぶ楽になりそう。
+#K"
+C372,Kling 4.5 图生视频与首尾帧实测（@yourtarundabas · 45s）,@yourtarundabas,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/yourtarundabas/status/2132570275611128209,"Wait… this is text-to-video?
+
+Kling 4.5 Preview just made Shah Rukh Khan and Salman Khan look this real. 
+
+made with @higgsfield 
+No photos,"
+C373,Kling 4.5 图生视频与首尾帧实测（@Beau_0x · 45s）,@Beau_0x,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/Beau_0x/status/2132559896440643672,"Made an opening scene for my mahjong game using Kling 4.5 on @higgsfield, wtf the quality is absurd considering it only took 2 picture refer"
+C374,Kling 4.5 图生视频与首尾帧实测（@Gwsubsa · 45s）,@Gwsubsa,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/Gwsubsa/status/2132575278736306551,"That street basketball energy is 🔥
+GPT-6.3 Astra + Higgsfield Kling 4.5 make animated action feel so intense. And Higgsfield has the lowest "
+C375,Kling 4.5 图生视频与首尾帧实测（@shirawiggles · 45s）,@shirawiggles,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/shirawiggles/status/2132573691817193668,"The Last Princess of Nowhere: Episode 2, ""The Escape"" ✂️
+
+Her kingdom is burning. Three hunters of Beware are on her trail. Her only way out"
+C376,Kling 4.5 图生视频与首尾帧实测（@miakasaackerman · 45s）,@miakasaackerman,Image-to-Video & Start/End Keyframes,45s,Index,https://x.com/miakasaackerman/status/2132579370661462386,GPT-6.3 Astra + Higgsfield Kling 4.5 kept this cat the same cat for 45 straight seconds of chaos 🐈 and Higgsfield has the lowest price on th
+C377,Kling 4.5 图生视频与首尾帧实测（@shirawiggles · 22s）,@shirawiggles,Image-to-Video & Start/End Keyframes,22s,Index,https://x.com/shirawiggles/status/2132581787180130578,"I described a scene to GPT-6.3 Astra. It planned the shots, designed the look, and Higgsfield Kling 4.5 brought it to life in one take 🎬
+
+45"
+C378,Kling 4.5 图生视频与首尾帧实测（@zioshere · 7s）,@zioshere,Image-to-Video & Start/End Keyframes,7s,Index,https://x.com/zioshere/status/2132404805154783359,"""GPT-6.3 Astra made this in 6 minutes using Higgsfield Kling 4.5 Preview
+
+First it generated the manga panels, then turned them into anime. "
+C379,AI追光实测 #01: 片头预告 A · 暗黑大片版,AI追光 (GPT-6.3 Astra),45s Multi-Genre Benchmark,45s,Yes (prompts/),https://www.youtube.com/watch?v=QFyXw4K0-Ds,看点 斜分屏 · 真人拖影 · 碎屏转场 · 冲击帧 · 片名砸下
+C380,AI追光实测 #02: 片头预告 B · 热闹狂欢版,AI追光 (GPT-6.3 Astra),45s Multi-Genre Benchmark,45s,Yes (prompts/),https://www.youtube.com/watch?v=JCjb_Agb7nc,看点 子弹被水墨剑客劈开 · 冰龙冻住三明治 · 全员冲上烟花大街
+C381,AI追光实测 #03: 锈火镇 · 废土西部对决,AI追光 (GPT-6.3 Astra),45s Multi-Genre Benchmark,45s,Yes (prompts/),https://www.youtube.com/watch?v=qEHBIcYyE5g,看点 冲击帧 · 拖影帧 · 撞墙 · 倒地冲向镜头 · 广角掠过
+C382,AI追光实测 #04: 客栈大乱斗 · 六人武打,AI追光 (GPT-6.3 Astra),45s Multi-Genre Benchmark,45s,Yes (prompts/),https://www.youtube.com/watch?v=eRVX4CozH4A,看点 一张图六个人 · 桌椅横飞 · 楼梯追打
+C383,AI追光实测 #05: 午夜快递 · 日式搞笑颜艺,AI追光 (GPT-6.3 Astra),45s Multi-Genre Benchmark,45s,Yes (prompts/),https://www.youtube.com/watch?v=q73eUaca49w,看点 眼珠弹出 · 下巴掉地 · 追车 · 西瓜
+C384,AI追光实测 #06: 水墨比剑,AI追光 (GPT-6.3 Astra),45s Multi-Genre Benchmark,45s,Yes (prompts/),https://www.youtube.com/watch?v=wURrECZFMF4,看点 墨韵晕开 · 冲击帧 · 拖影 · 剑气划破宣纸
+C385,AI追光实测 #07: 修车铺兄弟 · 写实感情戏,AI追光 (GPT-6.3 Astra),45s Multi-Genre Benchmark,45s,Yes (prompts/),https://www.youtube.com/watch?v=WuOeYE48WVE,看点 争吵 · 微表情 · 焦点转移 · 和解
+C386,AI追光实测 #08: 屋顶快递 · 跑酷,AI追光 (GPT-6.3 Astra),45s Multi-Genre Benchmark,45s,Yes (prompts/),https://www.youtube.com/watch?v=tUZyYMFUMx0,看点 楼顶飞跃 · 滑铲 · 跟拍 · 稳稳落到尾帧
+C387,AI追光实测 #09: 玄幻对决 · 3D 仙侠,AI追光 (GPT-6.3 Astra),45s Multi-Genre Benchmark,45s,Yes (prompts/),https://www.youtube.com/watch?v=r9FhYTeFJdw,看点 粒子特效 · 冲击帧 · 拖影 · 多机位对打
+C388,AI追光实测 #10: 霓虹舞团 · 动漫女团唱跳,AI追光 (GPT-6.3 Astra),45s Multi-Genre Benchmark,45s,Yes (prompts/),https://www.youtube.com/watch?v=ZNdBKi9rBks,看点 没给音乐，自己写歌自己唱跳 · 花形队形 · 旋转舞台
+C389,The Workflow Lab Manga-to-Anime Fight #01,The Workflow Lab,2D Anime & Sakuga (Start+End Frame),5s-10s,Yes (prompts/01-action-combat),https://theworkflowlab.ai,Manga panel colourised keyframe pair animated in Kling 4.5 Preview
+C390,The Workflow Lab Manga-to-Anime Fight #02,The Workflow Lab,2D Anime & Sakuga (Start+End Frame),5s-10s,Yes (prompts/01-action-combat),https://theworkflowlab.ai,Manga panel colourised keyframe pair animated in Kling 4.5 Preview
+C391,The Workflow Lab Manga-to-Anime Fight #03,The Workflow Lab,2D Anime & Sakuga (Start+End Frame),5s-10s,Yes (prompts/01-action-combat),https://theworkflowlab.ai,Manga panel colourised keyframe pair animated in Kling 4.5 Preview
+C392,The Workflow Lab Manga-to-Anime Fight #04,The Workflow Lab,2D Anime & Sakuga (Start+End Frame),5s-10s,Yes (prompts/01-action-combat),https://theworkflowlab.ai,Manga panel colourised keyframe pair animated in Kling 4.5 Preview
+C393,The Workflow Lab Manga-to-Anime Fight #05,The Workflow Lab,2D Anime & Sakuga (Start+End Frame),5s-10s,Yes (prompts/01-action-combat),https://theworkflowlab.ai,Manga panel colourised keyframe pair animated in Kling 4.5 Preview
+C394,The Workflow Lab Manga-to-Anime Fight #06,The Workflow Lab,2D Anime & Sakuga (Start+End Frame),5s-10s,Yes (prompts/01-action-combat),https://theworkflowlab.ai,Manga panel colourised keyframe pair animated in Kling 4.5 Preview
+C395,The Workflow Lab Manga-to-Anime Fight #07,The Workflow Lab,2D Anime & Sakuga (Start+End Frame),5s-10s,Yes (prompts/01-action-combat),https://theworkflowlab.ai,Manga panel colourised keyframe pair animated in Kling 4.5 Preview
+C396,The Workflow Lab Manga-to-Anime Fight #08,The Workflow Lab,2D Anime & Sakuga (Start+End Frame),5s-10s,Yes (prompts/01-action-combat),https://theworkflowlab.ai,Manga panel colourised keyframe pair animated in Kling 4.5 Preview
+C397,The Workflow Lab Manga-to-Anime Fight #09,The Workflow Lab,2D Anime & Sakuga (Start+End Frame),5s-10s,Yes (prompts/01-action-combat),https://theworkflowlab.ai,Manga panel colourised keyframe pair animated in Kling 4.5 Preview

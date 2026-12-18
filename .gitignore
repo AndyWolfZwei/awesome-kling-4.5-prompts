@@ -1,0 +1,28 @@
+# macOS & OS files
+.DS_Store
+Thumbs.db
+
+# Large raw video binaries (hosted via GitHub Releases / external links)
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.wav
+*.flac
+*.zip
+
+# Python & Node caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+
+# Secrets & local configs
+.env
+.env.*
+*api_key*
+*secret*
+*token*
+*_task_meta.json
+*uploaded_urls.json

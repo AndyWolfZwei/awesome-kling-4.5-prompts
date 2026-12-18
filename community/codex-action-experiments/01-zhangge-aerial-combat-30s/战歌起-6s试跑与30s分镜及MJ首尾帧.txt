@@ -1,0 +1,54 @@
+战歌起 / 提示词反推稿
+原片 https://xhslink.com/o/9eeCeYrJB3a
+作者在小红书评论里确认了 MJ 首尾帧，也说分镜可以写进提示词。下面是根据成片反推的写法，作者没有公开原词。无法确认生成次数、后期剪辑或配乐来源。
+
+【6 秒试跑】
+先验证交叉、冲击帧和延迟反应。单独测试时，别用全片的落地尾图。
+
+6秒，手绘二维日式动作动画，超宽银幕。雷暴夜的城市，黑短发女队员和深棕乱发男队员身穿灰蓝制服，悬在高楼间。冷蓝背景，硬边赛璐璐阴影，清晰墨线。
+0–2秒，正面远景，巨兽的苍白手臂竖在画面中央，两个小小的人影从左右两侧同时加速，牵引线绷紧，白色尾迹向内弯。
+2–3秒，两人高速交换位置，镜头停稳，两道白光在中央交成清楚的 X。相交瞬间插入约四分之一秒的黑白手绘冲击帧，白底黑线、黑底白线、白底墨迹，交点不移动。
+3–4秒，切回冷蓝夜景，电弧与瓦砾从交点向外炸开，几点橙色火花飞向镜头。
+4–6秒，切固定大全景，两人分别飞出画面左右两侧，背后的高楼慢半拍倾斜，尘浪涌起。无对白，无文字。
+
+【MJ 首帧】
+从背后看两人冲向巨兽。7∶3 接近原片画幅。
+
+A single cinematic frame from an original hand-drawn 2D action anime. Night above a ruined modern city, extreme wide shot from low behind two airborne adult rescue scouts, a woman with a short black bob on the left and a man with tousled dark brown hair on the right. Both wear fitted slate-gray flight jackets, brown harness straps, black boots and compact silver hip units. Two dark silhouettes trail fine curved black cables. A colossal pale storm creature towers above the skyline between them, two glowing white eyes, a vast tooth-lined mouth, blue fire and clouds rolling from its shoulders. Tilted horizon, broken rooftop steelwork in the near foreground, tiny buildings far below. Midnight navy, steel blue, icy cyan rim light, crisp ink contours, hard two-tone cel shadows, painted backgrounds, restrained film grain. --ar 7:3 --no text, logo, watermark, panels
+
+【MJ 尾帧】
+先选定人物造型，沿用首图的角色和画风参考。尾图选落地画面，避开片尾黑场。
+
+A single cinematic frame from the same original hand-drawn 2D action anime. Low camera on a shattered rooftop at night. In the RIGHT foreground, an adult woman with a short black bob, sharp dark eyes and a calm exhausted expression kneels on one knee on sloping rubble, face toward camera, chin slightly raised. In the LEFT background her adult male teammate with tousled dark brown hair turns back toward the collapsing skyline, much smaller in frame. Both wear matching slate-gray flight jackets, brown harness straps, black boots and silver hip units. A bent railing leads diagonally up the right edge. Huge pale blue clouds of dust engulf the silhouette of a fallen storm creature behind the ruined towers. Cold blue backlight, dark clean ink contours, two-tone cel shadows, hand-painted architecture, a few dying amber embers. --ar 7:3 --no text, logo, watermark, panels
+
+【30 秒简版】
+首尾图准备好后，优先尝试这一版。用时间段给动作排顺序。
+
+30秒日式手绘二维动画，多镜头硬切。开场沿用首图，深蓝雷暴夜，两名灰衣队员背对观众，在高楼间飞向一头遮住天空的苍白巨兽。黑短发女性和深棕乱发男性始终保持相同服装。用清楚的黑色墨线、两档赛璐璐阴影、冷白雷电，碰撞时才出现橙色火星。
+0–6秒，从双人背后追入，钢架贴镜头飞过。切女队员眼神，再切垂直俯拍，两人沿相反弧线躲开横扫楼顶的巨掌。
+6–10秒，跟男队员从高楼俯冲到街面，巨拳在身后落下，碎石追着他翻起。火星特写切到巨兽口中的白蓝电光。
+10–13秒，拉开远景，两人从左右交换位置，两道白色光轨交成 X。交点不动，约四分之一秒内白底黑线、黑底白线、白底墨迹交替，然后切回彩色，碎块向外炸开。
+13–17秒，女队员翻身穿出碎玻璃。切固定远景，二人飞向楼体两侧，高楼慢半拍倾斜。
+17–22秒，男队员从巨掌下翻出。镜头绕巨臂向上，两人一前一后螺旋上升，三圈蓝光依次亮起。
+22–28秒，跟女队员绕过倾倒的大楼，冲向巨兽面前。眼神特写，青光斜贯画面，猛拉远见她从云层坠向废墟。
+28–30秒，按尾图构图定住机位。女队员在右前方单膝落地，男队员落在左后方回望。两人停下，女队员抬眼，身后的烟尘继续翻滚，闪电熄灭。无对白、无文字。
+
+【30 秒细分镜版】
+需要微调时替换对应段落。这里的秒数是目标节奏，模型未必能精确执行。
+
+约30秒，横向超宽银幕，多镜头剪辑的日式手绘二维动作动画。以首图开场，以尾图收束。暴风雨夜，现代城市上空，苍白的雷暴巨兽高过楼群，双眼发出冷白光。主角始终只有两位成年队员，黑色齐下巴短发的女性与深棕乱发的男性，灰蓝短外套、棕色束带、黑色长靴，造型沿用首尾图。靠黑色牵引线在楼间摆荡，变向时线先绷紧，身体沿弧线甩出去，白色气流稍后跟上。
+深蓝灰手绘背景，清晰墨线，两档硬边赛璐璐阴影。电光用冰蓝和冷白，只有碰撞迸出少量橙色火星。快速运动仍能辨认人物轮廓，远景能同时看清两人。全片无字幕、无对白。
+
+00.0–03.6 秒  开场即在半空，超广角从两名队员身后向前追。两道小小的黑影分占左右，云层里一张发亮的巨脸压住整座城市。前景断裂的路牌与钢架快速掠过，远处的巨兽几乎不动。
+03.6–06.4 秒  硬切黑色短发女队员的正脸近景，风把刘海压向一侧。白色气流扫过画面，切到垂直俯拍。巨掌横扫两栋楼之间的空隙，两个人沿相反的弧线擦过指缝，留下两道弯曲的白色尾迹。
+06.4–09.6 秒  镜头贴着棕发男队员侧身加速，跟他从高楼间俯冲到街面。巨拳在身后砸落，路面向镜头翻起。他几乎贴地横向滑出，切到极近景，一小串橙色火星迸出，碎屑盖满画面。
+09.6–12.7 秒  正面远景，巨兽口中聚起白蓝电光。镜头沿着它垂下的巨臂急速抬升，两人从画面两侧掠过，交换位置。镜头忽然稳住，两道白色弧光在正中央交成清楚的 X。
+12.77–13.03 秒  X 相交的一瞬，画面短暂变成白底黑色笔刷剪影，再反转为黑底白线，最后白底墨线向外炸开。保持同一个交点，切回蓝色夜景，碎块、电弧和少量橙色火花朝镜头散开。
+13.1–17.0 秒  女队员倒翻穿出碎玻璃，短暂露出脸。硬切固定远景，两个人从楼体两边飞出，画面中间只剩一栋裸露钢架的高楼。楼腰先裂开一道横缝，烟尘从缝里喷出，楼体慢半拍倾斜。
+17.0–22.3 秒  巨掌迎面遮住天空，男队员翻身脱出。切到他迎着镜头冲来的近景，再拉远。两人绕同一条巨臂一前一后盘旋升高，镜头随之绕行，三道蓝白光环沿着巨臂依次亮起，烟尘从下方追上来。
+22.3–26.4 秒  从女队员肩后望去，巨兽的发光面孔被一栋倾斜的写字楼挡住一半。两个人从楼的两侧穿过瓦砾，楼体擦过镜头。镜头接到女队员背后，跟她直冲云层中越来越亮的巨脸。
+26.4–28.0 秒  切女队员眼神特写。青蓝色斜光横贯巨兽面部，镜头猛然拉远，露出她悬停在巨大光痕前的剪影。巨兽身后的云层裂开，她随即向镜头前方的废墟坠落。
+28.0–30.1 秒  机位贴近碎石地面，女队员落在右前方，单膝触地，细小橙色火星滑过地面。男队员随后落在左后方，回望远处。镜头停稳，女队员慢慢抬眼，头发被风吹动，身后的巨兽在滚动的烟尘和余电中消失。
+
+【声音与节奏】
+配乐的主脉冲约为 107 BPM，每拍约 0.56 秒。前段是拉长的合唱音色和重鼓，约 9 秒后低音律动变得突出。可先生成无对白画面，再用音乐把 13 秒交叉、约 27 秒斜光、28 秒落地对齐重拍。

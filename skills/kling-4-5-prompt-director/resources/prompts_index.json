@@ -1,0 +1,1301 @@
+{
+  "repository": "awesome-kling-4.5-prompts",
+  "model": "Kling 4.5 Preview",
+  "total_indexed_full_prompts": 101,
+  "community_catalog_csv": "index/community_cases_catalog.csv",
+  "entries": [
+    {
+      "title": "通用标准模板：4-Beat 动漫作画打戏公式（Blubiu 实测对照）",
+      "collection": "curated_prompts",
+      "category": "01-action-combat",
+      "tags": [
+        "#",
+        "##",
+        "##"
+      ],
+      "char_length": 1333,
+      "file": "prompts/01-action-combat/README.md",
+      "prompt_preview": "Copy-paste 4-beat sakuga fight template (Image-to-Video, 5 s)2D cel-shaded Japanese TV anime sakuga, crisp hand-drawn ink lineart, dynamic impact frames, 24fps anime timing. Continuous single-take wide side-view camera, "
+    },
+    {
+      "title": "A01 · 客栈大乱斗：单首帧锁定 6 人武侠混战",
+      "collection": "curated_prompts",
+      "category": "01-action-combat",
+      "tags": [
+        "#",
+        "2D武侠",
+        "多人混战",
+        "冲击帧",
+        "##",
+        "##"
+      ],
+      "char_length": 7783,
+      "file": "prompts/01-action-combat/README.md",
+      "prompt_preview": "SCENE CONTEXT 45-second premium hand-drawn 2D wuxia action anime: one calm white-robed swordsman versus three black-clad assassins inside a two-storey wooden inn at night. A dazzling, intricately choreographed fight that"
+    },
+    {
+      "title": "A02 · 锈火镇：废土西部拔枪升级超能对决",
+      "collection": "curated_prompts",
+      "category": "01-action-combat",
+      "tags": [
+        "#",
+        "2D手绘动漫",
+        "枪斗术",
+        "超能爆发",
+        "##",
+        "##"
+      ],
+      "char_length": 7025,
+      "file": "prompts/01-action-combat/README.md",
+      "prompt_preview": "SCENE CONTEXT 45-second hand-drawn 2D anime western duel that escalates into a brutal close-quarters fight on the main street of a post-apocalyptic scrap town at high noon. Exactly two fighters: GREY CROW and TUSK. Three"
+    },
+    {
+      "title": "A03 · 暴雨古石桥：中国古代写实武侠双人生死战",
+      "collection": "curated_prompts",
+      "category": "01-action-combat",
+      "tags": [
+        "#",
+        "写实武侠",
+        "冷兵器近战",
+        "快慢镜交替",
+        "##"
+      ],
+      "char_length": 1052,
+      "file": "prompts/01-action-combat/README.md",
+      "prompt_preview": "30秒，中国古代写实武侠动作电影，双人近身生死对决，真实物理规律，极具爆发力与压迫感的动作设计，强烈的快慢镜头交替。  暴雨之夜，一座横跨深山峡谷的古老石桥，桥面布满积水，两侧是斑驳的石栏和摇曳的灯笼，远处群山隐没在雨雾中，偶尔闪电划破夜空。一名身穿灰白色粗布长衫的青年，与一名身穿黑色劲装的壮年男子，在雨中展开激烈的徒手搏斗。  开场直接进入白热化的近身交锋。两人动作迅猛，攻防密集，贴身缠斗、连续进攻、惊险闪避、摔打与反击自然衔接，双方"
+    },
+    {
+      "title": "A04 · 宵闇の祓い忍：45 秒 18 个快切的高速忍者武打",
+      "collection": "curated_prompts",
+      "category": "01-action-combat",
+      "tags": [
+        "#",
+        "高速快切",
+        "忍者刀战",
+        "多镜头分镜",
+        "##"
+      ],
+      "char_length": 900,
+      "file": "prompts/01-action-combat/README.md",
+      "prompt_preview": "プロンプトはこちら  ---  Title: 宵闇の祓い忍 (Twilight Exorcist Kunoichi)   45-second high-speed martial arts action sequence, semi-realistic anime (2.5D), 24fps, 16:9. Highly detailed painterly 3D backgrounds, anime-styled characters "
+    },
+    {
+      "title": "A05 · 神社巫女战恶鬼：JSON 结构化 2D 剧场版打戏",
+      "collection": "curated_prompts",
+      "category": "01-action-combat",
+      "tags": [
+        "#",
+        "JSON提示词",
+        "2D剧场版",
+        "变身斩妖",
+        "##",
+        "##"
+      ],
+      "char_length": 1310,
+      "file": "prompts/01-action-combat/README.md",
+      "prompt_preview": "{   \"meta\": {     \"format\": \"Theatrical high-budget 2D Japanese anime film sequence\",     \"duration_seconds\": 45,     \"aspect_ratio\": \"16:9\",     \"fps\": 24,     \"visual_style\": \"Crisp hand-drawn 2D character animation wi"
+    },
+    {
+      "title": "A06 · 暗室盥洗间近身肉搏：薄墨线赛璐璐与流体拖影",
+      "collection": "curated_prompts",
+      "category": "01-action-combat",
+      "tags": [
+        "#",
+        "近身格斗",
+        "赛璐璐",
+        "拖影冲击帧",
+        "##"
+      ],
+      "char_length": 316,
+      "file": "prompts/01-action-combat/README.md",
+      "prompt_preview": "2D Japanese TV anime sakuga hand-to-hand fight scene in 16:9 with clean thin black outlines, flat cel shading, fluid motion smears, and crisp impact frames. Opens on a slightly elevated wide standoff ( @Image1 ) inside a"
+    },
+    {
+      "title": "A07 · 珠宝铜盔少女街头舞剑：30 秒冷兵器招式连贯演武",
+      "collection": "curated_prompts",
+      "category": "01-action-combat",
+      "tags": [
+        "#",
+        "剑术动作",
+        "单人演武",
+        "写实物理",
+        "##"
+      ],
+      "char_length": 1367,
+      "file": "prompts/01-action-combat/README.md",
+      "prompt_preview": "Cinematic 30-second sequence of a woman practising her sword skills in the middle of an empty suburban street intersection at dusk. She has freckled sun-kissed skin, pale blue-green eyes, full lips and voluminous wavy bl"
+    },
+    {
+      "title": "A08 · 城市天台文戏转高能超能力对战",
+      "collection": "curated_prompts",
+      "category": "01-action-combat",
+      "tags": [
+        "#",
+        "文戏转打戏",
+        "超能力对轰",
+        "##"
+      ],
+      "char_length": 580,
+      "file": "prompts/01-action-combat/README.md",
+      "prompt_preview": "Image used is here, prompt:  A heavy dialogue scene, the man looks out over the city and desperately calls out that he wants to get his super powers to fly. His friend, the red haired girl comforts him and says they will"
+    },
+    {
+      "title": "A09 · 首尾双帧 · 剧场版冲击版 (Start+End · Theatrical Action)",
+      "collection": "curated_prompts",
+      "category": "01-action-combat",
+      "tags": [
+        "##"
+      ],
+      "char_length": 1850,
+      "file": "prompts/01-action-combat/README.md",
+      "prompt_preview": "The first frame and the last frame are given: start exactly on the first frame and end exactly on the last frame. Stylized hand-drawn 2D anime film, theatrical feature quality, keep EXACTLY the linework, colours and cel "
+    },
+    {
+      "title": "A10 · 首尾双帧 · 番剧舒缓节拍版 (Start+End · Unhurried TV Pacing)",
+      "collection": "curated_prompts",
+      "category": "01-action-combat",
+      "tags": [
+        "##"
+      ],
+      "char_length": 1611,
+      "file": "prompts/01-action-combat/README.md",
+      "prompt_preview": "The first frame and the last frame are given: start exactly on the first frame and end exactly on the last frame. PACING: unhurried like a TV anime episode, every beat plays out fully and lands, hold half a second on eac"
+    },
+    {
+      "title": "A11 · 首尾双帧 · 剧场版冲击版 (Start+End · Theatrical Action)",
+      "collection": "curated_prompts",
+      "category": "01-action-combat",
+      "tags": [
+        "##"
+      ],
+      "char_length": 2029,
+      "file": "prompts/01-action-combat/README.md",
+      "prompt_preview": "The first frame and the last frame are given: start exactly on the first frame and end exactly on the last frame. Stylized hand-drawn 2D anime film, theatrical feature quality, keep EXACTLY the linework, colours and cel "
+    },
+    {
+      "title": "A12 · 首尾双帧 · 番剧舒缓节拍版 (Start+End · Unhurried TV Pacing)",
+      "collection": "curated_prompts",
+      "category": "01-action-combat",
+      "tags": [
+        "##"
+      ],
+      "char_length": 2551,
+      "file": "prompts/01-action-combat/README.md",
+      "prompt_preview": "The first frame and the last frame are given: start exactly on the first frame and end exactly on the last frame. PACING: unhurried like a TV anime episode, every beat plays out fully and lands, hold half a second on eac"
+    },
+    {
+      "title": "A13 · 首尾双帧 · 剧场版冲击版 (Start+End · Theatrical Action)",
+      "collection": "curated_prompts",
+      "category": "01-action-combat",
+      "tags": [
+        "##"
+      ],
+      "char_length": 1894,
+      "file": "prompts/01-action-combat/README.md",
+      "prompt_preview": "The first frame and the last frame are given: start exactly on the first frame and end exactly on the last frame. Stylized hand-drawn 2D anime film, theatrical feature quality, keep EXACTLY the linework, colours and cel "
+    },
+    {
+      "title": "A14 · 首尾双帧 · 番剧舒缓节拍版 (Start+End · Unhurried TV Pacing)",
+      "collection": "curated_prompts",
+      "category": "01-action-combat",
+      "tags": [
+        "##"
+      ],
+      "char_length": 2626,
+      "file": "prompts/01-action-combat/README.md",
+      "prompt_preview": "The first frame and the last frame are given: start exactly on the first frame and end exactly on the last frame. PACING: unhurried like a TV anime episode, every beat plays out fully and lands, hold half a second on eac"
+    },
+    {
+      "title": "A15 · 首尾双帧 · 番剧舒缓节拍版 (Start+End · Unhurried TV Pacing)",
+      "collection": "curated_prompts",
+      "category": "01-action-combat",
+      "tags": [
+        "##"
+      ],
+      "char_length": 2367,
+      "file": "prompts/01-action-combat/README.md",
+      "prompt_preview": "The first frame and the last frame are given: start exactly on the first frame and end exactly on the last frame. PACING: unhurried like a TV anime episode, every beat plays out fully and lands, hold half a second on eac"
+    },
+    {
+      "title": "A16 · 首尾双帧 · 剧场版冲击版 (Start+End · Theatrical Action)",
+      "collection": "curated_prompts",
+      "category": "01-action-combat",
+      "tags": [
+        "##"
+      ],
+      "char_length": 2308,
+      "file": "prompts/01-action-combat/README.md",
+      "prompt_preview": "The first frame and the last frame are given: start exactly on the first frame and end exactly on the last frame. Stylized hand-drawn 2D anime film, theatrical feature quality, keep EXACTLY the linework, colours and cel "
+    },
+    {
+      "title": "A17 · 单首帧一镜到底 (Single First Frame · One Continuous Take)",
+      "collection": "curated_prompts",
+      "category": "01-action-combat",
+      "tags": [
+        "##"
+      ],
+      "char_length": 2032,
+      "file": "prompts/01-action-combat/README.md",
+      "prompt_preview": "Start exactly on the first frame. ONE continuous take in ONE location: the same hand-drawn anime street with the smoking crater from the first frame for the whole video. The background, the buildings and the light never "
+    },
+    {
+      "title": "通用标准模板：5–45s 连续长镜头空间地标公式",
+      "collection": "curated_prompts",
+      "category": "02-camera-choreography",
+      "tags": [
+        "#"
+      ],
+      "char_length": 887,
+      "file": "prompts/02-camera-choreography/README.md",
+      "prompt_preview": "Multi-beat continuous crane/tracking template (5–15 s or Auto −1)Hand-painted theatrical anime film aesthetic, painterly clouds and warm sunlight, rich atmospheric depth, fluid 24fps animation. One continuous unbroken tr"
+    },
+    {
+      "title": "C01 · 45 秒一镜到底：东京雨夜走廊的静默与爆发",
+      "collection": "curated_prompts",
+      "category": "02-camera-choreography",
+      "tags": [
+        "#",
+        "一镜到底",
+        "情绪递进",
+        "JSON结构",
+        "##",
+        "##"
+      ],
+      "char_length": 1361,
+      "file": "prompts/02-camera-choreography/README.md",
+      "prompt_preview": "{   \"pacing\": \"45s unbroken single take; slow quiet tension, micro-hesitation, sudden raw rupture, ice-cold finish.\",   \"visual_physics\": {     \"medium\": \"35mm naturalistic cinema film, fine grain\",     \"color\": \"warm-li"
+    },
+    {
+      "title": "C02 · 45 秒写实一镜到底：外骨骼助行连续长镜头",
+      "collection": "curated_prompts",
+      "category": "02-camera-choreography",
+      "tags": [
+        "#",
+        "写实长镜头",
+        "人物跟随",
+        "##"
+      ],
+      "char_length": 899,
+      "file": "prompts/02-camera-choreography/README.md",
+      "prompt_preview": "Prompt:  Create a 45-second, 16:9, hyper-realistic live-action cinematic video in one continuous unbroken shot. Use @ Image 1 as the exact opening keyframe and use @ Image 2 as the exact ending keyframe. The video must b"
+    },
+    {
+      "title": "C03 · 极限鱼眼镜头与夸张挤压拉伸：手绘墨线泳池变身",
+      "collection": "curated_prompts",
+      "category": "02-camera-choreography",
+      "tags": [
+        "#",
+        "鱼眼畸变",
+        "挤压拉伸",
+        "水墨冲击帧",
+        "JSON提示词",
+        "##",
+        "##"
+      ],
+      "char_length": 1380,
+      "file": "prompts/02-camera-choreography/README.md",
+      "prompt_preview": "{     \"visual_style\": \"Loose sketchy hand-drawn black ink outlines with 100% flat solid color fills, zero shading gradients, extreme fisheye lens distortion, aggressive squash-and-stretch, and stark black-and-white sumi-"
+    },
+    {
+      "title": "C04 · 屋顶快递跑酷：首尾双帧锁定终点构图的高速跟拍",
+      "collection": "curated_prompts",
+      "category": "02-camera-choreography",
+      "tags": [
+        "#",
+        "第一视感跑酷",
+        "首尾帧锁落点",
+        "##",
+        "##"
+      ],
+      "char_length": 4901,
+      "file": "prompts/02-camera-choreography/README.md",
+      "prompt_preview": "SCENE CONTEXT 45-second photoreal cinematic parkour sequence across the rooftops of a dense old Asian city at golden hour. A young free runner races to deliver a small box to an old woman in a rooftop garden across the d"
+    },
+    {
+      "title": "C05 · 斗牛场手持多镜头硬切：Smash Cuts 动感实验",
+      "collection": "curated_prompts",
+      "category": "02-camera-choreography",
+      "tags": [
+        "#",
+        "极简提示词",
+        "手持晃动",
+        "SmashCuts",
+        "##"
+      ],
+      "char_length": 114,
+      "file": "prompts/02-camera-choreography/README.md",
+      "prompt_preview": "Multishot : man is riding a wild bull, rodeo, fast smash cuts, shaky handheld camera, motion blur, intense action."
+    },
+    {
+      "title": "C06 · 大片预告 A：暗黑史诗四种视觉风格无缝合流转场",
+      "collection": "curated_prompts",
+      "category": "02-camera-choreography",
+      "tags": [
+        "#",
+        "跨画风转场",
+        "电影预告片",
+        "##"
+      ],
+      "char_length": 6218,
+      "file": "prompts/02-camera-choreography/README.md",
+      "prompt_preview": "SCENE CONTEXT 45-second epic movie-trailer opening, dark Hollywood blockbuster style. Story: an AI screenwriter-director writes a script in light, and every line it writes is instantly filmed by a camera; the worlds it w"
+    },
+    {
+      "title": "C07 · 大片预告 B：高饱和狂欢节奏与背景空间大字视差",
+      "collection": "curated_prompts",
+      "category": "02-camera-choreography",
+      "tags": [
+        "#",
+        "高快节奏",
+        "空间排版转场",
+        "##"
+      ],
+      "char_length": 6206,
+      "file": "prompts/02-camera-choreography/README.md",
+      "prompt_preview": "SCENE CONTEXT 45-second hype movie-trailer opening, bright, colourful and playful, like a big summer event-film trailer mixed with a music video. Story: an AI screenwriter-director writes a script in light and a camera f"
+    },
+    {
+      "title": "S01 · 中国传统水墨动画：留白意境与墨韵比剑",
+      "collection": "curated_prompts",
+      "category": "03-visual-styles",
+      "tags": [
+        "#",
+        "中国水墨",
+        "宣纸晕染",
+        "留白剑战",
+        "##",
+        "##"
+      ],
+      "char_length": 8084,
+      "file": "prompts/03-visual-styles/README.md",
+      "prompt_preview": "SCENE CONTEXT 45-second hand-painted Chinese ink-wash (shuimo) animated sword duel on a mountain ridge above a sea of clouds at dawn. Fierce, fast, close fighting where every move IS painted ink: each swing leaves a wet "
+    },
+    {
+      "title": "S02 · 高规格 3D 仙侠 CG 电影：玄幻法术对决",
+      "collection": "curated_prompts",
+      "category": "03-visual-styles",
+      "tags": [
+        "#",
+        "3D国漫仙侠",
+        "粒子法术",
+        "体积光",
+        "##",
+        "##"
+      ],
+      "char_length": 9071,
+      "file": "prompts/03-visual-styles/README.md",
+      "prompt_preview": "SCENE CONTEXT 45-second premium 3D Chinese xianxia CG feature-film duel (ray-traced, semi-realistic digital humans) high above a ruined floating temple in a thunderstorm. A fire cultivator and an ice cultivator clash in "
+    },
+    {
+      "title": "S03 · 日式 TV 搞笑颜艺：午夜快递崩坏表情追车喜剧",
+      "collection": "curated_prompts",
+      "category": "03-visual-styles",
+      "tags": [
+        "#",
+        "搞笑颜艺",
+        "夸张五官变形",
+        "追车喜剧",
+        "##",
+        "##"
+      ],
+      "char_length": 6933,
+      "file": "prompts/03-visual-styles/README.md",
+      "prompt_preview": "SCENE CONTEXT 45-second Japanese TV anime slapstick comedy chase at night in a rainy neon city. Normal clean anime drawing most of the time, but at every hit, crash or shock the characters' faces and bodies snap into ext"
+    },
+    {
+      "title": "S04 · 16mm 复古伪纪录片胶片：塞勒姆田野女巫实测",
+      "collection": "curated_prompts",
+      "category": "03-visual-styles",
+      "tags": [
+        "#",
+        "16mm胶片",
+        "FoundFootage",
+        "伪纪录片惊悚",
+        "##"
+      ],
+      "char_length": 900,
+      "file": "prompts/03-visual-styles/README.md",
+      "prompt_preview": "[WORLD] Found footage. A real 16mm documentary camera recovered from the fields outside Salem, Massachusetts: heavy grain, scratches, dust, flicker, light leaks, washed-out teal dusk turning to night, autofocus and expos"
+    },
+    {
+      "title": "S05 · 异星地下巨型生物与渺小宇航员：克苏鲁尺度压迫",
+      "collection": "curated_prompts",
+      "category": "03-visual-styles",
+      "tags": [
+        "#",
+        "科幻克苏鲁",
+        "巨物尺度",
+        "地底微光",
+        "##"
+      ],
+      "char_length": 358,
+      "file": "prompts/03-visual-styles/README.md",
+      "prompt_preview": "A lone astronaut standing before an incomprehensibly vast alien organism inside a subterranean chamber, enormous organic arches, intricate translucent membranes and unfamiliar sensory structures, delicate helmet illumina"
+    },
+    {
+      "title": "S06 · 庭院孩童剪枝与参天树影：15 秒极简诗意光影实验",
+      "collection": "curated_prompts",
+      "category": "03-visual-styles",
+      "tags": [
+        "#",
+        "诗意短片",
+        "光影隐喻",
+        "极简叙事",
+        "##"
+      ],
+      "char_length": 622,
+      "file": "prompts/03-visual-styles/README.md",
+      "prompt_preview": "15-second poetic experiment in a bare courtyard. A child approaches a tiny sapling with pruning scissors. Its shadow is impossibly large: a mature tree filled with moving bird silhouettes.  0–5s: The child raises the sci"
+    },
+    {
+      "title": "S07 · 漫画页转动画工作流：舞者与镜中自我对打",
+      "collection": "curated_prompts",
+      "category": "03-visual-styles",
+      "tags": [
+        "#",
+        "漫画转动画",
+        "Higgsfield工作流",
+        "##"
+      ],
+      "char_length": 116,
+      "file": "prompts/03-visual-styles/README.md",
+      "prompt_preview": "Use Higgsfield plugin to create manga pages about a dancer fighting her own reflection, then animate them with Kling"
+    },
+    {
+      "title": "S08 · 漫画页转动画工作流：水法师对决光法师",
+      "collection": "curated_prompts",
+      "category": "03-visual-styles",
+      "tags": [
+        "#",
+        "漫画转动画",
+        "元素魔法对决",
+        "##"
+      ],
+      "char_length": 109,
+      "file": "prompts/03-visual-styles/README.md",
+      "prompt_preview": "Use Higgsfield plugin to draw a manga fight between a water mage and a light mage, then animate it with Kling"
+    },
+    {
+      "title": "通用标准模板：不断切锁脸动漫口型对白公式",
+      "collection": "curated_prompts",
+      "category": "04-acting-dialogue-music",
+      "tags": [
+        "#"
+      ],
+      "char_length": 695,
+      "file": "prompts/04-acting-dialogue-music/README.md",
+      "prompt_preview": "Unbroken face-locked anime dialogue template (4 s)2D cel-shaded Japanese anime medium close-up, crisp ink lineart, expressive eye highlights. Single unbroken shot locked on the character's upper body and face, no cutaway"
+    },
+    {
+      "title": "D01 · 修车铺兄弟：45 秒写实电影双人感情对手戏",
+      "collection": "curated_prompts",
+      "category": "04-acting-dialogue-music",
+      "tags": [
+        "#",
+        "写实电影文戏",
+        "微表情对手戏",
+        "ARRI质感",
+        "##"
+      ],
+      "char_length": 5791,
+      "file": "prompts/04-acting-dialogue-music/README.md",
+      "prompt_preview": "SCENE CONTEXT 45-second photoreal cinematic drama, one location, two people. Late at night after their father's funeral, two brothers argue in the old family car-repair workshop. The younger brother wants to sell the wor"
+    },
+    {
+      "title": "D02 · 1888 伦敦客厅喜剧 `Separate Honeymoons`",
+      "collection": "curated_prompts",
+      "category": "04-acting-dialogue-music",
+      "tags": [
+        "#",
+        "年代戏剧",
+        "英文台词交锋",
+        "JSON剧本",
+        "##"
+      ],
+      "char_length": 1378,
+      "file": "prompts/04-acting-dialogue-music/README.md",
+      "prompt_preview": "{      \"title\": \"Separate Honeymoons\",   \"format\": \"45 seconds, 16:9, 24 fps editorial target. Live-action period comedy in English. Two adult women seated opposite one another. Open mid-conversation. No title card.\",   "
+    },
+    {
+      "title": "D03 · 霓虹舞团：纯提示词歌词驱动动漫女团自唱自跳",
+      "collection": "curated_prompts",
+      "category": "04-acting-dialogue-music",
+      "tags": [
+        "#",
+        "原生唱歌",
+        "女团唱跳MV",
+        "舞台灯光",
+        "##",
+        "##"
+      ],
+      "char_length": 5745,
+      "file": "prompts/04-acting-dialogue-music/README.md",
+      "prompt_preview": "SCENE CONTEXT 45-second anime idol concert music video, one continuous live performance. An original five-member adult female idol group sings and dances a fast, high-energy song on a huge rotating circular stage in a pa"
+    },
+    {
+      "title": "D04 · 地下涂鸦隧道：45 秒写实街头口技 Beatbox 与高速说唱",
+      "collection": "curated_prompts",
+      "category": "04-acting-dialogue-music",
+      "tags": [
+        "#",
+        "Beatbox",
+        "街头说唱",
+        "极限唇齿同步",
+        "##"
+      ],
+      "char_length": 1150,
+      "file": "prompts/04-acting-dialogue-music/README.md",
+      "prompt_preview": "Raw, photorealistic underground street-performance footage in a graffiti-covered concrete pedestrian underpass, filmed like a real handheld music video on Sony FX3 cameras with fisheye and wide lenses. Available practica"
+    },
+    {
+      "title": "IMG-01 · 片头预告 2 张 · 首帧和尾帧，A、B 两版共用（`trailer_start.webp`）",
+      "collection": "curated_prompts",
+      "category": "05-keyframe-imagegen",
+      "tags": [
+        "##"
+      ],
+      "char_length": 737,
+      "file": "prompts/05-keyframe-imagegen/README.md",
+      "prompt_preview": "Cinematic film still, 21:9 ultra-wide, photoreal. A vast dark empty film soundstage at night, black floor with faint reflections, haze in the air. A single hard spotlight from above makes a pool of light in the centre. I"
+    },
+    {
+      "title": "IMG-02 · 片头预告 2 张 · 首帧和尾帧，A、B 两版共用（`trailer_end.webp`）",
+      "collection": "curated_prompts",
+      "category": "05-keyframe-imagegen",
+      "tags": [
+        "##"
+      ],
+      "char_length": 1721,
+      "file": "prompts/05-keyframe-imagegen/README.md",
+      "prompt_preview": "Epic cinematic movie trailer poster frame, 21:9 ultra-wide, a frozen climactic moment where different film styles collide in one image. Composition: a pyramid of heroes facing the camera. At the top centre, a glowing ope"
+    },
+    {
+      "title": "IMG-03 · 锈火镇 2 张 · 第二张在第一张上重画得更有冲击力（`rust_v1.webp`）",
+      "collection": "curated_prompts",
+      "category": "05-keyframe-imagegen",
+      "tags": [
+        "##"
+      ],
+      "char_length": 1953,
+      "file": "prompts/05-keyframe-imagegen/README.md",
+      "prompt_preview": "Single frame from a modern hand-drawn 2D TV anime, 16:9. Clean confident line art, two-tone cel shading, painted background with real depth, dramatic action composition.  SCENE: High noon in RUSTFIRE, a post-apocalyptic "
+    },
+    {
+      "title": "IMG-04 · 锈火镇 2 张 · 第二张在第一张上重画得更有冲击力（`rust_v2.webp`）",
+      "collection": "curated_prompts",
+      "category": "05-keyframe-imagegen",
+      "tags": [
+        "##"
+      ],
+      "char_length": 1746,
+      "file": "prompts/05-keyframe-imagegen/README.md",
+      "prompt_preview": "Redraw this exact scene and the same two characters as a stronger anime action frame, modern hand-drawn 2D TV anime, 16:9. Clean confident line art, two-tone cel shading, painted background with real depth, saturated col"
+    },
+    {
+      "title": "IMG-05 · 客栈大乱斗 1 张 · 一张图放六个角色（`inn_start.webp`）",
+      "collection": "curated_prompts",
+      "category": "05-keyframe-imagegen",
+      "tags": [
+        "##"
+      ],
+      "char_length": 2422,
+      "file": "prompts/05-keyframe-imagegen/README.md",
+      "prompt_preview": "Key frame from a premium hand-drawn 2D Chinese wuxia action anime film, 21:9 widescreen. Clean forceful line art, rich cel shading with painted soft gradients, warm painted background with deep perspective, cinematic lig"
+    },
+    {
+      "title": "IMG-06 · 午夜快递 4 张 · 颜艺测试、去车标、九宫格故事板（`gag_test.webp`）",
+      "collection": "curated_prompts",
+      "category": "05-keyframe-imagegen",
+      "tags": [
+        "##"
+      ],
+      "char_length": 1832,
+      "file": "prompts/05-keyframe-imagegen/README.md",
+      "prompt_preview": "Key frame from a Japanese TV anime comedy, 21:9 widescreen, in the classic exaggerated GAG style: clean anime line art and bright cel shading, but the characters' faces are wildly distorted for comedy at the moment of im"
+    },
+    {
+      "title": "IMG-07 · 午夜快递 4 张 · 颜艺测试、去车标、九宫格故事板（`gag_start.webp`）",
+      "collection": "curated_prompts",
+      "category": "05-keyframe-imagegen",
+      "tags": [
+        "##"
+      ],
+      "char_length": 220,
+      "file": "prompts/05-keyframe-imagegen/README.md",
+      "prompt_preview": "Edit image 1: keep absolutely everything the same. Only remove the car emblem/badge on the front grille of the black car, leaving a plain smooth black grille with no logo or badge of any kind. No text, no logos anywhere."
+    },
+    {
+      "title": "IMG-08 · 午夜快递 4 张 · 颜艺测试、去车标、九宫格故事板（`grid_num.webp`）",
+      "collection": "curated_prompts",
+      "category": "05-keyframe-imagegen",
+      "tags": [
+        "##"
+      ],
+      "char_length": 2704,
+      "file": "prompts/05-keyframe-imagegen/README.md",
+      "prompt_preview": "A 3x3 storyboard grid sheet, 21:9 overall. Nine equal panels arranged in 3 rows and 3 columns, each panel itself a wide 21:9 cinematic frame, separated by thin clean white gutters, with a white outer margin. In the white"
+    },
+    {
+      "title": "IMG-09 · 午夜快递 4 张 · 颜艺测试、去车标、九宫格故事板（`grid_toon.webp`）",
+      "collection": "curated_prompts",
+      "category": "05-keyframe-imagegen",
+      "tags": [
+        "##"
+      ],
+      "char_length": 2939,
+      "file": "prompts/05-keyframe-imagegen/README.md",
+      "prompt_preview": "A 3x3 storyboard grid sheet, 21:9 overall. Nine equal panels in 3 rows and 3 columns, each panel itself a wide 21:9 cinematic frame, separated by thin clean white gutters, with a white outer margin. In the white margin a"
+    },
+    {
+      "title": "IMG-10 · 水墨比剑 1 张（`ink_start.webp`）",
+      "collection": "curated_prompts",
+      "category": "05-keyframe-imagegen",
+      "tags": [
+        "##"
+      ],
+      "char_length": 1740,
+      "file": "prompts/05-keyframe-imagegen/README.md",
+      "prompt_preview": "Key frame from a hand-painted Chinese ink-wash animation film, 21:9 widescreen. Traditional shuimo painting on rice paper: black ink in many tones from deep black to pale grey wash, expressive dry-brush strokes, wet ink "
+    },
+    {
+      "title": "IMG-11 · 修车铺兄弟 1 张 · 写实电影（`garage_start.webp`）",
+      "collection": "curated_prompts",
+      "category": "05-keyframe-imagegen",
+      "tags": [
+        "##"
+      ],
+      "char_length": 1844,
+      "file": "prompts/05-keyframe-imagegen/README.md",
+      "prompt_preview": "Photoreal cinematic film still, 21:9 anamorphic widescreen, shot on ARRI Alexa 35 with a 40 mm anamorphic lens at T2, shallow depth of field, natural film grain, moody desaturated colour grade with warm practical light a"
+    },
+    {
+      "title": "IMG-12 · 屋顶快递 2 张 · 首帧 + 尾帧（`roof_start.webp`）",
+      "collection": "curated_prompts",
+      "category": "05-keyframe-imagegen",
+      "tags": [
+        "##"
+      ],
+      "char_length": 1603,
+      "file": "prompts/05-keyframe-imagegen/README.md",
+      "prompt_preview": "Photoreal cinematic film still, 21:9 anamorphic widescreen, shot on ARRI Alexa 35 with a 32 mm anamorphic lens, golden hour, natural film grain, rich warm colour grade with teal shadows, horizontal anamorphic lens flare "
+    },
+    {
+      "title": "IMG-13 · 屋顶快递 2 张 · 首帧 + 尾帧（`roof_end.webp`）",
+      "collection": "curated_prompts",
+      "category": "05-keyframe-imagegen",
+      "tags": [
+        "##"
+      ],
+      "char_length": 1430,
+      "file": "prompts/05-keyframe-imagegen/README.md",
+      "prompt_preview": "Photoreal cinematic film still, 21:9 anamorphic widescreen, same film look as image 1: ARRI Alexa 35, golden hour, warm grade with teal shadows, film grain. This is the END of the same story a minute later, on the ROOFTO"
+    },
+    {
+      "title": "IMG-14 · 玄幻对决 1 张 · 把 2D 原画重绘成 3D 仙侠（`xx_start.webp`）",
+      "collection": "curated_prompts",
+      "category": "05-keyframe-imagegen",
+      "tags": [
+        "##"
+      ],
+      "char_length": 2756,
+      "file": "prompts/05-keyframe-imagegen/README.md",
+      "prompt_preview": "Completely re-render this scene in a NEW medium: exquisite high-end 3D Chinese xianxia animated feature film CG, sophisticated semi-realistic digital humans, like a frame from an expensive fully ray-traced fantasy movie."
+    },
+    {
+      "title": "IMG-15 · 霓虹舞团 3 张 · 一版比一版更亮（`neon_v1.webp`）",
+      "collection": "curated_prompts",
+      "category": "05-keyframe-imagegen",
+      "tags": [
+        "##"
+      ],
+      "char_length": 2109,
+      "file": "prompts/05-keyframe-imagegen/README.md",
+      "prompt_preview": "Key frame from a high-budget modern Japanese anime music video, 21:9 cinematic widescreen. Clean sharp line art, glossy two-tone cel shading with rim lights, painted background with deep perspective, vivid neon colours, "
+    },
+    {
+      "title": "IMG-16 · 霓虹舞团 3 张 · 一版比一版更亮（`neon_v2.webp`）",
+      "collection": "curated_prompts",
+      "category": "05-keyframe-imagegen",
+      "tags": [
+        "##"
+      ],
+      "char_length": 2478,
+      "file": "prompts/05-keyframe-imagegen/README.md",
+      "prompt_preview": "Key frame from a high-budget modern Japanese anime idol concert music video, 21:9 cinematic widescreen. Clean sharp line art, glossy cel shading with strong neon rim lights, painted background with deep perspective, vivi"
+    },
+    {
+      "title": "IMG-17 · 霓虹舞团 3 张 · 一版比一版更亮（`neon_v3.webp`）",
+      "collection": "curated_prompts",
+      "category": "05-keyframe-imagegen",
+      "tags": [
+        "##"
+      ],
+      "char_length": 672,
+      "file": "prompts/05-keyframe-imagegen/README.md",
+      "prompt_preview": "Edit image 1: keep the exact same composition, characters, poses, outfits, stage and crowd. Only make the colours much more vivid and saturated, like a bright candy-coloured anime idol concert: hot pink, electric cyan, l"
+    },
+    {
+      "title": "IMG-18 · 黑白日漫三格分镜原稿 (B&W 3-Panel Manga Strip)",
+      "collection": "curated_prompts",
+      "category": "05-keyframe-imagegen",
+      "tags": [
+        "##"
+      ],
+      "char_length": 1053,
+      "file": "prompts/05-keyframe-imagegen/README.md",
+      "prompt_preview": "A Japanese black-and-white MANGA page strip, landscape, 3 panels side by side separated by clean white gutters, hand-inked by a top shonen manga artist: bold confident brush linework, screentone shading, heavy black fill"
+    },
+    {
+      "title": "IMG-19 · 黑白日漫三格分镜原稿 (B&W 3-Panel Manga Strip)",
+      "collection": "curated_prompts",
+      "category": "05-keyframe-imagegen",
+      "tags": [
+        "##"
+      ],
+      "char_length": 1117,
+      "file": "prompts/05-keyframe-imagegen/README.md",
+      "prompt_preview": "A Japanese black-and-white MANGA page strip, landscape, 3 panels side by side separated by clean white gutters, hand-inked by a top shonen manga artist: bold confident brush linework, screentone shading, heavy black fill"
+    },
+    {
+      "title": "IMG-20 · 黑白日漫三格分镜原稿 (B&W 3-Panel Manga Strip)",
+      "collection": "curated_prompts",
+      "category": "05-keyframe-imagegen",
+      "tags": [
+        "##"
+      ],
+      "char_length": 1153,
+      "file": "prompts/05-keyframe-imagegen/README.md",
+      "prompt_preview": "A Japanese black-and-white MANGA page strip, landscape, 3 panels side by side separated by clean white gutters, hand-inked by a top shonen manga artist: bold confident brush linework, screentone shading, heavy black fill"
+    },
+    {
+      "title": "IMG-21 · 黑白日漫三格分镜原稿 (B&W 3-Panel Manga Strip)",
+      "collection": "curated_prompts",
+      "category": "05-keyframe-imagegen",
+      "tags": [
+        "##"
+      ],
+      "char_length": 1296,
+      "file": "prompts/05-keyframe-imagegen/README.md",
+      "prompt_preview": "A Japanese black-and-white MANGA page strip, landscape, 3 panels side by side separated by clean white gutters, hand-inked by a top shonen manga artist: bold confident brush linework, screentone shading, heavy black fill"
+    },
+    {
+      "title": "IMG-22 · 黑白日漫三格分镜原稿 (B&W 3-Panel Manga Strip)",
+      "collection": "curated_prompts",
+      "category": "05-keyframe-imagegen",
+      "tags": [
+        "##"
+      ],
+      "char_length": 1293,
+      "file": "prompts/05-keyframe-imagegen/README.md",
+      "prompt_preview": "A Japanese black-and-white MANGA page strip, landscape, 3 panels side by side separated by clean white gutters, hand-inked by a top shonen manga artist: bold confident brush linework, screentone shading, heavy black fill"
+    },
+    {
+      "title": "IMG-23 · 黑白日漫三格分镜原稿 (B&W 3-Panel Manga Strip)",
+      "collection": "curated_prompts",
+      "category": "05-keyframe-imagegen",
+      "tags": [
+        "##"
+      ],
+      "char_length": 1205,
+      "file": "prompts/05-keyframe-imagegen/README.md",
+      "prompt_preview": "A Japanese black-and-white MANGA page strip, landscape, 3 panels side by side separated by clean white gutters, hand-inked by a top shonen manga artist: bold confident brush linework, screentone shading, heavy black fill"
+    },
+    {
+      "title": "IMG-24 · 黑白日漫三格分镜原稿 (B&W 3-Panel Manga Strip)",
+      "collection": "curated_prompts",
+      "category": "05-keyframe-imagegen",
+      "tags": [
+        "##"
+      ],
+      "char_length": 1241,
+      "file": "prompts/05-keyframe-imagegen/README.md",
+      "prompt_preview": "A Japanese black-and-white MANGA page strip, landscape, 3 panels side by side separated by clean white gutters, hand-inked by a top shonen manga artist: bold confident brush linework, screentone shading, heavy black fill"
+    },
+    {
+      "title": "IMG-25 · 黑白日漫三格分镜原稿 (B&W 3-Panel Manga Strip)",
+      "collection": "curated_prompts",
+      "category": "05-keyframe-imagegen",
+      "tags": [
+        "##"
+      ],
+      "char_length": 1232,
+      "file": "prompts/05-keyframe-imagegen/README.md",
+      "prompt_preview": "A Japanese black-and-white MANGA page strip, landscape, 3 panels side by side separated by clean white gutters, hand-inked by a top shonen manga artist: bold confident brush linework, screentone shading, heavy black fill"
+    },
+    {
+      "title": "IMG-26 · 黑白日漫三格分镜原稿 (B&W 3-Panel Manga Strip)",
+      "collection": "curated_prompts",
+      "category": "05-keyframe-imagegen",
+      "tags": [
+        "##"
+      ],
+      "char_length": 1050,
+      "file": "prompts/05-keyframe-imagegen/README.md",
+      "prompt_preview": "A Japanese black-and-white MANGA page strip, landscape, 3 panels side by side separated by clean white gutters, hand-inked by a top shonen manga artist: bold confident brush linework, screentone shading, heavy black fill"
+    },
+    {
+      "title": "IMG-27 · 漫画单格转全彩剧场版动画帧 (Manga Panel → Full-Colour Anime Keyframe)",
+      "collection": "curated_prompts",
+      "category": "05-keyframe-imagegen",
+      "tags": [
+        "##"
+      ],
+      "char_length": 813,
+      "file": "prompts/05-keyframe-imagegen/README.md",
+      "prompt_preview": "Turn PANEL 1 (the left-most / first panel) of image 1, a black-and-white manga page, into ONE full-colour frame from a theatrical anime film, SQUARE 1:1, single image, no panels, no borders. Keep the composition, pose an"
+    },
+    {
+      "title": "IMG-28 · 漫画单格转全彩剧场版动画帧 (Manga Panel → Full-Colour Anime Keyframe)",
+      "collection": "curated_prompts",
+      "category": "05-keyframe-imagegen",
+      "tags": [
+        "##"
+      ],
+      "char_length": 731,
+      "file": "prompts/05-keyframe-imagegen/README.md",
+      "prompt_preview": "Edit image 1 into ONE square 1:1 frame from a theatrical hand-drawn anime film, same linework, colours and cel shading. Show ONLY Raiga (image 2 is his design: black topknot with red streaks, lava-cracked scar, long blac"
+    },
+    {
+      "title": "战歌起-6s试跑与30s分镜及MJ首尾帧",
+      "collection": "community_open_source",
+      "category": "codex-action-experiments",
+      "tags": [
+        "long-form",
+        "director-script",
+        "kling-4.5-preview"
+      ],
+      "char_length": 4147,
+      "file": "community/codex-action-experiments/01-zhangge-aerial-combat-30s/战歌起-6s试跑与30s分镜及MJ首尾帧.txt",
+      "prompt_preview": "战歌起 / 提示词反推稿 原片 https://xhslink.com/o/9eeCeYrJB3a 作者在小红书评论里确认了 MJ 首尾帧，也说分镜可以写进提示词。下面是根据成片反推的写法，作者没有公开原词。无法确认生成次数、后期剪辑或配乐来源。  【6 秒试跑】 先验证交叉、冲击帧和延迟反应。单独测试时，别用全片的落地尾图。  6秒，手绘二维日式动作动画，超宽银幕。雷暴夜的城市，黑短发女队员和深棕乱发男队员身穿灰蓝制服，悬在高楼间。冷"
+    },
+    {
+      "title": "01-机库对决-45s首尾帧版",
+      "collection": "community_open_source",
+      "category": "codex-action-experiments",
+      "tags": [
+        "long-form",
+        "director-script",
+        "kling-4.5-preview"
+      ],
+      "char_length": 1872,
+      "file": "community/codex-action-experiments/02-hangar-duel-45s/01-机库对决-45s首尾帧版.txt",
+      "prompt_preview": "45秒，16:9，单场双人对决。以首图起动，以尾图收束。高密度日式手绘二维动作作画（sakuga），硬边赛璐璐阴影，背景有扎实的空间透视。整段只发生在同一座星舰机库。亚人一冲就把空气撞出白浪。夜林被正面打飞，却看见亚人的心脏先裂了。全场只拍这两个人的攻守逆转。  夜林在左，乱黑发、短黑角、破黑衣，披风内侧是一片银蓝星空，黑剑边缘暗红。亚人在右，黑鳞、白重甲、方头银锤，胸前一颗暗红的圆形聚变心脏。保持首图的造型和身高比例。两人之间是一条磨"
+    },
+    {
+      "title": "02-机库对决-45s单首帧一条直出版",
+      "collection": "community_open_source",
+      "category": "codex-action-experiments",
+      "tags": [
+        "long-form",
+        "director-script",
+        "kling-4.5-preview"
+      ],
+      "char_length": 5292,
+      "file": "community/codex-action-experiments/02-hangar-duel-45s/02-机库对决-45s单首帧一条直出版.txt",
+      "prompt_preview": "一条完整的 45 秒日式二维手绘动作动画，16:9 横画幅，24 fps 的剧场版作画节奏。第一张上传的图就是影片第一个瞬间，从图中已经扬起的碎屑和迈出的步子直接接着动。全片在一座星舰机库里发生，只有两个对手。采用多镜头剪辑，前一镜头没做完的动作，由下一镜头接着完成。所有时间码都属于同一条 45 秒时间线。  【这场戏必须让人看懂的事】  第一次正面对撞，白甲亚人寸步未退，夜林撞穿了一艘运输艇。第二次面对同样的冲锋，夜林站住了，亚人却先"
+    },
+    {
+      "title": "03-机库对决-onepass实验稿",
+      "collection": "community_open_source",
+      "category": "codex-action-experiments",
+      "tags": [
+        "long-form",
+        "director-script",
+        "kling-4.5-preview"
+      ],
+      "char_length": 5236,
+      "file": "community/codex-action-experiments/02-hangar-duel-45s/03-机库对决-onepass实验稿.txt",
+      "prompt_preview": "一条完整的 45 秒日式二维手绘动作动画，16:9 横画幅，24 fps 的剧场版作画节奏。第一张上传的图就是影片第一个瞬间，从图中已经扬起的碎屑和迈出的步子直接接着动。全片在一座星舰机库里发生，只有两个对手。采用多镜头剪辑，前一镜头没做完的动作，由下一镜头接着完成。所有时间码都属于同一条 45 秒时间线。  【这场戏必须让人看懂的事】  第一次相撞，白甲亚人寸步未退，夜林撞穿了一艘运输艇。第二次面对同样的冲锋，夜林站住了，亚人却先躲了"
+    },
+    {
+      "title": "04-机库对决-sakuga初稿",
+      "collection": "community_open_source",
+      "category": "codex-action-experiments",
+      "tags": [
+        "long-form",
+        "director-script",
+        "kling-4.5-preview"
+      ],
+      "char_length": 1814,
+      "file": "community/codex-action-experiments/02-hangar-duel-45s/04-机库对决-sakuga初稿.txt",
+      "prompt_preview": "45秒，16:9，单场双人对决。以首图起动，以尾图收束。高密度日式手绘二维动作作画（sakuga），硬边赛璐璐阴影，背景有扎实的空间透视。整段只发生在同一座星舰机库。一个人快到能把空气撞出白浪，另一个人挨了他最重的一击，终于看出他也在疼。  夜林在左，乱黑发、短黑角、破黑衣，披风内侧是一片银蓝星空，黑剑边缘暗红。亚人在右，黑鳞、白重甲、方头银锤，胸前一颗暗红的圆形聚变心脏。保持首图的造型和身高比例。两人之间是一条磨损的黄色跑道线，两边停"
+    },
+    {
+      "title": "01-彼岸之城换位-45s标准版",
+      "collection": "community_open_source",
+      "category": "codex-action-experiments",
+      "tags": [
+        "long-form",
+        "director-script",
+        "kling-4.5-preview"
+      ],
+      "char_length": 1390,
+      "file": "community/codex-action-experiments/03-spatial-swap-45s/01-彼岸之城换位-45s标准版.txt",
+      "prompt_preview": "45秒，16∶9横屏，首图开场，尾图结束。日式手绘二维动作动画，细墨线、硬边赛璐璐阴影、冷青色金属反光。黑色破立领外套是夜林，灰白外套、黑高马尾、红编绳发圈是安可，赭黄外套、寸头是贺铮。安度瑞尔是液态水银巨人，无口鼻，面部仅有两道平行红光。保持人物脸型和服装一致。用急停、硬切和动作接剪表现速度，全片无字幕，无界面。  0–4秒｜偷袭 从首帧直接起动。安可伸手，指尖还差半寸才够到夜林。头顶两道红线骤亮，银掌已经落下。夜林肩头刚翻出星空般的"
+    },
+    {
+      "title": "02-彼岸之城换位-45s窒息感强化版",
+      "collection": "community_open_source",
+      "category": "codex-action-experiments",
+      "tags": [
+        "long-form",
+        "director-script",
+        "kling-4.5-preview"
+      ],
+      "char_length": 1359,
+      "file": "community/codex-action-experiments/03-spatial-swap-45s/02-彼岸之城换位-45s窒息感强化版.txt",
+      "prompt_preview": "45秒，16:9。沿用首尾图的二维手绘动画质感、人物和构图。彼岸之城，灵安小队遭遇碎星者联盟的安度瑞尔。三个人拼命救彼此，巨人只盯着夜林。人越打越喘，动作越来越沉。巨人从始至终没有呼吸，连头都很少转动，出手快到声音追不上画面。  夜林黑发、破黑立领，安可灰白短外套、红发圈高马尾，贺铮寸头、赭黄夹克。安度瑞尔通体水银，空白脸上只有两道平行红光。青黑钢铁通道，冷白星闪，黑色磁流带一圈蓝电。近景贴着人拍，远景让人小到快被钢梁遮住。  [00–"
+    },
+    {
+      "title": "01-上下篇90s已出片-上篇45s-夺珠与反扑",
+      "collection": "community_open_source",
+      "category": "codex-action-experiments",
+      "tags": [
+        "long-form",
+        "director-script",
+        "kling-4.5-preview"
+      ],
+      "char_length": 12924,
+      "file": "community/codex-action-experiments/04-fengdu-tribulation-90s-and-variants/01-上下篇90s已出片-上篇45s-夺珠与反扑.txt",
+      "prompt_preview": "东方志怪三维国漫电影，片长四十五秒，横屏十六比九。第一张上传图规定第一帧，第二张上传图规定最后一帧。只生成一条四十五秒的连续剧情，片内有剪辑。按本条时间轴从零秒向后走。第一张图夜林的手正在从酆都使者心口取珠，最后一张图他刚刚摔破黑匣，阴魂已经缠住使者。到最后一张图立即结束，夜林还没有升空，眼里没有银光，天上不落雷。普通话原声、人物呼吸、配乐和环境声同时生成，无字幕、无角标、无文字、无片头片尾。  【场面任务】  白珠已经快要到手，身后那"
+    },
+    {
+      "title": "02-上下篇90s已出片-下篇45s-天劫与死亡播报_标杆母本",
+      "collection": "community_open_source",
+      "category": "codex-action-experiments",
+      "tags": [
+        "long-form",
+        "director-script",
+        "kling-4.5-preview"
+      ],
+      "char_length": 12790,
+      "file": "community/codex-action-experiments/04-fengdu-tribulation-90s-and-variants/02-上下篇90s已出片-下篇45s-天劫与死亡播报_标杆母本.txt",
+      "prompt_preview": "东方志怪三维国漫电影，单张首图，四十五秒，横屏十六比九。上传图直接作为第一帧。开场时黑匣已经碎开，怨魂已经扑上酆都使者，夜林还在地面。第一秒就接着木片下落的运动继续，绝不重演掷匣或夺珠。最后一句必须由系统女声完整播报考生编号、夜林的名字和死亡结果。最后一个字说完，画面与声音一起截止。无标题、无旁白、无屏幕文字、无片尾卡。  【演出重心】  用一张人的脸、一张能同时看见他们两人的远景和一次猝不及防的死亡，完成这段戏。第一处要安静到让人听见"
+    },
+    {
+      "title": "03-短发考据改版-上篇45s",
+      "collection": "community_open_source",
+      "category": "codex-action-experiments",
+      "tags": [
+        "long-form",
+        "director-script",
+        "kling-4.5-preview"
+      ],
+      "char_length": 13054,
+      "file": "community/codex-action-experiments/04-fengdu-tribulation-90s-and-variants/03-短发考据改版-上篇45s.txt",
+      "prompt_preview": "东方志怪三维国漫电影，片长四十五秒，横屏十六比九。第一张上传图规定第一帧，第二张上传图规定最后一帧。只生成一条四十五秒的连续剧情，片内有剪辑。按本条时间轴从零秒向后走。第一张图夜林的手正在从酆都使者心口取珠，最后一张图他刚刚摔破黑匣，阴魂已经缠住使者。到最后一张图立即结束，夜林还没有升空，眼里没有银光，天上不落雷。普通话原声、人物呼吸、配乐和环境声同时生成，无字幕、无角标、无文字、无片头片尾。  【场面任务】  白珠已经快要到手，身后那"
+    },
+    {
+      "title": "04-短发考据改版-下篇45s直切版",
+      "collection": "community_open_source",
+      "category": "codex-action-experiments",
+      "tags": [
+        "long-form",
+        "director-script",
+        "kling-4.5-preview"
+      ],
+      "char_length": 12834,
+      "file": "community/codex-action-experiments/04-fengdu-tribulation-90s-and-variants/04-短发考据改版-下篇45s直切版.txt",
+      "prompt_preview": "东方志怪三维国漫电影，单张首图，四十五秒，横屏十六比九。上传图直接作为第一帧。开场时黑匣已经碎开，怨魂已经扑上酆都使者，夜林还在地面。沿用首图极短的交接动作，随即硬切夜林眼神。省略木片落地与身体升空的过程，绝不重演掷匣或夺珠。最后一句必须由系统女声完整播报考生编号、夜林的名字和死亡结果。最后一个字说完，画面与声音一起截止。无标题、无旁白、无屏幕文字、无片尾卡。  【演出重心】  用一张人的脸、一张能同时看见他们两人的远景和一次猝不及防的"
+    },
+    {
+      "title": "05-星神夜林版-45s单首帧高还原版",
+      "collection": "community_open_source",
+      "category": "codex-action-experiments",
+      "tags": [
+        "long-form",
+        "director-script",
+        "kling-4.5-preview"
+      ],
+      "char_length": 13196,
+      "file": "community/codex-action-experiments/04-fengdu-tribulation-90s-and-variants/05-星神夜林版-45s单首帧高还原版.txt",
+      "prompt_preview": "一条四十五秒的东方志怪动作短片，横屏十六比九。使用上传的唯一首帧，从图中那颗还没完全挣脱的白珠继续演。全片一次生成，片内有快切和长镜头。延续首图的精致三维国漫人物建模、真实材质和有绘画感的光影。全片原生普通话、原生配乐、同步环境音。直接起片，不加片名、字幕、旁白、界面、水印和黑边。  【最重要的导演指令】  全片只讲一次以为到手了的胜利。前半场让观众盯住一颗珠子，后半场让他们忘记这颗珠子去看天。等他们重新低头看珠子，最危险的东西才从背后"
+    },
+    {
+      "title": "06-一寸天心口夺珠-45s音乐落点导演稿",
+      "collection": "community_open_source",
+      "category": "codex-action-experiments",
+      "tags": [
+        "long-form",
+        "director-script",
+        "kling-4.5-preview"
+      ],
+      "char_length": 12973,
+      "file": "community/codex-action-experiments/04-fengdu-tribulation-90s-and-variants/06-一寸天心口夺珠-45s音乐落点导演稿.txt",
+      "prompt_preview": "45 秒，16:9 横幅，日式剧场版二维手绘动作动画，东方志怪，原创配乐，普通话演出。只使用上传的这一张图作为第零帧。一次生成整条，允许片内切镜。以下所有时间码属于同一条连续的时间线。首图里的夜林已经把手指扣进酆都使者心口的珠槽。只差最后一下，他就能把还魂珠从阴神胸前硬拽出来。直接从两股力量相持最紧的一刻开始。  【先确定第零帧到底发生了什么】  严格接住原图的身体关系。夜林在左，使者在右上。夜林伸出去的那只手已经碰到了珠子，几根手指牢"
+    },
+    {
+      "title": "07-一寸天心口夺珠-45s连续长镜试验版",
+      "collection": "community_open_source",
+      "category": "codex-action-experiments",
+      "tags": [
+        "long-form",
+        "director-script",
+        "kling-4.5-preview"
+      ],
+      "char_length": 13052,
+      "file": "community/codex-action-experiments/04-fengdu-tribulation-90s-and-variants/07-一寸天心口夺珠-45s连续长镜试验版.txt",
+      "prompt_preview": "45 秒，16:9 横幅，日式剧场版二维手绘动作动画，东方志怪，原创配乐，普通话演出。只使用上传的这一张图作为第零帧。一个连续发生的场景，一次完成全片，内部有剪辑。首图里的夜林已经把手指扣进酆都使者心口的珠槽。只差最后一下，他就能把还魂珠从阴神胸前硬拽出来。直接从两股力量相持最紧的一刻开始。  【先确定第零帧到底发生了什么】  严格接住原图的身体关系。夜林在左，使者在右上。夜林伸出去的那只手已经碰到了珠子，几根手指牢牢扣着露出来的珠面。"
+    },
+    {
+      "title": "08-一寸天心口夺珠-45s精炼v4版",
+      "collection": "community_open_source",
+      "category": "codex-action-experiments",
+      "tags": [
+        "long-form",
+        "director-script",
+        "kling-4.5-preview"
+      ],
+      "char_length": 5448,
+      "file": "community/codex-action-experiments/04-fengdu-tribulation-90s-and-variants/08-一寸天心口夺珠-45s精炼v4版.txt",
+      "prompt_preview": "45 秒，16:9，单首帧，一次生成完整的电影片段。日式二维手绘动作作画，暗黑东方志怪。开场第一张画就是上传图，夜林已经在向右飞扑。画面和音乐同时冲进第一拍，直接接演。时间码属于同一条连续时间线，允许片内切镜。  【导演要求】  把这场打戏拍成一次拼命抢回节奏的较量。最初夜林主动抢珠，使者每次都在他还没落稳时就追上。第一次夜林终于把巨掌顶起来，音乐跟着他往上走，刚要冲到最高音就被一根手指截断。等夜林从坑里抬起同一只手，他说完两个字，刚才"
+    },
+    {
+      "title": "09-2D天劫演进v1-45s基础版",
+      "collection": "community_open_source",
+      "category": "codex-action-experiments",
+      "tags": [
+        "long-form",
+        "director-script",
+        "kling-4.5-preview"
+      ],
+      "char_length": 4557,
+      "file": "community/codex-action-experiments/04-fengdu-tribulation-90s-and-variants/09-2D天劫演进v1-45s基础版.txt",
+      "prompt_preview": "《酆都 · 天劫》｜45 秒连续剧情，16:9 横屏，单张首图引导的多镜头二维动作动画。首图就是第零帧，用原图的姿势、位置、人物造型和明暗关系接着演。所有时间码在同一次生成内连续推进。直接进入动作，没有标题卡。  【演出核心】  地狱里，夜林从一名被无数铁索缚住的阴神胸前夺走还魂珠。只差一点他就能带走它。可他无论逃到多远，那只手永远比他先到。被砸进地里的夜林，在珠子就要被吞回去的一刻，借天劫反压阴神。雷光散去，他终于第二次握住珠子。此时"
+    },
+    {
+      "title": "10-2D天劫演进v2-45s压迫感强化版",
+      "collection": "community_open_source",
+      "category": "codex-action-experiments",
+      "tags": [
+        "long-form",
+        "director-script",
+        "kling-4.5-preview"
+      ],
+      "char_length": 7212,
+      "file": "community/codex-action-experiments/04-fengdu-tribulation-90s-and-variants/10-2D天劫演进v2-45s压迫感强化版.txt",
+      "prompt_preview": "45 秒，16:9，日式剧场版手绘二维动作动画，24 fps 作画节奏。仅一张上传首帧，直接从图中已经扑出去的姿势接演。整条视频一次生成，片内按下方时间顺序切镜。从夜林指尖差一点够到还魂珠，拍到三首鬼神在他背后直起身。无片头、无字幕、无画外解说。  【这场戏的力气要往哪里走】  要让人先吃惊于夜林有多快，随后才害怕那个根本不用跑的东西。他能从合拢的指缝中夺走一颗珠子，能让自己在一瞬间跨过半条长街，能让一只足以压垮整条石道的巨手停在头顶。"
+    },
+    {
+      "title": "11-2D天劫演进v3-45s对白演出版",
+      "collection": "community_open_source",
+      "category": "codex-action-experiments",
+      "tags": [
+        "long-form",
+        "director-script",
+        "kling-4.5-preview"
+      ],
+      "char_length": 8466,
+      "file": "community/codex-action-experiments/04-fengdu-tribulation-90s-and-variants/11-2D天劫演进v3-45s对白演出版.txt",
+      "prompt_preview": "45 秒，16:9，日式剧场版手绘二维动作动画，24 fps 作画节奏。仅一张上传首帧，直接从图中已经扑出去的姿势接演。整条视频一次生成，片内按下方时间顺序切镜。从夜林指尖差一点够到还魂珠，拍到三首鬼神在他背后直起身。原生普通话对白与环境音同步生成。无片头、无字幕、无旁白。  【这场戏的力气要往哪里走】  要让人先吃惊于夜林有多快，随后才害怕那个根本不用跑的东西。他能从合拢的指缝中夺走一颗珠子，能让自己在一瞬间跨过半条长街，能让一只足以"
+    },
+    {
+      "title": "12-2D天劫审核初稿",
+      "collection": "community_open_source",
+      "category": "codex-action-experiments",
+      "tags": [
+        "long-form",
+        "director-script",
+        "kling-4.5-preview"
+      ],
+      "char_length": 4613,
+      "file": "community/codex-action-experiments/04-fengdu-tribulation-90s-and-variants/12-2D天劫审核初稿.txt",
+      "prompt_preview": "《酆都 · 天劫》｜45 秒连续剧情，16:9 横屏，单张首图引导的多镜头二维动作动画。首图就是第零帧，用原图的姿势、位置、人物造型和明暗关系接着演。所有时间码在同一次生成内连续推进。直接进入动作，没有标题卡。  【演出核心】  地狱里，夜林从一名被无数铁索缚住的阴神胸前夺走还魂珠。只差一点他就能带走它。可他无论逃到多远，那只手永远比他先到。被砸进地里的夜林，在珠子就要被吞回去的一刻，借天劫反压阴神。雷光散去，他终于第二次握住珠子。此时"
+    },
+    {
+      "title": "13-2D天劫审核修订稿",
+      "collection": "community_open_source",
+      "category": "codex-action-experiments",
+      "tags": [
+        "long-form",
+        "director-script",
+        "kling-4.5-preview"
+      ],
+      "char_length": 4540,
+      "file": "community/codex-action-experiments/04-fengdu-tribulation-90s-and-variants/13-2D天劫审核修订稿.txt",
+      "prompt_preview": "《酆都 · 天劫》｜45 秒连续剧情，16:9 横屏，单张首图引导的多镜头二维动作动画。首图就是第零帧，用原图的姿势、位置、人物造型和明暗关系接着演。所有时间码在同一次生成内连续推进。直接进入动作，没有标题卡。  【演出核心】  地狱里，夜林从一名被无数铁索缚住的阴神胸前夺走还魂珠。只差一点他就能带走它。可他无论逃到多远，那只手永远比他先到。被砸进地里的夜林，在珠子就要被吞回去的一刻，借天劫反压阴神。雷光散去，他终于第二次握住珠子。此时"
+    },
+    {
+      "title": "14-首帧生图Prompt-英文原文",
+      "collection": "community_open_source",
+      "category": "codex-action-experiments",
+      "tags": [
+        "long-form",
+        "director-script",
+        "kling-4.5-preview"
+      ],
+      "char_length": 5245,
+      "file": "community/codex-action-experiments/04-fengdu-tribulation-90s-and-variants/14-首帧生图Prompt-英文原文.txt",
+      "prompt_preview": "Make ONE original horizontal 16:9 edge-to-edge cinematic image for a premium Chinese 3D animated fantasy drama (精致国漫CG，AI漫剧角色审美，东方志怪). Image 1 defines the exact design of the beautiful black-haired, horned, star-armored "
+    },
+    {
+      "title": "15-首帧生图Prompt-中文译版",
+      "collection": "community_open_source",
+      "category": "codex-action-experiments",
+      "tags": [
+        "long-form",
+        "director-script",
+        "kling-4.5-preview"
+      ],
+      "char_length": 1681,
+      "file": "community/codex-action-experiments/04-fengdu-tribulation-90s-and-variants/15-首帧生图Prompt-中文译版.txt",
+      "prompt_preview": "生成一张原创的 16:9 横屏满幅电影画面。高规格东方玄幻三维动画，精致国漫 CG，AI 漫剧角色审美，东方志怪气质。严格沿用参考图 1 中黑发、双角、身披星甲的成年男子造型，忽略海报排版和所有文字。参考图 2 只用于确定白眼红袍的巨型酆都使者形象与场景光照。彻底舍弃图 2 的人体姿势、镜头角度、人物站位和取景。重新选择拍摄轴线，构建不对称画面。抓住一个自然、转瞬即逝的动作，避免摆出战斗架势。全图无标题、文字、符号、字幕和边框。  【瞬"
+    },
+    {
+      "title": "16-Midjourney-v8.2-首帧Prompt",
+      "collection": "community_open_source",
+      "category": "codex-action-experiments",
+      "tags": [
+        "long-form",
+        "director-script",
+        "kling-4.5-preview"
+      ],
+      "char_length": 656,
+      "file": "community/codex-action-experiments/04-fengdu-tribulation-90s-and-variants/16-Midjourney-v8.2-首帧Prompt.txt",
+      "prompt_preview": "Cinematic two-shot, exactly two characters, both faces clearly visible. A colossal Chinese underworld judge fills the upper right, his enormous cracked ash-gray face looking down, white glowing eyes, long black hair, cri"
+    },
+    {
+      "title": "K1_00s_血魂起势对三首使者.prompt",
+      "collection": "community_open_source",
+      "category": "global-exam-ch521-522-164s",
+      "tags": [
+        "long-form",
+        "director-script",
+        "kling-4.5-preview"
+      ],
+      "char_length": 7224,
+      "file": "community/global-exam-ch521-522-164s/keyframe-prompts/K1_00s_血魂起势对三首使者.prompt.txt",
+      "prompt_preview": "Use case: cinematic-keyframe-generation. Generate ONE awe-inspiring, cinema-imax 16:9 widescreen opening keyframe (1672x941 pixels, full-bleed, NO borders, NO letterboxing) for the dark fantasy 3D animated film 《全球死考》 Se"
+    },
+    {
+      "title": "K2_36s_白发再生双门齐开.定稿提示词",
+      "collection": "community_open_source",
+      "category": "global-exam-ch521-522-164s",
+      "tags": [
+        "long-form",
+        "director-script",
+        "kling-4.5-preview"
+      ],
+      "char_length": 7430,
+      "file": "community/global-exam-ch521-522-164s/keyframe-prompts/K2_36s_白发再生双门齐开.定稿提示词.txt",
+      "prompt_preview": "内置 image_generation · K2 定稿生成记录 母版 K1_00s_血魂起势对三首使者.png 定稿采用第 1 → 2 → 3 → 5 版。第 4 版为从第 3 版生成的备选，未用于定稿。  第 1 版 Use case: identity-preserve. Single cinematic VFX shot, widescreen 16:9, 1672×941 full-bleed. Edit the supplie"
+    },
+    {
+      "title": "01_seg1_45s_一镜到底_黑版第七季李天阳双高潮反杀",
+      "collection": "community_open_source",
+      "category": "global-exam-ch521-522-164s",
+      "tags": [
+        "long-form",
+        "director-script",
+        "kling-4.5-preview"
+      ],
+      "char_length": 11356,
+      "file": "community/global-exam-ch521-522-164s/prompts/01_seg1_45s_一镜到底_黑版第七季李天阳双高潮反杀.txt",
+      "prompt_preview": "画面全域 100% 纯净无任何文字、中英文字幕、白色字幕、UI、水印、标题、黑边或片尾卡。所有计时、格号、摄影与声音指令只在画外执行。 全程以东方玄幻仙罡灵火、符箓雷光、金石火花、烟尘气浪与刚劲武学轮廓表现震撼冲击力，绝不展示任何裸露血腥伤口与人体解剖细节。  Kling 4.5 Preview　酆都双门　东方玄幻暗黑电影级 3D 国漫　16:9 满幅　45.00 秒　24fps　共 1080 格 真·一镜到底。同一支 24mm 广角定"
+    },
+    {
+      "title": "02_seg2_45s_紧迫对立_绝境夺珠与裂隙无声一刀",
+      "collection": "community_open_source",
+      "category": "global-exam-ch521-522-164s",
+      "tags": [
+        "long-form",
+        "director-script",
+        "kling-4.5-preview"
+      ],
+      "char_length": 11923,
+      "file": "community/global-exam-ch521-522-164s/prompts/02_seg2_45s_紧迫对立_绝境夺珠与裂隙无声一刀.txt",
+      "prompt_preview": "Leave out: 画面全域 100% 纯净无任何文字、中英文字幕、白色字幕、UI、水印、标题、黑边或片尾卡。所有计时、格号、摄影与声音指令只在画外执行。 全程以光影反差、暗影轮廓、金石寒芒、呼吸颤栗与微表情张力表现戏剧冲突，绝不展示任何裸露创口与人体解剖细节。  Kling 4.5 Preview　酆都双门　绝境夺珠对立与裂隙无声一刀　东方玄幻暗黑电影级 3D 国漫　16:9 满幅　45.00 秒　24fps　共 1080 格 单张"
+    },
+    {
+      "title": "03_seg3_35s_缓镜悬疑_愧疚独白与麦克陈杰森一体反转",
+      "collection": "community_open_source",
+      "category": "global-exam-ch521-522-164s",
+      "tags": [
+        "long-form",
+        "director-script",
+        "kling-4.5-preview"
+      ],
+      "char_length": 9914,
+      "file": "community/global-exam-ch521-522-164s/prompts/03_seg3_35s_缓镜悬疑_愧疚独白与麦克陈杰森一体反转.txt",
+      "prompt_preview": "Leave out: 画面全域 100% 纯净无任何文字、中英文字幕、白色字幕、UI、水印、标题、黑边或片尾卡。所有计时、格号、摄影与声音指令只在画外执行。 全程以光影反差、暗影轮廓、金石寒芒、呼吸颤栗与微表情张力表现戏剧冲突，绝不展示任何裸露创口与人体解剖细节。  Kling 4.5 Preview　酆都双门　愧疚独白、消失的播报与一体死人真相　东方玄幻暗黑电影级 3D 国漫　16:9 满幅　35.00 秒　24fps　共 840 格"
+    },
+    {
+      "title": "04_seg4_30s_绝境摆烂与黑版李天阳跨门审判",
+      "collection": "community_open_source",
+      "category": "global-exam-ch521-522-164s",
+      "tags": [
+        "long-form",
+        "director-script",
+        "kling-4.5-preview"
+      ],
+      "char_length": 13478,
+      "file": "community/global-exam-ch521-522-164s/prompts/04_seg4_30s_绝境摆烂与黑版李天阳跨门审判.txt",
+      "prompt_preview": "Leave out: 任何画内文字、中英文字幕、白色字幕、对白气泡、拟声字、UI、水印、标题、标识、黑边或片尾卡。所有计时、格号、摄影与声音指令只在画外执行。  Kling 4.5 Preview　古域双门　绝境摆烂与黑版李天阳跨门审判　东方玄幻暗黑电影级 3D 国漫　16:9 满幅　30.00 秒　24fps　共 720 格  第七季黑版，全新重构第四段。单张首帧原图直驱，上一段最后一格原封不动接入这一段第一格，无尾帧约束。十二个连续"
+    },
+    {
+      "title": "05_seg5_12s_无头鬼仙吞噬三首使者终章",
+      "collection": "community_open_source",
+      "category": "global-exam-ch521-522-164s",
+      "tags": [
+        "long-form",
+        "director-script",
+        "kling-4.5-preview"
+      ],
+      "char_length": 3236,
+      "file": "community/global-exam-ch521-522-164s/prompts/05_seg5_12s_无头鬼仙吞噬三首使者终章.txt",
+      "prompt_preview": "Leave out: 画面全域 100% 纯净无任何文字、中英文字幕、白色字幕、UI、水印、标题、黑边或片尾卡。所有计时、格号、摄影与声音指令只在画外执行。 全程以东方玄幻仙罡漩涡、石雕化烟灵流、金石威压与光影反差表现震撼视觉奇观，绝不展示任何创口与人体解剖细节。  Kling 4.5 Preview　古域双门　无头鬼仙鲸吞三首使者终章　东方玄幻暗黑电影级 3D 国漫　16:9 满幅　12.00 秒　24fps　共 288 格  单张首"
+    },
+    {
+      "title": "01_seg1_24s_星神黑甲破无头鬼",
+      "collection": "community_open_source",
+      "category": "global-exam-huangquan-98s",
+      "tags": [
+        "long-form",
+        "director-script",
+        "kling-4.5-preview"
+      ],
+      "char_length": 11360,
+      "file": "community/global-exam-huangquan-98s/prompts/3d-black-edition-98s/01_seg1_24s_星神黑甲破无头鬼.txt",
+      "prompt_preview": "《全球死考》第七季黑版，东方地狱志怪，UE5 暗黑写实三维国漫电影动态漫剧。二十四秒，横屏十六比九，每秒二十四格，共五百七十六格。上传的第一张图 K1 直接作为第一格，上传的第二张图 K2 严格作为最后一格。两张图发生在同一条黄泉路上。第一格里夜林还握着李天阳的手，最后一格里他已经失去了整条右臂。把这二十四秒用在他们怎样从拼命奔逃变成寸步难行，以及夜林为重新打开这条路付出了什么代价。  全程使用中文普通话。只有五句极精炼的简短对白，分别"
+    },
+    {
+      "title": "02_seg2_20s_贪花拉回孤身逆行",
+      "collection": "community_open_source",
+      "category": "global-exam-huangquan-98s",
+      "tags": [
+        "long-form",
+        "director-script",
+        "kling-4.5-preview"
+      ],
+      "char_length": 11014,
+      "file": "community/global-exam-huangquan-98s/prompts/3d-black-edition-98s/02_seg2_20s_贪花拉回孤身逆行.txt",
+      "prompt_preview": "《全球死考》第七季黑版　第二段　黄泉路  Kling 4.5 Preview 首尾帧生成。横屏十六比九，UE5 暗黑写实三维国漫电影动态漫剧。片长二十秒，每秒二十四格，连续四百八十格。在九十八秒成片中占第二十四秒至第四十四秒。以下时间一律从本段零秒起算，格号从第一格起算，切点归后一镜。  第一格原样接入第一张参考图 K2，第二格直接延续画内运动。第四百八十格原样落在第二张参考图 K3。沿用两张图的画幅、人物、衣甲、光色和空间关系，文件名"
+    },
+    {
+      "title": "03_seg3_36s_人棍抢花一人一棺定阴差",
+      "collection": "community_open_source",
+      "category": "global-exam-huangquan-98s",
+      "tags": [
+        "long-form",
+        "director-script",
+        "kling-4.5-preview"
+      ],
+      "char_length": 15913,
+      "file": "community/global-exam-huangquan-98s/prompts/3d-black-edition-98s/03_seg3_36s_人棍抢花一人一棺定阴差.txt",
+      "prompt_preview": "《全球死考》第七季黑版，黄泉路，巨棺。UE5 暗黑写实三维国漫电影动态漫剧。三十六秒，横屏十六比九，每秒二十四格，共八百六十四格。上传的第一张图 K3 直接作为第一格，上传的第二张图 K4 精确作为第八百六十四格。两张画之间发生的是同一场没有中断的战斗。第一格里夜林已经失去右臂，最后一格里他已经失去双臂和双膝以下的全部肢体，仰躺在那口原本高悬于天上的黑铁巨棺正中央。  全程中文普通话。只有牛头马面的一声怒斥，以及夜林的两处简短开口（钩尖"
+    },
+    {
+      "title": "04_seg4_18s_破棺见巨尸系统表终章",
+      "collection": "community_open_source",
+      "category": "global-exam-huangquan-98s",
+      "tags": [
+        "long-form",
+        "director-script",
+        "kling-4.5-preview"
+      ],
+      "char_length": 14742,
+      "file": "community/global-exam-huangquan-98s/prompts/3d-black-edition-98s/04_seg4_18s_破棺见巨尸系统表终章.txt",
+      "prompt_preview": "《全球死考》第七季黑版，巨棺之内。UE5 暗黑写实三维国漫电影动态漫剧，东方地狱与陌生高等科幻文明在同一个真实的三维空间里相遇。十八秒，横屏十六比九，每秒二十四格，共四百三十二格。上传的第一张图 K4 精确作为第一格，上传的第二张图 K5 精确作为第四百三十二格。这十八秒直接接在巨棺上的极静时刻之后，完成整部九十八秒影片最后一次悬念揭示。  夜林从第一格开始就已经彻底失去双臂和双膝以下的全部肢体。整段始终是同一个黑银星神残甲、黑色双角、"
+    }
+  ]
+}

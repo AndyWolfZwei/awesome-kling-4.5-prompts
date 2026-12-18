@@ -124,7 +124,21 @@
 ---
 
 <a id="tooling"></a>
-## 五、自动化校验、后期脚本与机器可读索引 (`scripts/` & `index/`)
+## 五、AI Agent 专属 Skill 与自动化工具链 (`skills/` · `scripts/` · `index/`)
+
+### 🤖 一键安装 `kling-4-5-prompt-director` Skill（支持 Antigravity / Claude Code / Codex）
+
+本仓库内置了专门编写与审计 **Kling 4.5 Preview** 导演级提示词的 Agent Skill [`skills/kling-4-5-prompt-director/`](./skills/kling-4-5-prompt-director/SKILL.md)（内含 4-Beat 作画打戏、5–45s 长镜头空间地标、1:1 声画秒表语速公式、0 白字幕抑制、`POV` 风控排雷表及自动语速校验器）：
+
+```bash
+# 安装到 Antigravity 全局 Skills 目录
+cp -R skills/kling-4-5-prompt-director ~/.gemini/config/skills/
+
+# 或安装到通用 .agents / Claude Code Skills 目录
+mkdir -p ~/.agents/skills && cp -R skills/kling-4-5-prompt-director ~/.agents/skills/
+```
+
+### 🛠️ 自动化脚本与机器索引
 
 - **[`scripts/validate_prompt_timing.py`](./scripts/validate_prompt_timing.py)**：生成前一键预检提示词——自动核算每个时间窗内引号台词字数/秒是否超速、揪出误加引号的拟声词、检测 `POV` 误杀词与防白字幕条款。
 - **[`scripts/seamless_cuts_j_l_cut.py`](./scripts/seamless_cuts_j_l_cut.py)**：多段 AI 视频首尾微冻结帧裁切、4 帧微叠化与 J/L-Cut 跨镜声音搭桥参考实现。

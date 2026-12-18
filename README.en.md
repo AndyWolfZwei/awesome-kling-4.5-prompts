@@ -31,6 +31,7 @@ A structured, production-tested prompt gallery, director's engineering playbook,
    - [`global-exam-huangquan-98s`](./community/global-exam-huangquan-98s/README.md): Side-by-side 98s 3D CG multi-shot edition vs. 95s 2D sakuga continuous-shot edition (featuring a 120° monochrome bullet-time orbit).
    - [`codex-action-experiments`](./community/codex-action-experiments/README.md): 20 deduplicated 30s/45s/90s experimental action and narrative scripts.
 
-4. **Tooling & Machine-Readable Index (`scripts/` & `index/`)**:
+4. **Agent Skill, Tooling & Machine-Readable Index (`skills/` · `scripts/` · `index/`)**:
+   - **Agent Skill**: [`skills/kling-4-5-prompt-director/SKILL.md`](./skills/kling-4-5-prompt-director/SKILL.md) — ready-to-install skill for Antigravity (`~/.gemini/config/skills/`), Claude Code, and Codex to author & audit Kling 4.5 Preview scripts automatically.
    - [`scripts/validate_prompt_timing.py`](./scripts/validate_prompt_timing.py), [`scripts/seamless_cuts_j_l_cut.py`](./scripts/seamless_cuts_j_l_cut.py), [`scripts/mix_and_upscale_pipeline.py`](./scripts/mix_and_upscale_pipeline.py)
    - [`index/prompts_index.json`](./index/prompts_index.json) & [`index/community_cases_catalog.csv`](./index/community_cases_catalog.csv) (397 deduplicated community cases).

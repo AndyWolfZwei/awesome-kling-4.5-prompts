@@ -219,6 +219,9 @@ Crisp lines, stable faces, hair, outfits and mechanical arm from first to last f
 
 - **Creator**: [@towya_aillust](https://x.com/towya_aillust/status/2131720079981310390) · `45s` · `16:9` · `#18-Fast-Cuts` `#Ninja-Action` · [Watch on X](https://x.com/towya_aillust/status/2131720079981310390)
 
+[![▶ Click to watch full HD video with audio (A04)](../../assets/cases/previews/a04_ninja_18cuts.webp)](https://video.twimg.com/amplify_video/2131719539339730944/vid/avc1/1888x1072/lbbJZt--FIax0D2i.mp4?tag=29)
+> 🎬 **Direct Video Stream**: [Watch Full MP4 with Audio](https://video.twimg.com/amplify_video/2131719539339730944/vid/avc1/1888x1072/lbbJZt--FIax0D2i.mp4?tag=29)
+
 ```text
 プロンプトはこちら
 
@@ -239,6 +242,9 @@ Heroine: adult female kunoichi, tied black hair with loose strands, sharp amber 
 ## A05 · Shrine Maiden vs. Demon: JSON-Structured 2D Theatrical Anime
 
 - **Creator**: [@IamEmily2050](https://x.com/IamEmily2050/status/2132223767879569417) · `45s` · `16:9` · `#JSON-Prompt` `#2D-Theatrical` · [Watch on X](https://x.com/IamEmily2050/status/2132223767879569417)
+
+[![▶ Click to watch full HD video with audio (A05)](../../assets/cases/previews/a05_shrine_sakuga.webp)](https://video.twimg.com/amplify_video/2132223411745337344/vid/avc1/1920x1080/RQ3-DdVlAh0_NWCG.mp4?tag=29)
+> 🎬 **Direct Video Stream**: [Watch Full MP4 with Audio](https://video.twimg.com/amplify_video/2132223411745337344/vid/avc1/1920x1080/RQ3-DdVlAh0_NWCG.mp4?tag=29)
 
 ```json
 {
@@ -419,6 +425,9 @@ Purely diegetic anime combat soundscape: continuous overhead water spray hiss, r
 
 - **Creator**: [@aiIgnatius](https://x.com/aiIgnatius/status/2131774813974696376) · `30s` · `16:9` · `#Swordplay` · [Watch on X](https://x.com/aiIgnatius/status/2131774813974696376)
 
+[![▶ Click to watch full HD video with audio (A07)](../../assets/cases/previews/a07_street_sword.webp)](https://video.twimg.com/amplify_video/2131774631900004353/vid/avc1/1440x1440/i6VnpRZd8Hl3kTaZ.mp4?tag=29)
+> 🎬 **Direct Video Stream**: [Watch Full MP4 with Audio](https://video.twimg.com/amplify_video/2131774631900004353/vid/avc1/1440x1440/i6VnpRZd8Hl3kTaZ.mp4?tag=29)
+
 ```text
 Kling 4.5 Preview Prompt Share:
 
@@ -576,6 +585,9 @@ SOUND: settling debris and crackling fire, Raiga's tired mutter, a landing thud,
 - **Creator**: [@nima2qisi2](https://x.com/nima2qisi2/status/2133049296740307118) · `Single First Frame` · `45s` · `32 Cuts` · `#Haikei-Douga` `#Genga-Pencil-Impact-Frames`
 - **Why It Works**: Explicitly invokes Japanese theatrical sakuga craft tokens—rotating hand-painted backgrounds (`Haikei Douga`), warm colored light-side ink lines (`Iro-trace`), `on-threes → on-twos → on-ones` framerate modulation, and 2-frame red/blue construction-pencil `genga` flashes during impact.
 
+[![▶ Click to watch full HD video with audio (A18)](../../assets/cases/previews/a18_mosquito_32cuts.webp)](https://www.waytoagi.com/p/model-cases-vid-06/kling45-preview/3106-0d786f14.mp4)
+> 🎬 **Direct Video Stream**: [Watch Full MP4 with Audio](https://www.waytoagi.com/p/model-cases-vid-06/kling45-preview/3106-0d786f14.mp4)
+
 ```text
 Kling 4.5 创作
 严格以提供的图片作为视频第一帧以及唯一角色造型、美术画风、光影色彩、线条质感与场景参考。创作一段45秒、32个分镜的高预算日本剧场版纯2D手绘动漫微观史诗喜剧动画短片——《蚊子终极突袭战》。
@@ -657,6 +669,9 @@ Kling 4.5 创作
 
 - **Creator**: [@liyue_ai](https://x.com/liyue_ai/status/2133215301949141249) · `Single First Frame` · `45s` · `1080p` · `#4-Act-Sakuga` `#Elemental-Clash`
 
+[![▶ Click to watch full HD video with audio (A19)](../../assets/cases/previews/a19_desert_ninja_war.webp)](https://www.waytoagi.com/p/model-cases-vid-01/kling45-preview/82-ad865b6f.mp4)
+> 🎬 **Direct Video Stream**: [Watch Full MP4 with Audio](https://www.waytoagi.com/p/model-cases-vid-01/kling45-preview/82-ad865b6f.mp4)
+
 ```text
 Kling 4.5 Preview目前还不支持全能参考，但是支持首帧参考。  
 
@@ -698,6 +713,9 @@ Kling 4.5 Preview目前还不支持全能参考，但是支持首帧参考。
 ## A20 · 45s Hollywood Destroyed-City Cobalt Exo-Armor vs. Hunting Beasts
 
 - **Creator**: [@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2132544359795146935) · `45s` · [X Post](https://x.com/Goodmanprotocol/status/2132544359795146935) | [Direct MP4 Preview](https://video.twimg.com/amplify_video/2132544195156201473/vid/avc1/1888x1072/Zrd_dXote9BqNonJ.mp4?tag=29)
+
+[![▶ Click to watch full HD video with audio (A20)](../../assets/cases/previews/a20_scifi_exo_armor.webp)](https://video.twimg.com/amplify_video/2132544195156201473/vid/avc1/1888x1072/Zrd_dXote9BqNonJ.mp4?tag=29)
+> 🎬 **Direct Video Stream**: [Watch Full MP4 with Audio](https://video.twimg.com/amplify_video/2132544195156201473/vid/avc1/1888x1072/Zrd_dXote9BqNonJ.mp4?tag=29)
 
 ```text
 Testing the power of Kling 4.5 Preview - pushing cinematic AI video generation to the next level. 🚀

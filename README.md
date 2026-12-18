@@ -12,6 +12,17 @@
 [![简体中文](https://img.shields.io/badge/🌐_语言-简体中文_(当前)-1f6feb?style=for-the-badge)](./README.md)
 [![English](https://img.shields.io/badge/🌐_Language-English-2ea043?style=for-the-badge)](./README.en.md)
 
+
+[![GitHub Stars](https://img.shields.io/github/stars/AndyWolfZwei/awesome-kling-4.5-prompts?style=for-the-badge&logo=github&label=%E2%AD%90%20Star%20Repo&color=f59e0b)](https://github.com/AndyWolfZwei/awesome-kling-4.5-prompts/stargazers)
+
+### 🎬 实测动态画面速览（点击任意画面直达对应万字完整 Prompt）
+
+| [🔥 45s 32镜纯手绘《蚊子突袭》(`#A18`)](./prompts/01-action-combat/README.md#a18) | [⚔️ 45s 神社巫女战恶鬼 JSON (`#A05`)](./prompts/01-action-combat/README.md#a05) | [🌧️ 45s 东京雨夜走廊一镜到底 (`#C01`)](./prompts/02-camera-choreography/README.md#c01) |
+| :---: | :---: | :---: |
+| [![A18](./assets/cases/previews/a18_mosquito_32cuts.webp)](./prompts/01-action-combat/README.md#a18) | [![A05](./assets/cases/previews/a05_shrine_sakuga.webp)](./prompts/01-action-combat/README.md#a05) | [![C01](./assets/cases/previews/c01_tokyo_rain_onetake.webp)](./prompts/02-camera-choreography/README.md#c01) |
+| [**🤖 45s 科幻装甲动态穿戴猎兽 (`#A20`)**](./prompts/01-action-combat/README.md#a20) | [**🎭 45s 韩剧情侣争吵一镜到底 (`#D08`)**](./prompts/04-acting-dialogue-music/README.md#d08) | [**🎞️ 164s 1080p《全球死考》连续漫剧 (`Community`)**](./community/global-exam-ch521-522-164s/README.md) |
+| [![A20](./assets/cases/previews/a20_scifi_exo_armor.webp)](./prompts/01-action-combat/README.md#a20) | [![D08](./assets/cases/previews/d08_seoul_couple_drama.webp)](./prompts/04-acting-dialogue-music/README.md#d08) | [![Ch521](./assets/community/ch521-522/preview_01_onetake_counterattack.webp)](./community/global-exam-ch521-522-164s/README.md) |
+
 </div>
 
 面向 **可灵 Kling 4.5 Preview**（单次原生 **3–45 秒**、最高 **52,000 英文字符 / 22,000 中文字符** 导演级长剧本、原生 **44.1 kHz 立体声对白/唱跳/拟音**、**480p 草稿确定性升 1080p**）的结构化开源提示词图鉴与实战工程仓库。

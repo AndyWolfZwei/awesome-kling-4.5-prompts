@@ -316,6 +316,9 @@ Use Higgsfield plugin to draw a manga fight between a water mage and a light mag
 - **模式与规格**：`Dual-Image Reference (角色图 + 商品图)` · `15s` · `9:16 Vertical` · `#AI带货UGC` `#iPhone实拍感` `#一镜到底`
 - **原片播放**：[X 原帖](https://x.com/heyitskevinai/status/2132504916359102539) ｜ [直连原片 MP4](https://video.twimg.com/amplify_video/2132503422750564352/vid/avc1/1668x1112/P7qGeElswVBjEgKO.mp4?tag=29)
 
+[![▶ 点击画面播放带原生音效高清完整原片 (S09)](../../assets/cases/previews/s09_iphone_ai_ugc.webp)](https://video.twimg.com/amplify_video/2132503422750564352/vid/avc1/1668x1112/P7qGeElswVBjEgKO.mp4?tag=29)
+> 🎬 **原片有声视频流**：[点击直接播放完整高清 MP4](https://video.twimg.com/amplify_video/2132503422750564352/vid/avc1/1668x1112/P7qGeElswVBjEgKO.mp4?tag=29)
+
 ### 导演拆解
 - **电商不畸变秘诀**：`Image 1` 锁网红人脸与穿搭，`Image 2` 锁商品瓶身与印刷字样；指定“iPhone 竖屏手持轻微自然呼吸晃动 + 真实卧室自然窗光”，彻底去除传统 CG 广告假感。
 

@@ -431,6 +431,9 @@ Stable faces, hair and outfits from first frame to last, five-finger hands, long
 
 - **Creator**: [@plasm0](https://x.com/plasm0/status/2132137848446804431) · `45s` · `16:9` · [Watch on X](https://x.com/plasm0/status/2132137848446804431)
 
+[![▶ Click to watch full HD video with audio (D04)](../../assets/cases/previews/d04_subway_beatbox.webp)](https://video.twimg.com/amplify_video/2132135894735900672/vid/avc1/1888x1072/swkzqDrGKpHX49cL.mp4?tag=29)
+> 🎬 **Direct Video Stream**: [Watch Full MP4 with Audio](https://video.twimg.com/amplify_video/2132135894735900672/vid/avc1/1888x1072/swkzqDrGKpHX49cL.mp4?tag=29)
+
 ```text
 Kling 4.5 FREESTYLING?
 
@@ -481,6 +484,9 @@ Audio priorities: the beatbox must sound like a real human mouth through a singl
 
 - **Creator**: [@IamEmily2050](https://x.com/IamEmily2050/status/2131738668889247793) · `First + Last Frame` · `45s` · `16:9` · [X Post](https://x.com/IamEmily2050/status/2131738668889247793) | [Direct MP4 Preview](https://video.twimg.com/amplify_video/2131738264117891073/vid/avc1/1920x1080/6x1r-4r-CW-LFAmt.mp4?tag=29)
 - **Why It Works**: Masterclass emotional arc inside one unbroken 45s take—`1.0s` held breath → `3.6s` clipped defensiveness → `7.0s` raw argument eruption → `21.5s` sobbing silence turning into bittersweet laughter → `38.0s` steady farewell and walk-out.
+
+[![▶ Click to watch full HD video with audio (D08)](../../assets/cases/previews/d08_seoul_couple_drama.webp)](https://video.twimg.com/amplify_video/2131738264117891073/vid/avc1/1920x1080/6x1r-4r-CW-LFAmt.mp4?tag=29)
+> 🎬 **Direct Video Stream**: [Watch Full MP4 with Audio](https://video.twimg.com/amplify_video/2131738264117891073/vid/avc1/1920x1080/6x1r-4r-CW-LFAmt.mp4?tag=29)
 
 ```json
 {

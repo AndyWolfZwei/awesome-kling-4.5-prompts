@@ -44,6 +44,9 @@ Audio: brisk footsteps on ceramic tiles, cloth flapping in coastal wind, distant
 
 - **Creator**: [@IamEmily2050](https://x.com/IamEmily2050/status/2131397988937506943) | Reproduction: [@opener_ai](https://x.com/opener_ai/status/2132319321284387221) · `45s` · `16:9` · `#Unbroken-Single-Take` `#JSON`
 
+[![▶ Click to watch full HD video with audio (C01)](../../assets/cases/previews/c01_tokyo_rain_onetake.webp)](https://video.twimg.com/amplify_video/2131396961811197952/vid/avc1/1888x1072/L0evVIGwhWuSAJ2m.mp4?tag=29)
+> 🎬 **Direct Video Stream**: [Watch Full MP4 with Audio](https://video.twimg.com/amplify_video/2131396961811197952/vid/avc1/1888x1072/L0evVIGwhWuSAJ2m.mp4?tag=29)
+
 ```json
 {
   "pacing": "45s unbroken single take; slow quiet tension, micro-hesitation, sudden raw rupture, ice-cold finish.",
@@ -131,6 +134,9 @@ Reference image roles:
 ## C03 · Extreme Fisheye & Squash-and-Stretch: Poolside Ink Morph
 
 - **Creator**: [@IamEmily2050](https://x.com/IamEmily2050/status/2132268398503772345) · `45s` · `16:9` · `#Fisheye` `#Squash-and-Stretch` `#Sumi-e-Impact` · [Watch on X](https://x.com/IamEmily2050/status/2132268398503772345)
+
+[![▶ Click to watch full HD video with audio (C03)](../../assets/cases/previews/c03_fisheye_pool_morph.webp)](https://www.waytoagi.com/p/model-cases-vid-06/kling45-preview/3040-4c3f4972.mp4)
+> 🎬 **Direct Video Stream**: [Watch Full MP4 with Audio](https://www.waytoagi.com/p/model-cases-vid-06/kling45-preview/3040-4c3f4972.mp4)
 
 ```json
 {
@@ -438,6 +444,9 @@ Bright premium event-trailer, each character in its own style (photoreal, ink wa
 - **Source**：Blubiu Official Model Showcase
 - **Specs**：`Text/Image-to-Video` · `One Continuous Shot` · `16:9`
 - **Direct MP4 Outputs**：[480p Draft MP4](https://blubiu.ai/examples/models/kling-4-5-preview-station-480p.mp4) ｜ [1080p Upgraded MP4](https://blubiu.ai/examples/models/kling-4-5-preview-station-1080p.mp4)
+
+[![▶ Click to watch full HD video with audio (C08)](../../assets/cases/previews/c08_coastal_train_1080p.webp)](https://blubiu.ai/examples/models/kling-4-5-preview-station-1080p.mp4)
+> 🎬 **Direct Video Stream**: [Watch Full MP4 with Audio](https://blubiu.ai/examples/models/kling-4-5-preview-station-1080p.mp4)
 
 ### Complete Copy-Ready Prompt
 ```text

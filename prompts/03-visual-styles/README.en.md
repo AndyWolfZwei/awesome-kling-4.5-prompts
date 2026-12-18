@@ -279,6 +279,9 @@ Use Higgsfield plugin to draw a manga fight between a water mage and a light mag
 
 - **Creator**: [@heyitskevinai](https://x.com/heyitskevinai/status/2132504916359102539) · `Dual Reference (Character + Product)` · `15s` · `9:16` · [X Post](https://x.com/heyitskevinai/status/2132504916359102539) | [Direct MP4 Preview](https://video.twimg.com/amplify_video/2132503422750564352/vid/avc1/1668x1112/P7qGeElswVBjEgKO.mp4?tag=29)
 
+[![▶ Click to watch full HD video with audio (S09)](../../assets/cases/previews/s09_iphone_ai_ugc.webp)](https://video.twimg.com/amplify_video/2132503422750564352/vid/avc1/1668x1112/P7qGeElswVBjEgKO.mp4?tag=29)
+> 🎬 **Direct Video Stream**: [Watch Full MP4 with Audio](https://video.twimg.com/amplify_video/2132503422750564352/vid/avc1/1668x1112/P7qGeElswVBjEgKO.mp4?tag=29)
+
 ```text
 f*ck it, i'm dropping the exact workflow behind this ai ugc ad for FREE
 

@@ -47,6 +47,9 @@ Audio: brisk footsteps on ceramic tiles, cloth flapping in coastal wind, distant
 - **模式与规格**：`45s` · `16:9` · `#一镜到底` `#情绪递进` `#JSON结构`
 - **原片播放**：[Emily 原帖视频](https://x.com/IamEmily2050/status/2131397988937506943) ｜ [Jin.B 同词复现视频](https://x.com/opener_ai/status/2132319321284387221)
 
+[![▶ 点击画面播放带原生音效高清完整原片 (C01)](../../assets/cases/previews/c01_tokyo_rain_onetake.webp)](https://video.twimg.com/amplify_video/2131396961811197952/vid/avc1/1888x1072/L0evVIGwhWuSAJ2m.mp4?tag=29)
+> 🎬 **原片有声视频流**：[点击直接播放完整高清 MP4](https://video.twimg.com/amplify_video/2131396961811197952/vid/avc1/1888x1072/L0evVIGwhWuSAJ2m.mp4?tag=29)
+
 ### 为什么有效
 - 在 JSON 顶层用 `"pacing": "45s unbroken single take; slow quiet tension, micro-hesitation, sudden raw rupture..."` 锁死整条 45 秒严禁切镜，并明确情绪弧线。
 
@@ -143,6 +146,9 @@ Reference image roles:
 - **原作者 / 来源**：[@IamEmily2050](https://x.com/IamEmily2050/status/2132268398503772345)
 - **模式与规格**：`45s` · `16:9` · `#鱼眼畸变` `#挤压拉伸` `#水墨冲击帧` `#JSON提示词`
 - **原片播放**：[X 原帖视频](https://x.com/IamEmily2050/status/2132268398503772345)
+
+[![▶ 点击画面播放带原生音效高清完整原片 (C03)](../../assets/cases/previews/c03_fisheye_pool_morph.webp)](https://www.waytoagi.com/p/model-cases-vid-06/kling45-preview/3040-4c3f4972.mp4)
+> 🎬 **原片有声视频流**：[点击直接播放完整高清 MP4](https://www.waytoagi.com/p/model-cases-vid-06/kling45-preview/3040-4c3f4972.mp4)
 
 ### 导演拆解
 - 鱼眼在带有几何网格/边缘线（如泳池瓷砖、走廊透视线）的场景中最有效：圆弧池底天然承接广角弯曲，人物在动作中段发生夸张拉伸（Squash-and-Stretch），落定后恢复脸型。
@@ -469,6 +475,9 @@ Bright premium event-trailer, each character in its own style (photoreal, ink wa
 - **来源**：Blubiu Official Model Showcase
 - **模式与规格**：`Text/Image-to-Video` · `One Continuous Shot` · `16:9`
 - **实测原片直链**：[480p 样片 MP4](https://blubiu.ai/examples/models/kling-4-5-preview-station-480p.mp4) ｜ [一键升清 1080p MP4](https://blubiu.ai/examples/models/kling-4-5-preview-station-1080p.mp4)
+
+[![▶ 点击画面播放带原生音效高清完整原片 (C08)](../../assets/cases/previews/c08_coastal_train_1080p.webp)](https://blubiu.ai/examples/models/kling-4-5-preview-station-1080p.mp4)
+> 🎬 **原片有声视频流**：[点击直接播放完整高清 MP4](https://blubiu.ai/examples/models/kling-4-5-preview-station-1080p.mp4)
 
 ### 完整可复制 Prompt
 ```text

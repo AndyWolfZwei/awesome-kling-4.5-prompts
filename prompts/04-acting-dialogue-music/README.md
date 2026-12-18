@@ -450,6 +450,9 @@ Stable faces, hair and outfits from first frame to last, five-finger hands, long
 - **模式与规格**：`45s` · `16:9` · `#Beatbox` `#街头说唱` `#极限唇齿同步`
 - **原片播放**：[X 原帖视频](https://x.com/plasm0/status/2132137848446804431)
 
+[![▶ 点击画面播放带原生音效高清完整原片 (D04)](../../assets/cases/previews/d04_subway_beatbox.webp)](https://video.twimg.com/amplify_video/2132135894735900672/vid/avc1/1888x1072/swkzqDrGKpHX49cL.mp4?tag=29)
+> 🎬 **原片有声视频流**：[点击直接播放完整高清 MP4](https://video.twimg.com/amplify_video/2132135894735900672/vid/avc1/1888x1072/swkzqDrGKpHX49cL.mp4?tag=29)
+
 ### 完整可复制 Prompt
 ```text
 Kling 4.5 FREESTYLING?
@@ -506,6 +509,9 @@ Audio priorities: the beatbox must sound like a real human mouth through a singl
 - **原作者 / 来源**：[@IamEmily2050](https://x.com/IamEmily2050/status/2131738668889247793)
 - **模式与规格**：`First Frame + Last Frame` · `45s` · `16:9` · `#写实韩剧文戏` `#45秒一镜到底吵架` `#哭转笑微演技`
 - **原片播放**：[X 原帖](https://x.com/IamEmily2050/status/2131738668889247793) ｜ [直连原片 MP4](https://video.twimg.com/amplify_video/2131738264117891073/vid/avc1/1920x1080/6x1r-4r-CW-LFAmt.mp4?tag=29)
+
+[![▶ 点击画面播放带原生音效高清完整原片 (D08)](../../assets/cases/previews/d08_seoul_couple_drama.webp)](https://video.twimg.com/amplify_video/2131738264117891073/vid/avc1/1920x1080/6x1r-4r-CW-LFAmt.mp4?tag=29)
+> 🎬 **原片有声视频流**：[点击直接播放完整高清 MP4](https://video.twimg.com/amplify_video/2131738264117891073/vid/avc1/1920x1080/6x1r-4r-CW-LFAmt.mp4?tag=29)
 
 ### 导演拆解
 - 目前公开社区中**真人微演技情绪层次最丰富的 45s 一镜到底 JSON 剧本**：精确规划了 `1.0s 屏息起口` → `3.6s 克制防御` → `7.0s 情绪决堤爆发` → `21.5s 男方哭喊峰值后的长沉默与抽泣转苦笑` → `38.0s 女方声线恢复平静` → `最后4秒转身离开留男方独自呆立`。

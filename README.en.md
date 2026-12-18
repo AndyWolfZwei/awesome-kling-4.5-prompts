@@ -12,6 +12,17 @@
 [![简体中文](https://img.shields.io/badge/🌐_语言-简体中文-2ea043?style=for-the-badge)](./README.md)
 [![English](https://img.shields.io/badge/🌐_Language-English_(Current)-1f6feb?style=for-the-badge)](./README.en.md)
 
+
+[![GitHub Stars](https://img.shields.io/github/stars/AndyWolfZwei/awesome-kling-4.5-prompts?style=for-the-badge&logo=github&label=%E2%AD%90%20Star%20Repo&color=f59e0b)](https://github.com/AndyWolfZwei/awesome-kling-4.5-prompts/stargazers)
+
+### 🎬 Live Video Showcase (Click Any Preview to Jump to the Full 10k-Char Script)
+
+| [🔥 45s 32-Cut 2D Sakuga Raid (`#A18`)](./prompts/01-action-combat/README.en.md#a18) | [⚔️ 45s Shrine Maiden vs Demon JSON (`#A05`)](./prompts/01-action-combat/README.en.md#a05) | [🌧️ 45s Rainy Corridor Single Take (`#C01`)](./prompts/02-camera-choreography/README.en.md#c01) |
+| :---: | :---: | :---: |
+| [![A18](./assets/cases/previews/a18_mosquito_32cuts.webp)](./prompts/01-action-combat/README.en.md#a18) | [![A05](./assets/cases/previews/a05_shrine_sakuga.webp)](./prompts/01-action-combat/README.en.md#a05) | [![C01](./assets/cases/previews/c01_tokyo_rain_onetake.webp)](./prompts/02-camera-choreography/README.en.md#c01) |
+| [**🤖 45s Sci-Fi Exo-Armor Assembly (`#A20`)**](./prompts/01-action-combat/README.en.md#a20) | [**🎭 45s Seoul Penthouse Drama Single Take (`#D08`)**](./prompts/04-acting-dialogue-music/README.en.md#d08) | [**🎞️ 164s 1080p Dark 3D Anime Short (`Community`)**](./community/global-exam-ch521-522-164s/README.en.md) |
+| [![A20](./assets/cases/previews/a20_scifi_exo_armor.webp)](./prompts/01-action-combat/README.en.md#a20) | [![D08](./assets/cases/previews/d08_seoul_couple_drama.webp)](./prompts/04-acting-dialogue-music/README.en.md#d08) | [![Ch521](./assets/community/ch521-522/preview_01_onetake_counterattack.webp)](./community/global-exam-ch521-522-164s/README.en.md) |
+
 </div>
 
 A structured, production-tested prompt gallery, director's engineering playbook, Agent Skill, and open-source showcase repository tailored for **Kling 4.5 Preview** (native **3–45s single-pass generation**, up to **52,000 English / 22,000 CJK character** scripts, **44.1 kHz stereo lip-sync, singing & foley**, and **deterministic 480p → 1080p upgrades**).

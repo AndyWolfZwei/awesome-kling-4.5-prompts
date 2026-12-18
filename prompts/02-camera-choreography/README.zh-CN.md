@@ -147,8 +147,8 @@ Reference image roles:
 - **模式与规格**：`45s` · `16:9` · `#鱼眼畸变` `#挤压拉伸` `#水墨冲击帧` `#JSON提示词`
 - **原片播放**：[X 原帖视频](https://x.com/IamEmily2050/status/2132268398503772345)
 
-[![▶ 点击画面播放带原生音效高清完整原片 (C03)](../../assets/cases/previews/c03_fisheye_pool_morph.webp)](https://www.waytoagi.com/p/model-cases-vid-06/kling45-preview/3040-4c3f4972.mp4)
-> 🎬 **原片有声视频流**：[点击直接播放完整高清 MP4](https://www.waytoagi.com/p/model-cases-vid-06/kling45-preview/3040-4c3f4972.mp4)
+[![▶ 点击画面播放带原生音效高清完整原片 (C03)](../../assets/cases/previews/c03_fisheye_pool_morph.webp)](https://www.waytoagi.com/p/model-cases-vid-10/kling45-preview/2626-cb76a8bf.mp4)
+> 🎬 **原片有声视频流**：[点击直接播放完整高清 MP4](https://www.waytoagi.com/p/model-cases-vid-10/kling45-preview/2626-cb76a8bf.mp4)
 
 ### 导演拆解
 - 鱼眼在带有几何网格/边缘线（如泳池瓷砖、走廊透视线）的场景中最有效：圆弧池底天然承接广角弯曲，人物在动作中段发生夸张拉伸（Squash-and-Stretch），落定后恢复脸型。

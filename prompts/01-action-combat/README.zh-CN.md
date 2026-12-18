@@ -622,8 +622,6 @@ SOUND: settling debris and crackling fire, Raiga's tired mutter, a landing thud,
 - **模式与规格**：`Image-to-Video (单首帧)` · `45s` · `32 Cuts` · `#极限2D手绘` `#原画铅笔草稿冲击帧` `#一拍三转一拍一`
 - **原片播放**：[X 原帖视频](https://x.com/nima2qisi2/status/2133049296740307118)
 
-[![▶ 点击画面播放带原生音效高清完整原片 (A18)](../../assets/cases/previews/a18_mosquito_32cuts.webp)](https://www.waytoagi.com/p/model-cases-vid-06/kling45-preview/3106-0d786f14.mp4)
-> 🎬 **原片有声视频流**：[点击直接播放完整高清 MP4](https://www.waytoagi.com/p/model-cases-vid-06/kling45-preview/3106-0d786f14.mp4)
 
 ### 导演拆解
 - 罕见的专业作画术语百科级长提示词：显式调用全手绘背景旋转动画（`Haikei Douga`）、受光侧暖金彩色描线（`Iro-trace`）、二次元摄影柔光漫射（`Anime Satsuei para-glow`），并设计了“一拍三蓄势 → 一拍二闪避 → 一拍一绝杀”帧率变速以及“2 帧带红蓝辅助线的原画铅笔草稿 + 黑白反转 + 霓虹纯色”三合一冲击帧。
@@ -712,8 +710,6 @@ Kling 4.5 创作
 - **模式与规格**：`Image-to-Video (单首帧)` · `45s` · `16:9` · `1080p` · `#四幕忍战` `#体术无双` `#忍术对轰`
 - **原片播放**：[X 原帖视频](https://x.com/liyue_ai/status/2133215301949141249)
 
-[![▶ 点击画面播放带原生音效高清完整原片 (A19)](../../assets/cases/previews/a19_desert_ninja_war.webp)](https://www.waytoagi.com/p/model-cases-vid-01/kling45-preview/82-ad865b6f.mp4)
-> 🎬 **原片有声视频流**：[点击直接播放完整高清 MP4](https://www.waytoagi.com/p/model-cases-vid-01/kling45-preview/82-ad865b6f.mp4)
 
 ### 导演拆解
 - **规避版权名称技巧**：不出现任何已知动漫角色专有名词，纯靠 `@图片1` 锚定造型，用 `0-11s 孤身冲阵体术` → `11-23s 0.8s极速结印火海撞水墙` → `23-35s 破雾围攻` → `35-45s 幽蓝巨影压场` 四幕结构撑满 45 秒。

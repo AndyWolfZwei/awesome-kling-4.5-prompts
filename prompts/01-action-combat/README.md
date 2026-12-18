@@ -585,8 +585,6 @@ SOUND: settling debris and crackling fire, Raiga's tired mutter, a landing thud,
 - **Creator**: [@nima2qisi2](https://x.com/nima2qisi2/status/2133049296740307118) · `Single First Frame` · `45s` · `32 Cuts` · `#Haikei-Douga` `#Genga-Pencil-Impact-Frames`
 - **Why It Works**: Explicitly invokes Japanese theatrical sakuga craft tokens—rotating hand-painted backgrounds (`Haikei Douga`), warm colored light-side ink lines (`Iro-trace`), `on-threes → on-twos → on-ones` framerate modulation, and 2-frame red/blue construction-pencil `genga` flashes during impact.
 
-[![▶ Click to watch full HD video with audio (A18)](../../assets/cases/previews/a18_mosquito_32cuts.webp)](https://www.waytoagi.com/p/model-cases-vid-06/kling45-preview/3106-0d786f14.mp4)
-> 🎬 **Direct Video Stream**: [Watch Full MP4 with Audio](https://www.waytoagi.com/p/model-cases-vid-06/kling45-preview/3106-0d786f14.mp4)
 
 ```text
 Kling 4.5 创作
@@ -669,8 +667,6 @@ Kling 4.5 创作
 
 - **Creator**: [@liyue_ai](https://x.com/liyue_ai/status/2133215301949141249) · `Single First Frame` · `45s` · `1080p` · `#4-Act-Sakuga` `#Elemental-Clash`
 
-[![▶ Click to watch full HD video with audio (A19)](../../assets/cases/previews/a19_desert_ninja_war.webp)](https://www.waytoagi.com/p/model-cases-vid-01/kling45-preview/82-ad865b6f.mp4)
-> 🎬 **Direct Video Stream**: [Watch Full MP4 with Audio](https://www.waytoagi.com/p/model-cases-vid-01/kling45-preview/82-ad865b6f.mp4)
 
 ```text
 Kling 4.5 Preview目前还不支持全能参考，但是支持首帧参考。  

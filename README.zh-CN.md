@@ -17,9 +17,9 @@
 
 ### 🎬 实测动态画面速览（点击任意画面直达对应万字完整 Prompt）
 
-| [🔥 45s 32镜纯手绘《蚊子突袭》(`#A18`)](./prompts/01-action-combat/README.zh-CN.md#a18) | [⚔️ 45s 神社巫女战恶鬼 JSON (`#A05`)](./prompts/01-action-combat/README.zh-CN.md#a05) | [🌧️ 45s 东京雨夜走廊一镜到底 (`#C01`)](./prompts/02-camera-choreography/README.zh-CN.md#c01) |
+| [🔥 45s 18快切纯2D忍者武打 (`#A04`)](./prompts/01-action-combat/README.zh-CN.md#a04) | [⚔️ 45s 神社巫女战恶鬼 JSON (`#A05`)](./prompts/01-action-combat/README.zh-CN.md#a05) | [🌧️ 45s 东京雨夜走廊一镜到底 (`#C01`)](./prompts/02-camera-choreography/README.zh-CN.md#c01) |
 | :---: | :---: | :---: |
-| [![A18](./assets/cases/previews/a18_mosquito_32cuts.webp)](./prompts/01-action-combat/README.zh-CN.md#a18) | [![A05](./assets/cases/previews/a05_shrine_sakuga.webp)](./prompts/01-action-combat/README.zh-CN.md#a05) | [![C01](./assets/cases/previews/c01_tokyo_rain_onetake.webp)](./prompts/02-camera-choreography/README.zh-CN.md#c01) |
+| [![A04](./assets/cases/previews/a04_ninja_18cuts.webp)](./prompts/01-action-combat/README.zh-CN.md#a04) | [![A05](./assets/cases/previews/a05_shrine_sakuga.webp)](./prompts/01-action-combat/README.zh-CN.md#a05) | [![C01](./assets/cases/previews/c01_tokyo_rain_onetake.webp)](./prompts/02-camera-choreography/README.zh-CN.md#c01) |
 | [**🤖 45s 科幻装甲动态穿戴猎兽 (`#A20`)**](./prompts/01-action-combat/README.zh-CN.md#a20) | [**🎭 45s 韩剧情侣争吵一镜到底 (`#D08`)**](./prompts/04-acting-dialogue-music/README.zh-CN.md#d08) | [**🎞️ 164s 1080p《全球死考》连续漫剧 (`Community`)**](./community/global-exam-ch521-522-164s/README.zh-CN.md) |
 | [![A20](./assets/cases/previews/a20_scifi_exo_armor.webp)](./prompts/01-action-combat/README.zh-CN.md#a20) | [![D08](./assets/cases/previews/d08_seoul_couple_drama.webp)](./prompts/04-acting-dialogue-music/README.zh-CN.md#d08) | [![Ch521](./assets/community/ch521-522/preview_01_onetake_counterattack.webp)](./community/global-exam-ch521-522-164s/README.zh-CN.md) |
 
@@ -53,7 +53,7 @@
 | **双人冷兵器近战交锋（刀剑 / 枪矛）** | **4-Beat 物理解剖节拍**（蓄力→突进碰撞→变招闪避→滑步收势）+ 左右屏幕锚定 | [通用 4-Beat 动漫打戏公式](./prompts/01-action-combat/README.zh-CN.md#tpl-4beat) · [暴雨古石桥武侠决战 (`@zhouluobo`)](./prompts/01-action-combat/README.zh-CN.md#a03) · [街头少女 30s 演武 (`@aiIgnatius`)](./prompts/01-action-combat/README.zh-CN.md#a07) |
 | **多人同场混战（不丢人、不串脸）** | **单首帧全员提前入画**，首帧明确每个人站位，写明秒级谁击中谁触发冲击帧 | [客栈六人武侠大乱斗 45s (`AI追光`)](./prompts/01-action-combat/README.zh-CN.md#a01) |
 | **日式 2D 作画（Sakuga）冲击帧与拖影** | 显式写出 `impact frames`（黑白反色 0.25s 交点不动）与 `motion smears` | [暗室盥洗间肉搏 (`@axultan`)](./prompts/01-action-combat/README.zh-CN.md#a06) · [神社巫女战恶鬼 JSON (`@IamEmily2050`)](./prompts/01-action-combat/README.zh-CN.md#a05) · [高空双人 X 交叉冲击帧 (`community/`)](./community/codex-action-experiments/01-zhangge-aerial-combat-30s/战歌起-6s试跑与30s分镜及MJ首尾帧.txt) |
-| **高频快切武打 / 32 分镜极限手绘作画** | 单条 45s 内按 `1.5–2s` 切分多机位 + 原画铅笔草稿冲击帧 | [《蚊子终极突袭战》45s 32 分镜 (`@nima2qisi2`)](./prompts/01-action-combat/README.zh-CN.md#a18) · [荒漠四幕忍战 (`@liyue_ai`)](./prompts/01-action-combat/README.zh-CN.md#a19) · [忍者 18 快切 (`@towya_aillust`)](./prompts/01-action-combat/README.zh-CN.md#a04) |
+| **高频快切武打 / 32 分镜极限手绘作画** | 单条 45s 内按 `1.5–2s` 切分多机位 + 原画铅笔草稿冲击帧 | [《蚊子终极突袭战》45s 32 分镜 (`@nima2qisi2`)](./prompts/01-action-combat/README.zh-CN.md#a04) · [荒漠四幕忍战 (`@liyue_ai`)](./prompts/01-action-combat/README.zh-CN.md#a19) · [忍者 18 快切 (`@towya_aillust`)](./prompts/01-action-combat/README.zh-CN.md#a04) |
 | **科幻动力机甲 / 重型机械猎兽大战** | 双图锁角色与胸甲徽章 + 液压蒸汽与沉重踏地物理声效 | [废墟城市装甲猎兽 45s (`@Goodmanprotocol`)](./prompts/01-action-combat/README.zh-CN.md#a20) · [暴雨废车场重型机甲](./prompts/01-action-combat/README.zh-CN.md#a22) |
 | **拔枪对峙升级超能爆破 / 破楼坠城** | 首尾双帧锁起点与弹坑终点；对比剧场版快节奏 vs `PACING: unhurried` 番剧节奏 | [锈火镇废土对决 45s](./prompts/01-action-combat/README.zh-CN.md#a02) · [漫画转打戏 9 组双节拍对照 (`The Workflow Lab`)](./prompts/01-action-combat/README.zh-CN.md#a09-a17) · [天台文戏转超能战 (`@jerrod_lew`)](./prompts/01-action-combat/README.zh-CN.md#a08) |
 

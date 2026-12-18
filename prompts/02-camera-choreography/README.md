@@ -135,8 +135,8 @@ Reference image roles:
 
 - **Creator**: [@IamEmily2050](https://x.com/IamEmily2050/status/2132268398503772345) · `45s` · `16:9` · `#Fisheye` `#Squash-and-Stretch` `#Sumi-e-Impact` · [Watch on X](https://x.com/IamEmily2050/status/2132268398503772345)
 
-[![▶ Click to watch full HD video with audio (C03)](../../assets/cases/previews/c03_fisheye_pool_morph.webp)](https://www.waytoagi.com/p/model-cases-vid-06/kling45-preview/3040-4c3f4972.mp4)
-> 🎬 **Direct Video Stream**: [Watch Full MP4 with Audio](https://www.waytoagi.com/p/model-cases-vid-06/kling45-preview/3040-4c3f4972.mp4)
+[![▶ Click to watch full HD video with audio (C03)](../../assets/cases/previews/c03_fisheye_pool_morph.webp)](https://www.waytoagi.com/p/model-cases-vid-10/kling45-preview/2626-cb76a8bf.mp4)
+> 🎬 **Direct Video Stream**: [Watch Full MP4 with Audio](https://www.waytoagi.com/p/model-cases-vid-10/kling45-preview/2626-cb76a8bf.mp4)
 
 ```json
 {

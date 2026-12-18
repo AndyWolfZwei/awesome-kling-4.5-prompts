@@ -20,6 +20,11 @@
 8. [A07 · 珠宝铜盔少女街头舞剑：30 秒冷兵器招式连贯演武（@aiIgnatius · 30s）](#a07)
 9. [A08 · 城市天台文戏转高能超能力对战（@jerrod_lew · 33s）](#a08)
 10. [A09–A17 · 漫画分格转 2D 剧场版打戏：4 对首尾帧 × 双节拍对照实验 + 单首帧追击（The Workflow Lab · 9 条）](#a09-a17)
+11. [A18 · 《蚊子终极突袭战》：45 秒 32 分镜日本剧场版纯 2D 手绘微观史诗打戏（@nima2qisi2 · 5,907 字完整稿）](#a18)
+12. [A19 · 荒漠大峡谷四幕 2D 热血忍战：单首帧一敌数十与百米火海对撞水墙（@liyue_ai · 45s）](#a19)
+13. [A20 · 好莱坞废墟城市科幻动力装甲猎兽大战（@Goodmanprotocol · 45s 双图参考）](#a20)
+14. [A21 · 单首帧“2 秒 1 行”高密度动漫战：巨型乌贼喷墨转纯黑反白轮廓（@akiyoshisan · 45s）](#a21)
+15. [A22 · 暴雨废车场重型工业机甲压迫推进 & 京都青瓦剑客零 3D 漂移模板（Runware / APIModels）](#a22)
 
 ---
 
@@ -279,7 +284,136 @@ Heroine: adult female kunoichi, tied black hair with loose strands, sharp amber 
     },
     "kurogane": {
       "role": "Antagonist (original Japanese character)",
-      "appearance": "Towering, gaunt Japanese armored demon-general in charred black lacquered o-yoro
+      "appearance": "Towering, gaunt Japanese armored demon-general in charred black lacquered o-yoroi armor and a frayed dark-crimson jinbaori, face hidden behind a cracked black-iron Noh-inspired demon mask with a single dim vertical violet eye-slit",
+      "stance_and_weapon": "Grounded on the stone courtyard, wielding a massive curved black-steel nodachi trailing dark violet smoke and faint embers"
+    }
+  },
+  "world": {
+    "location": "Vast ruined mountain-top Japanese shrine courtyard at night during a dry gale, featuring weathered cedar pillars, a fractured vermilion torii gate, cracked wet flagstones covered in grey ash and fallen leaves, surrounded by dark cedar silhouettes under a deep indigo night sky",
+    "lighting_arc": "Starts dim and cold under slate-blue moonlight with faint violet embers along Kurogane's nodachi; when Hotaru transforms, warm pale-gold light from her wind-sparks illuminates the vermilion torii gate and swirling ash from below, creating strong warm-against-cold contrast while keeping the night sky unchanged"
+  },
+  "shots": [
+    {
+      "time": "0-5s",
+      "scale": "Vast wide shot",
+      "framing_and_motion": "Viewed from beneath the fractured vermilion torii gate; slow, steady push-in",
+      "action": "The ruined shrine courtyard lies in cold blue moonlight and drifting ash. Hotaru kneels small on the cracked flagstones on the left, clutching her snapped wooden shaft. Across the open courtyard, the tall armored Kurogane walks slowly toward her, dragging his smoking black nodachi across the stone and scraping a thin trail of violet sparks."
+    },
+    {
+      "time": "5-10s",
+      "scale": "Extreme close-up",
+      "framing_and_motion": "On Hotaru's face, very shallow depth of field, almost no camera movement",
+      "action": "Wind whips strands of jet-black hair across her bruised cheek and dark-amber eyes. She looks up steadily, catches her breath, and speaks with quiet resolve in Japanese: 「……もう、誰にも奪わせない。」 A pale-gold spark reflects in her eyes."
+    },
+    {
+      "time": "10-15s",
+      "scale": "Low-angle medium shot",
+      "framing_and_motion": "From behind Hotaru's waraji boots, tilting steadily upward to frame her rising figure",
+      "action": "She plants both feet firmly into the ash and stands upright. Grey ash and torn white paper talismans pull violently inward around her; a tight pillar of white wind and pale-gold lightning climbs her silhouette as solid white-lacquered and gold samurai armor plates lock cleanly over her shoulders and chest."
+    },
+    {
+      "time": "15-20s",
+      "scale": "Frontal medium-wide shot",
+      "framing_and_motion": "Slow, steady push-in",
+      "action": "The white wind pillar bursts outward in a clean horizontal ring, sweeping ash and leaves across the courtyard. Hotaru stands fully transformed in white-and-gold lacquer armor, her long crimson-and-white sash snapping violently in the gale, holding her slender forged-steel naginata coiled with white wind and pale-gold sparks as she lowers the blade toward Kurogane."
+    },
+    {
+      "time": "20-25s",
+      "scale": "Wide low-angle lateral tracking shot",
+      "framing_and_motion": "Fast lateral tracking along the courtyard floor",
+      "action": "Hotaru kicks off the wet stone and sprints low and fast across the courtyard, leaving a trail of kicked-up ash and gold sparks. Kurogane brings his massive black nodachi down in a heavy vertical cleave; Hotaru intercepts the blade head-on with her naginata, locking steel against steel in a sharp burst of gold and violet sparks."
+    },
+    {
+      "time": "25-30s",
+      "scale": "Tight over-the-shoulder close-up",
+      "framing_and_motion": "Intense gold-and-violet cross-lighting, steady tight push-in toward Hotaru's amber eyes",
+      "action": "The locked blades tremble inches from their faces while wind-blown sparks streak across the soft-focus foreground. Hotaru grits her teeth, shifts her back foot, and shouts one fierce Japanese battle cry: 「断ち切れ！！」"
+    },
+    {
+      "time": "30-36s",
+      "scale": "High-angle rising crane shot",
+      "framing_and_motion": "Rising above the shattered torii gate in slow motion",
+      "action": "Hotaru drives forward in one unbroken physical lunge, her naginata wrapped in a sculptural spiral of white wind and pale-gold sparks. Her thrust physically shatters Kurogane's black nodachi into flying steel shards and carries her body cleanly past his shoulder across the courtyard, carving a glowing wake through the swirling ash."
+    },
+    {
+      "time": "36-41s",
+      "scale": "Wide low-angle shot",
+      "framing_and_motion": "Normal speed, slow dolly backward across the ruined flagstones",
+      "action": "Hotaru skids to a controlled stop on one knee in the foreground, naginata angled down, crimson-and-white sash settling. In the soft-focus background, Kurogane's cracked black armor breaks apart quietly into rising grey ash and fading violet embers drifting toward the night sky."
+    },
+    {
+      "time": "41-45s",
+      "scale": "Locked-off intimate close-up",
+      "framing_and_motion": "Completely static camera on Hotaru's face until the final frame",
+      "action": "The gale dies to a gentle mountain breeze and the pale-gold sparks fade back to quiet blue moonlight. Ash drifts slowly down through the air; she exhales a quiet breath, eyes tired and calm."
+    }
+  ],
+  "camera": {
+    "movement_style": "Deliberate, weighty theatrical camera work: slow push-ins, one low tracking sprint, one rising crane shot, and a locked final shot",
+    "scale_rhythm": "Every cut alternates scale between vast wide, human medium, and extreme close-up",
+    "slow_motion_window": "30-36s only; natural motion speed everywhere else",
+    "forbidden_moves": [
+      "No erratic handheld shake",
+      "No 360-degree orbits",
+      "No crash zooms"
+    ]
+  },
+  "audio": {
+    "voice_language": "Native Japanese seiyuu voice acting",
+    "timeline": [
+      {
+        "time": "0-10s",
+        "music_and_sfx": "Howling mountain wind through cedar trees, distant low temple bell, heavy iron blade scraping flagstones, quiet breathing",
+        "dialogue": [
+          {
+            "at": "2s",
+            "speaker": "Kurogane (deep, raspy male Japanese voice)",
+            "line": "「その程度で、何を守れる。」"
+          },
+          {
+            "at": "6s",
+            "speaker": "Hotaru (trembling yet resolute young female Japanese voice)",
+            "line": "「……もう、誰にも奪わせない。」"
+          }
+        ]
+      },
+      {
+        "time": "10-15s",
+        "music_and_sfx": "Deep taiko drum pulse and sharp shakuhachi flute enter as the wind vortex builds"
+      },
+      {
+        "time": "15-20s",
+        "music_and_sfx": "Fast Tsugaru shamisen riff, full Japanese orchestral strings, and crisp rock percussion swell cleanly on the armor reveal"
+      },
+      {
+        "time": "20-30s",
+        "music_and_sfx": "Driving shamisen-and-orchestra Japanese anime battle score with ringing steel clangs and rushing wind",
+        "dialogue": [
+          {
+            "at": "27s",
+            "speaker": "Hotaru (raw, fierce Japanese battle cry)",
+            "line": "「断ち切れ！！」"
+          }
+        ]
+      },
+      {
+        "time": "30-36s",
+        "music_and_sfx": "Brief 0.3-second complete silence right on impact at 30s, followed by shattering black steel and a soaring full-orchestra and taiko climax"
+      },
+      {
+        "time": "36-45s",
+        "music_and_sfx": "Drums and shamisen cut out completely, leaving a single melancholic koto pluck, faint wind chimes, dying mountain wind, and quiet breathing"
+      }
+    ]
+  },
+  "constraints": [
+    "Both characters, their armor, and their weapons are completely original and must not resemble any existing anime, film, or game character.",
+    "Keep Hotaru's chin-length jet-black hair, matte white-and-gold lacquer samurai armor, crimson-and-white sash, and slender steel naginata consistent in every shot after 15s.",
+    "Both fighters remain grounded on the stone courtyard; the climax at 30-36s is a physical naginata lunge, not a stationary energy beam.",
+    "No readable text, subtitles, logos, or watermarks anywhere.",
+    "No morphing faces, no extra fingers, no warped hands, no duplicated figures."
+  ]
+}
 ```
 
 ---
@@ -293,11 +427,17 @@ Heroine: adult female kunoichi, tied black hair with loose strands, sharp amber 
 
 ### 原帖公开提示词摘录
 ```text
-2D Japanese TV anime sakuga hand-to-hand fight scene in 16:9 with clean thin black outlines, flat cel shading, fluid motion smears, and crisp impact frames. Opens on a slightly elevated wide standoff (
-@Image1
-) inside a pitch-dark wet washroom divided by black vertical stall…
-— Axultan (@axultan)
-December 14, 2026
+2D Japanese TV anime sakuga hand-to-hand fight scene in 16:9 with clean thin black outlines, flat cel shading, fluid motion smears, and crisp impact frames. Opens on a slightly elevated wide standoff (@Image1) inside a pitch-dark wet washroom divided by black vertical stall partitions under diagonal falling water spray, framed by a blurred foreground ledge and metal rail, lit by cold cyan-blue glow on the left and warm red-orange glow on the right. On the left stands a tall lean man with slicked-back dark blue-black hair, frameless rectangular glasses, an unbuttoned white dress shirt, a loosened dark navy tie, charcoal trousers, and black dress shoes, calm and deadpan with one hand in his trouser pocket. On the right crouches a muscular spiky ash-blonde man in a white tank top, blue jeans, and black boots with raised fists and a feral grin.
+
+The ash-blonde brawler sprints across the flooded floor kicking up sheets of water as the camera whips down into a tight chest-height profile tracking shot. High-speed bare-knuckle taijutsu exchange: the brawler throws rapid straight punches and a spinning backhand while the deadpan office man keeps one hand in his pocket, deflecting the jab outward with his forearm, ducking under the cross while parrying the wrist upward, and pinning the backhand down with a sharp elbow block. As the brawler drives a double-palm lunge, the office man pulls his second hand free into a crisp X-wrist block pushing both arms down, checks a rising knee with his thigh, and snaps a straight punch squarely into the brawler's jaw.
+
+Tight front-quarter close-up: the punch whips the brawler's head sideways in an arc of water droplets; he turns back with a wider manic grin and charges forward with heavy full-body weight. Ultra-wide close-up camera with exaggerated fist foreshortening and handheld impact shake: the brawler hammers concussive hooks into the office man's double-forearm guard, blasting circular rings of water mist off his sleeves and skidding him backward into a black stall partition. The brawler grabs his shirt collar; the office man breaks the grip with a sharp chin uppercut and ducks aside as the brawler's haymaker shatters the black partition door into flying splinters.
+
+Dynamic low-angle tracking camera rolls into an inverted barrel-roll flip and snaps upright as the office man plants a dress shoe onto the tiled side wall and runs horizontally along the vertical wall above the floor, smoothly evading the brawler's chasing punches that smash a row of ceramic sinks and wall mirrors into porcelain shards and bursting water jets. The grinning brawler kicks off a metal handrail onto the tops of the black stall partitions, rips a partition panel loose, and hurls it forward. The office man vaults over the spinning panel mid-air and rebounds off a central pillar behind the brawler while the camera executes a fast 360-degree corkscrew orbit straight through the shattered stall gap.
+
+Landing on a deep pivot foot on the wet tiles, the office man whips a heavy high roundhouse kick as the camera tilts into a steep Dutch angle following the arc of his leg. Wide side-profile impact shot: the kick slams into the brawler's neck and catapults him sideways crashing straight through two black stall partitions into the far tiled wall in a massive explosion of water spray and debris, where he slides down grinning wildly while the office man stands composed and adjusts his glasses with two fingers.
+
+Purely diegetic anime combat soundscape: continuous overhead water spray hiss, rapid splashes on wet tiles, sharp forearm parry cracks, heavy concussive body blows, shattering porcelain and glass, splintering stall panels, and a deep echoing wall crash.
 ```
 
 ---
@@ -311,7 +451,9 @@ December 14, 2026
 
 ### 完整可复制 Prompt
 ```text
-Cinematic 30-second sequence of a woman practising her sword skills in the middle of an empty suburban street intersection at dusk. She has freckled sun-kissed skin, pale blue-green eyes, full lips and voluminous wavy blonde hair inside an ornate copper astronaut-style bubble helmet with a clear glass visor. The helmet is studded with rivets and crowned with a jewelled ornament of turquoise, coral-red gems, pearls and tiny gold trinkets, with matching jewelled hair clips inside. She wears a burnt-orange silk spacesuit with a high collar, heavily embellished with turquoise, coral, pearl and gold beadwork in ornate baroque patterns. She wields a long steel sword with a dark blade engraved in ornate black-and-gold filigree and a carved bronze crossguard. Behind her is a vintage mint-green 1950s car with glowing round headlights, under hanging traffic lights, telephone poles and power lines, with retro storefronts, glowing street lamps and soft neon signs against a dusky blue-grey sky. 0:00–0:03: a close-up through the visor as her calm blue-green eyes focus, her breath faintly fogging the glass, the sword held upright beside her face. 0:03–0:06: a low-angle wide shot as she steps forward into the intersection and swings the sword in a smooth figure-eight, the blade catching the warm street lights. 0:06–0:09: a side tracking shot following a fluid s
+Kling 4.5 Preview Prompt Share:
+
+Cinematic 30-second sequence of a woman practising her sword skills in the middle of an empty suburban street intersection at dusk. She has freckled sun-kissed skin, pale blue-green eyes, full lips and voluminous wavy blonde hair inside an ornate copper astronaut-style bubble helmet with a clear glass visor. The helmet is studded with rivets and crowned with a jewelled ornament of turquoise, coral-red gems, pearls and tiny gold trinkets, with matching jewelled hair clips inside. She wears a burnt-orange silk spacesuit with a high collar, heavily embellished with turquoise, coral, pearl and gold beadwork in ornate baroque patterns. She wields a long steel sword with a dark blade engraved in ornate black-and-gold filigree and a carved bronze crossguard. Behind her is a vintage mint-green 1950s car with glowing round headlights, under hanging traffic lights, telephone poles and power lines, with retro storefronts, glowing street lamps and soft neon signs against a dusky blue-grey sky. 0:00–0:03: a close-up through the visor as her calm blue-green eyes focus, her breath faintly fogging the glass, the sword held upright beside her face. 0:03–0:06: a low-angle wide shot as she steps forward into the intersection and swings the sword in a smooth figure-eight, the blade catching the warm street lights. 0:06–0:09: a side tracking shot following a fluid sequence of slashes and spins, the jewelled embroidery shimmering with every movement. 0:09–0:12: a slow-motion macro shot of the engraved blade slicing through the air, light glinting along the filigree, dust particles swirling. 0:12–0:15: an over-the-shoulder shot from behind her helmet as she lunges toward the camera, the vintage car's headlights blazing in the background. 0:15–0:18: a close-up on her gloved hand twisting the bronze grip, then a whip-pan to her feet pivoting on the asphalt. 0:18–0:22: a fast orbit around her as she performs a spinning strike, the blade sweeping in a wide arc while the street lights and traffic signals blur around her. 0:22–0:25: an overhead drone shot looking straight down at the intersection as she moves through a precise series of footwork drills on the painted road lines. 0:25–0:28: a low ground-level shot as she finishes with a powerful downward strike, the blade stopping inches above the asphalt, and holds the pose. 0:28–0:30: a slow push-in on her face through the visor as she raises the sword upright again, the traffic light changing to green behind her, and she gives a confident stare into the lens. Photorealistic editorial fashion-film look, 35mm film grain, 8K detail, 24fps, anamorphic lens, shallow depth of field, slow motion on key strikes, a dusky teal-and-copper colour grade with warm orange street-light glow, cool and stylish yet powerful. Audio: the sharp whoosh of the blade, metallic rings, footsteps on asphalt, a faint helmet breathing echo, a distant traffic hum and buzzing street lamps, and a moody, driving synth-and-percussion score. Avoid changes to her face or identity, distorted hands or extra fingers, a warped sword or helmet, morphing jewellery, flicker, on-screen text, watermarks and jittery camera.
 ```
 
 ---
@@ -462,4 +604,235 @@ Start exactly on the first frame. ONE continuous take in ONE location: the same 
 [8.2-9.0s] pure black void, a few faint glowing glass frames drifting.
 SOUND: settling debris and crackling fire, Raiga's tired mutter, a landing thud, the hero's Japanese lines, a crystal chime on the hand sign, a deep boom and a rushing ink whoosh, then near silence. Native sound only. No music. No text, no subtitles, no logos, no watermark.
 ```
+---
 
+<a id="a18"></a>
+## A18 · 《蚊子终极突袭战》：45 秒 32 分镜日本剧场版纯 2D 手绘微观史诗打戏
+
+- **原作者 / 来源**：[@nima2qisi2](https://x.com/nima2qisi2/status/2133049296740307118)
+- **模式与规格**：`Image-to-Video (单首帧)` · `45s` · `32 Cuts` · `#极限2D手绘` `#原画铅笔草稿冲击帧` `#一拍三转一拍一`
+- **原片播放**：[X 原帖视频](https://x.com/nima2qisi2/status/2133049296740307118)
+
+### 导演拆解
+- 罕见的专业作画术语百科级长提示词：显式调用全手绘背景旋转动画（`Haikei Douga`）、受光侧暖金彩色描线（`Iro-trace`）、二次元摄影柔光漫射（`Anime Satsuei para-glow`），并设计了“一拍三蓄势 → 一拍二闪避 → 一拍一绝杀”帧率变速以及“2 帧带红蓝辅助线的原画铅笔草稿 + 黑白反转 + 霓虹纯色”三合一冲击帧。
+
+### 完整可复制 Prompt（5,907 字未删改原稿）
+```text
+Kling 4.5 创作
+严格以提供的图片作为视频第一帧以及唯一角色造型、美术画风、光影色彩、线条质感与场景参考。创作一段45秒、32个分镜的高预算日本剧场版纯2D手绘动漫微观史诗喜剧动画短片——《蚊子终极突袭战》。
+
+【全局画风与动漫作画总律】
+
+100%继承首帧原有的角色设计与手绘动漫质感。画面中的微小蚊子主角与夏夜房间内熟睡/暴躁的年轻主人翁为全片唯一核心角色，严格保持首帧蚊子的纤细肢体、半透明振翅、锐利口器与极富戏谑张力的卡通化微表情，以及主人翁的发型、居家白T恤、五官与庞大巨人般的体型压迫感，所有角度均以首帧为造型依据。
+
+高预算日本剧场版纯2D逐帧手绘极限作画，全手绘背景旋转动画（Haikei Douga）、高弹性手绘赛璐璐动画、极具生命力的原画笔触与自然线条抖动。全程锁定首帧的夏日暮色橘金逆光、透白纱帘、深木色日式卧室地板、复古天蓝电风扇、幽蓝电蚊拍电弧与沉重暗蓝阴影的色彩关系。
+
+精准继承首帧细腻而富有变化的轮廓墨线、二阶刀切硬边赛璐璐着色、受光侧暖金彩色描线（Iro-trace）、手绘干笔飞白速度笔触、水粉厚绘黄昏窗景、逆光毛发与翅翼边缘溢光、二次元摄影柔光漫射（Anime Satsuei para-glow）、高亮四角十字星芒、画面边缘棱镜色散与局部微光折射。
+
+帧率采用极致反差调度：起手蓄势使用一拍三硬朗抽帧卡点，正常高速闪避使用一拍二，出招与绝杀瞬间全量切入一拍一24fps满帧作画！精准融入橡皮筋极限挤压拉伸、12mm鱼眼贴脸夸张颜艺、鬼影涂抹帧、无影平涂流体闪避、极端近大远小微缩透视、手绘放射集中线、硬折角锯齿电弧、手绘团块气流与喷雾、0.3秒静默负片蓄力帧与原画铅笔草稿、黑白反转、霓虹纯色三合一冲击帧。
+
+蚊子的突袭力量以猩红与银白交织的极速锐利折线轨迹、高频白色音波环、口器十字星芒表现；主人翁与房间险境的力量以遮天蔽日的巨掌风压白环、电风扇青白色狂风风刃、电蚊拍暴烈紫蓝色锯齿雷电与苍白厚重杀虫剂气浪表现。所有动作具有清晰的起势、逼近、形变、回弹与环境破坏反馈。
+
+【第一幕 00s–09s｜首帧微距突袭 · 巨掌与被浪（7镜）】
+
+* 镜头01（00.0–01.2s｜12mm超广角擦帘倾斜全景）：完全承接首帧画面，首帧即动！画面前景微小蚊子从飘动的白色纱帘边缘猛然振翅起飞，如战斗机般朝远处床上熟睡主人翁裸露的脸颊俯冲。空气中无数金色浮尘被翅风撕开，床铺与人体在微缩视角下宛如绵延山脉，镜头沿首帧对角线贴背狂飙推进，双方距离瞬间缩短！
+* 镜头02（01.2–2.5s｜高速旋身闪掌特写·3帧顿帧）：蚊子口器闪过一道银白星芒即将扎下，熟睡的主人翁巨掌突然条件反射般轰然拍向枕面！蚊子在触掌前毫秒间极限扭身，在极度夸张的扇形涂抹帧中划出弧线贴掌擦过，巨掌砸中枕头冻结3帧，接着爆闪2帧带红蓝辅助线的原画铅笔草稿，环形白色气浪将枕边几根白羽毛与尘埃轰然吹飞！
+* 镜头03（02.5–03.5s｜12mm曲面鱼眼贴脸颜艺大反转）：镜头突然贴近蚊子脸部，它的两根细触角被扑面掌风吹向后方，原本惊恐瞪圆的复眼瞬间一拧，露出极其嚣张欠揍的顽皮冷笑，细长口器闪过一道猩红十字星芒，六条细腿猛然收紧，双翅爆出耀眼银白高频残影！
+* 镜头04（03.5–04.2s｜主人翁睁眼微表演极特写）：阴影笼罩的床铺上，主人翁紧闭的眼皮突然剧烈一抽，猛然睁开一只布满起床气的黑亮眼睛，瞳孔瞬间缩成针尖大小并死死锁定半空，额角隐约透出压迫感十足的暗红阴影。
+* 镜头05（04.2–05.5s｜掀被海啸与弹射全景硬切）：主人翁怒气冲冲一把掀飞夏凉被，整张白色棉被在蚊子眼中化作遮天蔽日的恐怖布料海啸横扫而来！蚊子在半空极限缩身蓄势，一拍三短暂停顿，下一帧直接抽掉过渡弹射拉成一道猩红银白流光贴着被浪边缘极限穿出，身后炸开两圈手绘白色音爆小环。
+* 镜头06（05.5–07.5s｜巨掌多重残影连拍近景）：主人翁坐起身挥舞双臂发动狂风骤雨般的胡乱连拍，同一画面同时画出八道半透明巨掌扇形速度重影，每次挥动都伴随空气扭曲与尖锐白色风切线。蚊子化作数道猩红色Z字折线光轨在密集掌影间连续闪现，最后一次仰身滑翔时腹部距离对方掌心仅剩一粒灰尘的距离！
+* 镜头07（07.5–09.0s｜卷书横扫与前景擦镜暗切）：主人翁顺手抄起床头一卷厚漫画杂志，腰部极限扭转后如挥巨棒般猛然横扫！蚊子细足轻点呼啸而来的书脊借力高跃，杂志因巨大离心力产生满弓般的夸张弹性弯曲，大面积深色书页贴着镜头高速扫过全屏，完成实体黑影擦镜转场！
+
+【第二幕 09s–19s｜电扇飓风与杀虫剂毒雾追逐战（7镜）】
+
+* 镜头08（09.0–10.5s｜全手绘背景旋转高速追逐长镜）：画面从杂志后方冲出，蚊子化作一道迅捷银红流光钻入杂物堆积的书桌峡谷（高耸的书堆、水杯、台灯柱阵）。镜头贴着书脊高速穿行，整座卧室墙壁、书架与橘金黄昏窗框随全手绘背景旋转动画360度狂野倾斜翻转，夕阳穿过窗格产生高速跳动的明暗色块。
+* 镜头09（10.5–12.0s｜贴风刃第一人称追击硬切）：角落里那台复古天蓝色落地电风扇恰好摇头对准书桌，高速旋转的扇叶瞬间卷出一连串肉眼可见的青白色几何弧形风刃！镜头紧贴其中一道高速旋转的青白风涡正后方，顶着满屏放射速度线穿过水杯与笔筒缝隙，迎面绞杀向逃窜的蚊子。
+* 镜头10（12.0–13.5s｜无影平涂流体闪避中全景）：瞬间切入极具弹性的无影平涂流体作画，蚊子暂时简化全部阴影层次，化作一团深黑带红边的流体橡皮筋微影，在漫天被吹飞的草稿纸与铅笔阵之间连续高速折返弹射，身体被拉成细长的弧线涂抹色块，身后散落纸张被电扇狂风卷成巨大的白色旋涡。
+* 镜头11（13.5–14.5s｜音波穿纸拦截特写）：一张被风吹来的白纸如高墙般迎面拍向蚊子，蚊子在半空倒悬翻身，双翅高频狂振爆出一圈璀璨银白几何音波环，顺着纸页折缝极限切过，纸角在逆光中如雪白花瓣般向两侧翻飞绽开。
+* 镜头12（14.5–16.0s｜电扇强风皮肉涟漪爆笑特写）：一道擦边而过的强风猛然灌在蚊子正脸，夸张风压让它小小的脸颊、口器与触角像水波一样向后产生剧烈涟漪震颤（Cheek Distortion），六条细长腿被风吹得齐刷刷朝正后方拉成笔直的丝带！它愣住半拍，随即恼怒地疯狂振翅甩头，瞬间稳住飞行姿态。
+* 镜头13（16.0–17.5s｜杀虫剂毒雾压境远景）：主人翁面色阴沉地举起一瓶金属杀虫喷雾罐，拇指狠狠按下喷头——一团融合刺眼纯白与荧光毒绿色的巨大手绘赛璐璐团块气浪如巨龙喷息般轰然涌出，沿途桌面文具被气浪掀翻，毒雾以摧枯拉朽之势吞没半个书桌！
+* 镜头14（17.5–19.0s｜离地10cm擦地板仰拍硬切）：镜头贴着深色木地板以60度极低仰角望向高处床沿，蚊子在毒雾追至身后的千钧一发俯身压低，周身炸出裹挟全身的耀眼银红高速流光，蹬离地板的瞬间浮尘向后呈扇形爆开。在漫天飘浮的橘金色逆光尘埃散景中，蚊子化作一颗贴地狂飙的猩红彗星正面冲向主人翁！
+
+【第三幕 19s–29s｜电蚊拍雷霆电网 · 0.2倍慢放与黑白冲击帧（7镜）】
+
+* 镜头15（19.0–20.5s｜电蚊拍与蚊子对冲大全景）：主人翁顺手从床头抄起一把亮起刺眼红灯的深蓝色电蚊拍，金属电网瞬间爆出滋滋作响的紫蓝色锯齿电弧！高举的雷霆电网与高速俯冲的猩红蚊子流光在房间中央狂飙对冲，气浪在地面卷起翻飞的书页与飘扬的白纱帘！镜头向后疯狂拉远，前景飘浮的纸角以极端放大透视连续擦过画面。
+* 镜头16（20.5–22.0s｜连续变速微距特写）：闪烁紫蓝电弧的巨大金属网格距离蚊子触角仅剩5厘米时，同镜时间骤降至0.2倍极微慢放。主人翁额角甩出的晶莹汗珠与跳动的冰蓝电火花悬停半空如珍珠般高频微颤，每一颗汗珠中都倒映着蚊子惊魂未定的微距身影与步步逼近的铁网，接触边缘亮起八角十字纯白星芒，0.6秒后瞬间恢复全速！
+* 镜头17（22.0–23.0s｜3帧黑白与霓虹冲击帧硬切）：蚊子毫秒极限下潜躲过致命一击，电蚊拍狠狠砸在床头木柜边缘！画面连续爆闪三帧纯黑白粗墨正反剪影与电光紫、猩红霓虹纯色反转冲击画，伴随画面边缘彩色通道分离。猛烈撞击爆出一大团紫蓝电火花，强劲冲击波瞬间把整扇窗边的白纱帘冲得高高扬起！
+* 镜头18（23.0–24.5s｜巨型枕头投掷中景）：被彻底惹毛的主人翁丢开冒烟的电蚊拍，双手死死抓起床上一只硕大的纯白羽绒枕头，腰马合一原地旋转一圈，将枕头如巨型陨石般向半空全力抛出。
+* 镜头19（24.5–26.0s｜踩羽绒折角凌空跳跟拍）：枕头擦过吊灯炸开漫天飘浮的洁白羽毛与纸片，蚊子竟将漫天悬浮的巨大羽毛当作空中踏板连续高速蹬踏借力！每一次凌空折向都摆出极具几何折角张力的定格剪影，双翅与长腿随次级惯性拉出凛冽金红轮廓边，每蹬过一根羽毛，羽毛便向反方向高速旋转弹飞。
+* 镜头20（26.0–27.5s｜360度光轴滚转俯视追击）：镜头绕画面中心光轴做360度流畅滚转，天花板、木地板与夕阳窗户逐帧翻转，倒悬正上方的蚊子双翅红光暴走宛如俯冲轰炸机，口器笔直瞄准下方站在榻榻米上严阵以待的主人翁额头。人蚊目光在高速转动画面中始终精准锁定。
+* 镜头21（27.5–29.0s｜全局压暗曝光蓄力全景）：大战来到最终临界点，橘金夕阳与暖色卧室的曝光骤然压暗两档，化为深沉靛蓝色负空间，唯一刺亮全屏的只剩天花板下蚊子燃烧般的猩红银白冲刺核心，以及下方主人翁骤然睁圆的双眼与缓缓抬起的双掌光辉，满屋飘散的尘埃与羽毛齐齐向天空反重力升起！
+
+【第四幕 29s–39s｜终极绝杀对撞 · 负片静默与神级一掌（7镜）】
+
+* 镜头22（29.0–30.5s｜主人翁双掌蓄能近景）：主人翁双脚微沉踩稳木地板，刘海被无形气场向后吹起，双臂向身体左右两侧大幅张开，双掌掌心肉眼可见地汇聚起两圈凝练的炽白与暖金色空气压缩环。冷峻专注的瞳孔中清晰映出急速放大俯冲而来的蚊子身影，脚边散落的纸张一张接一张向上漂浮。
+* 镜头23（30.5–32.0s｜蚊子超音速俯冲特写）：高空之中蚊子振翅频率突破极限，十余道尖锐的白色超音速圆锥气环在它身周疯狂套叠旋转，形成一道微型雷霆风柱。它突然向着下方主人翁额头垂直俯冲，身后拖拽一道贯穿昏暗卧室的巨大猩红银白光柱！
+* 镜头24（32.0–33.5s｜卧室对称极广角终极合掌）：苍穹贯下的细长猩红冲刺光柱一头扎进画面正中，主人翁左右两只裹挟着炽白气浪的庞大巨掌同时向正中猛然合拢拍击，画面形成极致震撼的左右对称三方交汇构图！房间空气瞬间向中心剧烈坍缩，玻璃推拉门被气压震得嗡嗡作响。
+* 镜头25（33.5–34.5s｜0.3秒静默负片蓄力定格）：蚊子冲入两掌合拢前的最后毫厘间隙，画面极速交替切入蚊子疯狂自得的大特写与主人翁面无表情的冷酷发力特写。下一瞬画面骤然切入0.3秒反色负片静默定格帧，漫天浮羽、尘埃、合拢的掌纹与声浪一起瞬间凝固！
+* 镜头26（34.5–35.5s｜4帧原画草稿＋黑白＋霓虹连环冲击帧）：静默之后双掌轰然拍实，瞬间引爆四帧最高规格动画冲击画——第一帧带红蓝辅助线的原画铅笔合掌草稿，第二帧白底黑墨狂草爆发掌风剪影，第三帧黑底纯白放射裂纹，第四帧冰蓝与猩红霓虹反转冲击剪影。整个画框猛烈震颤，边缘棱镜色散达到顶点！
+* 镜头27（35.5–37.5s｜多色手绘气浪大远景）：主人翁合拢的双掌中心轰然绽放一朵融合暖橘金、浅粉与雪白的巨大分层手绘赛璐璐团块冲击云环，环形压缩气浪横扫整个卧室，将白纱帘吹成水平直线，书桌上所有纸张与满屋白羽毛如暴雪般冲向四壁！
+* 镜头28（37.5–39.0s｜慢速丁达尔余波前景散景）：狂风骤然平息，房间重新恢复首帧温柔慵懒的夏日黄昏暖橘色调，柔和二次元摄影漫射溢光与斜射金色夕阳穿透浮尘。贴近镜头缓缓飘过几颗大粒虚焦半透明金色微尘与一根孤零零打着旋下坠的洁白羽毛。
+
+【第五幕 39s–44s｜尘埃落定 · 荒诞拍死与安稳补觉（4镜收束）】
+
+* 镜头29（39.0–40.5s｜掌心揭示爆笑特写）：死寂的卧室里，主人翁在镜头前极其缓慢、谨慎地缓缓摊开紧合的双手——只见宽大掌心正中央，赫然印着一只被彻底拍成二维扁平剪影的小黑蚊子（纯卡通喜剧化剪影，零血腥），扁平的小身影上方正极其滑稽地缓缓飘起一缕细如发丝的白色小青烟。
+* 镜头30（40.5–41.5s｜主人翁冷面反打近景）：主人翁低头凝视掌心半秒，原本充满杀气的双眼瞬间退回困倦的死鱼眼，嘴角极轻地勾起一丝大仇得报的满足弧度，随即像西部牛仔吹枪口一样，对着掌心轻轻“呼——”吹散那缕细微白烟。
+* 镜头31（41.5–43.0s｜抽纸擦手与秒睡中景）：主人翁淡定地从床头抽出一张雪白纸巾，极其自然顺手地一抹擦净掌心，随手将纸团精准抛进角落垃圾桶，随即整个人大字型仰面“噗通”倒回凌乱柔软的夏凉被与枕头堆里，秒速拉起被角盖住肚子。
+* 镜头32（43.0–44.0s｜黄昏卧室大远景定格）：温柔绚丽的暮色橘金阳光洒满一片狼藉、飘满纸张与白羽毛的日式卧室。床上的主人翁已经彻底陷入安稳熟睡，角落里的复古天蓝电风扇依然波澜不惊地缓缓摇头，白纱帘随夏夜晚风轻轻鼓动，一缕极其微小的暖金色浮尘缓缓升向窗外暮空。
+
+44s–45s：保持最后一幅温馨又荒诞的手绘定格画面，白纱帘随晚风轻轻拂动一次，随后画面硬切结束。
+
+【声音与画面纯净度要求】
+
+仅生成高燃史诗感与日常荒诞反差拉满的剧场版动画级环境音与拟音。夏日傍晚远处若有若无的蝉鸣与复古电风扇低沉嗡鸣铺底，叠加蚊子极具侵略性的高频“嗡嗡嗡—”俯冲引擎尖啸、巨掌挥空的呼啸气爆、棉被掀起的沉重布料浪声、漫画卷挥舞的破空声、电风扇风刃呼啸、杀虫喷雾罐“嗤——”高压喷射声、电蚊拍“滋啦—噼啪”高频电弧爆鸣与撞击木柜的沉闷震响。
+
+第16镜0.2倍慢放时汗珠与电火花如水晶风铃般叮咚清响，第25至26镜0.3秒完全抽空静音，随后接黑白冲击帧一声惊天动地、带超重低音震撼回响的清脆合掌巨响“啪——！！！”与满屋纸张纷飞的哗啦声。结尾收于绝对寂静的房间里主人翁轻轻吹烟的“呼—”声、抽纸揉团抛进垃圾桶的轻响、一头倒回床铺的柔软闷响，以及回归宁静的夏日蝉鸣与电风扇匀速微嗡。
+
+不配BGM，无人声台词，画面纯净无任何文字、无招式字幕、无分屏边框、无血条UI、无水印Logo。全程保持首帧原有纯2D手绘动漫作画质感、角色身份稳定、身体结构稳定、五官与配色稳定、动作连续自然。
+```
+
+---
+
+<a id="a19"></a>
+## A19 · 荒漠大峡谷四幕 2D 热血忍战：单首帧一敌数十与火海对撞水墙
+
+- **原作者 / 来源**：[@liyue_ai](https://x.com/liyue_ai/status/2133215301949141249)
+- **模式与规格**：`Image-to-Video (单首帧)` · `45s` · `16:9` · `1080p` · `#四幕忍战` `#体术无双` `#忍术对轰`
+- **原片播放**：[X 原帖视频](https://x.com/liyue_ai/status/2133215301949141249)
+
+### 导演拆解
+- **规避版权名称技巧**：不出现任何已知动漫角色专有名词，纯靠 `@图片1` 锚定造型，用 `0-11s 孤身冲阵体术` → `11-23s 0.8s极速结印火海撞水墙` → `23-35s 破雾围攻` → `35-45s 幽蓝巨影压场` 四幕结构撑满 45 秒。
+
+### 完整可复制 Prompt
+```text
+Kling 4.5 Preview目前还不支持全能参考，但是支持首帧参考。  
+
+我们只需要添加首帧参考图，然后提示词里尽量规避版权人物信息，只参考动画风格，大概率就可以生成类似的AI视频。  
+
+这个视频的提示词和首帧参考图如下：
+
+【核心风格与作画规格】
+45秒，16:9横屏，1080P，顶尖剧场版纯2D日本热血动作动画作画风格（高帧率顶级作画回质感）。严格保持凌厉粗黑的漫画手绘轮廓线、极具爆发力的广角夸张透视、高速动态模糊、速度线、手绘烟尘粒子与高燃黑白对比冲击帧；强烈午后荒漠暖阳与炫目忍术光效形成剧烈明暗对比。绝对禁止转为3D立体建模或光滑写实CG。无对白、无字幕、无水印。
+
+【战场与主体锁定】
+战场：一望无际、极其开阔的荒漠红岩碎石大峡谷。高耸陡峭的赤褐色风化岩壁与巨型石柱林立四周，干裂沙地上散落着大小不一的红岩碎石，热风卷起漫天干燥黄沙，极易呈现大规模地形破坏效果。
+主体锁定：
+1. 赤甲长发忍将（严格参考 @图片1）：45秒内面容、狂野飘扬的黑色长发、带细密暗纹的猩红双眸、分层清晰的暗赤红色传统叠片战甲、高领深玄色忍服与黑手套全程高度一致，气场如渊。首帧直接进入动画，@图片1只做完整剧情的参考。
+2. 联军忍者大军：数十名身着统一深灰绿色战术马甲、深蓝紧身忍服、额系金属护额、手脚缠白色绷带的联军忍者，手持苦无、太刀与发光纸符，列阵密布于峡谷谷底。
+
+【45秒四幕高燃调度：冲阵无双→火海对水墙→破雾围攻→幽蓝巨影压场】
+0-11秒【孤身冲阵·一敌数十超高频体术无双】：
+苍茫广角开场：高耸红岩斜坡上，@图片1 双手抱胸俯瞰谷底黑压压冲锋而来的数十名深灰战术忍服联军，狂风吹得他满头黑发与赤红叠片裙甲猎猎翻飞。下一秒，他纵身跃下化作一道赤黑疾影，迎着如潮水般涌来的忍军正面突入阵中！镜头瞬间切入贴地超高速一镜穿行跟拍：@图片1 在密密麻麻的围攻人潮中闪转腾挪、行云流水，先侧身以毫厘之差避开左右夹击的苦无与太刀，顺势扣住一名联军忍者的手腕反手夺过长刀，借势旋身横扫挡开漫天飞来的苦无火花，随即接连打出重拳、肘击与迅猛回旋踢！每一记打击都爆出刺目火星与环形白色气浪，周围数名联军忍者接连被凌空震飞，脚下干裂地面不断被踏出蛛网裂纹与飞溅碎石，烟尘滚滚。
+
+11-23秒【一人结印火海 vs 十数联军齐结印水墙】：
+@图片1 借力轻盈后跃，稳稳落回一块高耸赤红巨岩之上。镜头骤推至他的双手极近特写：十指以惊人速度翻飞交错，化作约0.8秒极其流畅的极速结印残影，随即干脆利落定格在清晰的最终立指手印（双指并拢竖于胸前），滚烫的赤金气浪瞬间震飞周身沙砾！@图片1 深吸一口气向前释放遮天蔽日的【赤红烈焰火海】——一片宽达百米、如怒涛海啸般翻涌推进的炽烈火墙贴着峡谷地面疯狂席卷而来，将沿途红岩烤得焦黑扭曲，整片天空被映成刺目橘红！
+快切谷底联军阵线：前排十余名深灰战术忍服的联军忍者迅速并排站定，整齐划一地双手高速结印成残影后齐齐向前发力！一道同样百米高的汹涌【碧蓝怒水巨墙】拔地而起，化作咆哮盘旋的巨型水浪正面迎击漫天火海！赤红烈焰与蔚蓝洪流在峡谷正中狠狠相撞，瞬间炸起冲天翻滚的炽热浓白水蒸汽，彻底吞没整座大峡谷！
+
+23-35秒【破雾多路围攻·幽蓝巨影轰然震场】：
+镜头如高速穿越机猛然扎进翻涌的浓白热雾之中！尖锐的电流与呼啸狂风同时撕裂水雾——五六名联军精英从左、右、上方三个角度同时破雾奇袭！左侧忍者挥出缠绕青白雷电的疾速光刃，右侧与高空忍者联手卷起数道撕裂沙石的翠青色狂暴风刃，多股炫目忍术光芒呈合围之势直扑 @图片1！
+白雾被劲风吹散一角，极速特写 @图片1 猩红双眸中冷冽地倒映出漫天袭来的雷光与风刃，嘴角勾起一丝冰冷从容的笑意。他双手在胸前干脆利落地“啪”一声合十定格！刹那间，极具压迫感的【半透明深幽蓝色巨型武士能量肋骨与遮天巨拳虚影】以 @图片1 为中心轰然炸现，狂暴的深蓝能量气压瞬间将两侧数百米高的红岩绝壁震出无数崩裂巨缝！多道青白雷光与翠青风刃狠狠轰击在幽蓝能量护体之上却纹丝不动，巨型幽蓝能量拳顺势横扫挥出——撞击刹那画面爆发极具张力的纯黑白手绘冲击帧，恐怖的蓝紫与赤金混合环形冲击波横扫整座大峡谷，成片红岩巨石被掀飞上高空，围攻的联军忍者在狂暴气浪中被整齐震退翻滚出去！
+
+35-45秒【峡谷崩塌·孤影压境史诗定格】：
+史诗级高空大远景缓慢拉升：剧烈的能量横扫在峡谷中央炸出一道直冲云霄的深蓝光柱，四周赤红崖壁大块垮塌滑落，碎石与滚烫烟尘如瀑布般倾泻进深坑。高速快切收束为极具电影呼吸感的慢镜头：漫天燃烧的火星、余烟与沙尘在夕阳逆光中缓缓飘散。被彻底改写地形的巨大焦黑弹坑中央，@图片1 独自稳立于半截断裂的赤岩残峰之上，双手重新抱胸，狂野黑发与战损赤甲在热风中缓缓飞扬，周身残余的幽蓝能量微光如火焰般静静熄灭；下方狼藉的碎石深坑与沙尘中，数十名身着深灰战术忍服的联军忍者互相搀扶或单膝跪地微喘，神情惊愕震撼，齐齐仰望孤峰之上那道不可撼动的赤甲身影。
+
+【节奏与高燃日式音效要求】
+严守快慢极度反差的动作美学：0-11秒一人冲阵体术极度干脆连贯、镜头紧贴主角穿梭人群；结印严格采用“极速残影→清晰定格”；火海撞水墙与幽蓝巨影横扫两处留足半秒蓄力停顿与黑白冲击帧爆发。原生声音极度还原顶级热血番剧质感：荒漠狂风呼啸、密集的军靴冲锋脚步声、高频干脆的拳脚破风与金属苦无碰撞声、结印手掌清脆拍击声、铺天火海呼啸燃烧的滚雷巨响、巨量水流咆哮与烈焰碰撞瞬间震耳欲聋的“嘶啦”蒸汽爆鸣、高频雷电电流与风刃尖啸、幽蓝巨型能量爆发的低频重音震撼与山岩崩裂轰鸣，配乐采用激昂凌厉的日式三味线、急促太鼓与史诗交响摇滚，每一记大招与卡点严丝合缝。
+```
+
+---
+
+<a id="a20"></a>
+## A20 · 好莱坞废墟城市科幻动力装甲猎兽大战
+
+- **原作者 / 来源**：[@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2132544359795146935)
+- **模式与规格**：`Dual-Image Reference` · `45s` · `16:9` · `#好莱坞科幻` `#动力机甲` `#怪兽群战`
+- **原片播放**：[X 原帖](https://x.com/Goodmanprotocol/status/2132544359795146935) ｜ [直连原片 MP4](https://video.twimg.com/amplify_video/2132544195156201473/vid/avc1/1888x1072/Zrd_dXote9BqNonJ.mp4?tag=29)
+
+### 完整可复制 Prompt
+```text
+Testing the power of Kling 4.5 Preview - pushing cinematic AI video generation to the next level. 🚀
+
+Prompt:
+Create a 45-second ultra-realistic Hollywood sci-fi action sequence set in a destroyed futuristic city. Cracked asphalt, burning vehicles, shattered glass, smoke, sparks, and falling debris create a dramatic battlefield atmosphere.
+
+CHARACTER: Use the adult Caucasian male from image1. Preserve 100% facial identity, hairstyle, and facial structure. His face is covered in dust and battle wounds. He wears a damaged brown high-neck shirt and dark trousers.
+
+ARMOR: Advanced streamlined cobalt-blue mechanical armor with matte-black components, carbon-fiber textures, hydraulic joints, glowing blue circuits, and a circular chest reactor. The chest insignia must match image2 exactly. Maintain realistic adult male proportions.
+
+ENEMIES: Aggressive grey-black hunting beasts with rough skin, metallic claws, and glowing eyes, attacking from multiple directions.
+
+ACTION SEQUENCE:
+
+- 0–8s: The protagonist runs through the destroyed streets while beasts chase him. Blue armor modules fly toward him. Boots attach first, followed by leg armor. He jumps over an attacking beast.
+- 8–16s: Waist, hip, and abdominal armor assemble mechanically. He slides beneath a destroyed truck while avoiding enemy attacks.
+- 16–25s: Chest, back, and shoulder armor lock into position. He blocks a beast's claw attack, creating realistic metallic sparks. The chest reactor activates with glowing blue light.
+- 25–34s: Arm, elbow, forearm, and glove modules attach sequentially. Finally, the helmet seals around his head and the blue visor illuminates. The entire suit activates.
+- 34–41s: Several beasts charge. He blocks an attack, grabs one creature, and throws it into a burning vehicle, causing realistic destruction.
+- 41–45s: He delivers a powerful palm strike to another beast, sending it crashing onto the asphalt. He slides into a half-kneeling hero pose as flames rise behind him. Finish with a dramatic low-angle camera push toward his glowing helmet and chest reactor.
+
+VISUAL QUALITY: Photorealistic 4K, cinematic lighting, realistic physics, detailed mechanical movements, smooth camera transitions, natural motion blur, and Hollywood-level action choreography.
+
+STRICT RULES: Exact facial identity from image1, exact insignia from image2, one protagonist only, progressive armor assembly, consistent armor design, no duplicated characters, no morphing, no magical effects, no subtitles.
+
+AUDIO: Epic sci-fi orchestral music, mechanical locking sounds, hydraulic movements, beast growls, metallic impacts, explosions, and realistic battle ambience.
+```
+
+---
+
+<a id="a21"></a>
+## A21 · 单首帧“2 秒 1 行”高密度动漫战：巨型乌贼喷墨转纯黑反白轮廓
+
+- **原作者 / 来源**：[@akiyoshisan](https://x.com/akiyoshisan/status/2132401960242516136)
+- **模式与规格**：`Image-to-Video (仅单张首帧)` · `45s` · `480p Draft` · `#每2秒1切` `#黑白反色喷墨`
+- **原片播放**：[X 原帖](https://x.com/akiyoshisan/status/2132401960242516136) ｜ [直连原片 MP4](https://video.twimg.com/amplify_video/2132401263988158464/vid/avc1/848x480/0UFlHqz7el3Mvkbl.mp4?tag=29)
+
+### 完整原帖复盘与提示词摘录
+```text
+Kling 4.5 Preview 画像1枚だけスタートフレームに入れただけ。1080pはエラーになり生成速度が遅いため480pで試しました。
+
+実写シリーズを、アニメにしてみました。
+
+終了の画像なし、人物の参照なし、開始の画像1枚と文章だけで一発生成です。
+
+文章は2秒ごとに1行。
+墨を吐く大イカとのバトルで、さくらは走りながら結晶の鎧に変身して、1回やられて海の底へ。
+綱で空まで飛び出して、イカの背中を駆け上がって、最後は相棒のシオと合わせた結晶の拳。
+
+カメラは最後まで止まらず、寄って、回って、海に潜って、空に抜ける。
+アニメになっても、いつもの戦いが45秒高密度で動きました。
+
+惜しかったところ
+・7秒あたり、墨で画面が真っ黒になる所で、何も描かれない時間が少しあります
+・後半、イカが黒く染まったまま、最後まで白に戻りませんでした
+
+プロンプト（抜粋）
+One continuous 45-second hyper-kinetic battle: a new shot every 2 seconds, the camera never stops moving, exaggerated smears, speed lines, white impact frames.
+6-8s: the forehead crystal glows, then the squid blasts ink at the camera; the whole frame turns flat black with white outlines only.
+10-12s: transformation on the run: … clear hexagonal crystal armor snaps over her arm, shoulders, chest and legs in white light …
+33-36s: she shouts "シオ、いって!"; the crab's crown glows, a ring of crystals flies onto her gauntlet and it becomes a huge crystal fist.
+#KlingAI #KlingCPP
+```
+
+---
+
+<a id="a22"></a>
+## A22 · 暴雨废车场重型工业机甲 & 京都青瓦剑客零 3D 漂移模板
+
+- **来源**：Runware & APIModels Kling 4.5 Official Engineering Guides
+
+### 模板 A：重型工业机甲重量感与液压物理（10s · `16:9`）
+```text
+Cinematic sci-fi epic, 16:9 widescreen, heavy mechanical realism. No text, no subtitles.
+0–4 s: Low-angle medium shot of a massive, weathered industrial mecha robot standing motionless in a muddy industrial scrapyard under heavy rain, water streaming off scratched chrome and rusted armor plates.
+4–10 s: The mecha's optical visor flares a bright neon orange. With heavy mechanical weight, it slowly pivots its massive torso, hydraulic joints hissing pressurized steam, and steps forward, crushing a rusted car chassis beneath its titanium foot.
+Audio: Heavy hydraulic servo hisses, metallic scraping, rain hitting steel, and low mechanical bass rumbles. No background music.
+```
+
+### 模板 B：京都雨夜青瓦剑客三节拍零 3D 漂移公式（10s · `16:9`）
+```text
+[2D hand-drawn Japanese theatrical anime sakuga, cel shading, crisp ink lineart, zero 3D CGI, no text, no subtitles]
+[00:00-00:03 Beat 1 Anticipation] Character stays screen-left on rain-slick Kyoto tiles, low crouch, hand tightening on hilt, water droplets trembling on blade guard.
+[00:03-00:07 Beat 2 Speed-Ramp Dash] Explosive forward dash with fluid smear frames and shattering puddles toward opponent anchored screen-right.
+[00:07-00:10 Beat 3 Impact Frame] High-contrast black-and-white monochrome impact flash as golden blade slices azure energy spear in bullet-time, followed by sliding recovery.
+Audio: Heavy downpour on ceramic roof tiles, sharp katana unsheathing ring, thunderous metal clash.
+```

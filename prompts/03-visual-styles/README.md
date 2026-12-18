@@ -18,6 +18,12 @@
 6. [S06 · 庭院孩童剪枝与参天树影：15 秒极简诗意光影实验（@umesh_ai · 15s）](#s06)
 7. [S07 · 漫画页转动画工作流：舞者与镜中自我对打（@madmadhere）](#s07)
 8. [S08 · 漫画页转动画工作流：水法师对决光法师（@axultan）](#s08)
+9. [S09 · 15 秒 iPhone 竖屏一镜到底 AI UGC 真实带货测评完整工作流（@heyitskevinai · 双图锁人与商品）](#s09)
+10. [S10 · 360° 琥珀香水微距 + 磁吸盒卡扣音 + 模特英文口型三段式奢品广告（APIModels 电商基准）](#s10)
+11. [S11 · 夕阳滑板广场帆布鞋街头纪录片风 10 秒三切运动广告（Kling / Runware 官方基准）](#s11)
+12. [S12 · 极简水泥影棚磨砂精华液水珠第 4 秒滑落 360° 环绕护肤广告（Runware 实测）](#s12)
+13. [S13 · 黑石钴蓝棱角香水瓶单束窄白光扫掠微距：静止商品纯光影运动控制（DomoAI I2V）](#s13)
+14. [S14 · 黄昏雨窗手工陶艺坊拉坯微距治愈短片：胶片颗粒与原声吉他（15s 质感基准）](#s14)
 
 ---
 
@@ -300,4 +306,159 @@ Use Higgsfield plugin to create manga pages about a dancer fighting her own refl
 ### 工作流指令
 ```text
 Use Higgsfield plugin to draw a manga fight between a water mage and a light mage, then animate it with Kling
+```
+---
+
+<a id="s09"></a>
+## S09 · 15 秒 iPhone 竖屏一镜到底 AI UGC 真实带货测评完整工作流
+
+- **原作者 / 来源**：[@heyitskevinai](https://x.com/heyitskevinai/status/2132504916359102539)
+- **模式与规格**：`Dual-Image Reference (角色图 + 商品图)` · `15s` · `9:16 Vertical` · `#AI带货UGC` `#iPhone实拍感` `#一镜到底`
+- **原片播放**：[X 原帖](https://x.com/heyitskevinai/status/2132504916359102539) ｜ [直连原片 MP4](https://video.twimg.com/amplify_video/2132503422750564352/vid/avc1/1668x1112/P7qGeElswVBjEgKO.mp4?tag=29)
+
+### 导演拆解
+- **电商不畸变秘诀**：`Image 1` 锁网红人脸与穿搭，`Image 2` 锁商品瓶身与印刷字样；指定“iPhone 竖屏手持轻微自然呼吸晃动 + 真实卧室自然窗光”，彻底去除传统 CG 广告假感。
+
+### 完整可复制工作流与 Prompt（3,353 字符未删改原稿）
+```text
+f*ck it, i'm dropping the exact workflow behind this ai ugc ad for FREE
+
+made with kling 4.5 preview. without any paid influencer.
+
+save this workflow:
+
+1. Grab a viral ugc ad that's already converting
+2. Create a character sheet for your own ai influencer (prompt in the first reply👇)
+3. Run this prompt with kling 4.5 preview / happywan / seedance 2.5: 
+
+Video prompt:
+
+Create a 15-second photorealistic UGC product review video, filmed vertically on an iPhone in a single continuous shot.
+
+REFERENCES:
+Use Image 1 as the exact character reference. Preserve the person's facial identity, hairstyle, body proportions, clothing and accessories.
+
+Use Image 2 as the exact product reference. Preserve its shape, color, material, proportions, packaging, branding and every visible design detail.
+
+SCENE:
+A naturally lit, cozy walk-in closet with wooden shelves, hanging clothes and everyday personal belongings. Authentic lifestyle influencer aesthetic, soft daylight, realistic smartphone camera quality.
+
+CAMERA:
+Fixed front-facing smartphone camera at eye level, medium waist-up framing. The creator faces the camera directly, holding the product prominently in one hand. Natural perspective, realistic autofocus and subtle exposure changes.
+
+PERFORMANCE & TIMELINE:
+
+0–3s — Hook
+The creator immediately starts speaking to the camera with an engaging, pleasantly surprised expression. Hold the product close to the camera while naturally gesturing with the free hand.
+
+3–7s — Personal Experience
+Pull the product slightly back toward the body. Maintain direct eye contact, expressive eyebrows, subtle head movements and natural conversational hand gestures. Communicate genuine enthusiasm, as if recommending something to a close friend.
+
+7–11s — Product Demonstration
+Bring the product closer to the camera for a detailed view. Slowly rotate it, point to its distinctive features and demonstrate how it works. Synchronize each gesture naturally with the spoken dialogue.
+
+11–13s — Recommendation
+Bring the product back to chest level. Finish the recommendation with a confident, friendly expression and a subtle smile.
+
+13–15s — Natural Ending
+Naturally interact with or use the product according to its intended purpose. React with a satisfied expression, briefly glance away and finish with a genuine smile.
+
+DIALOGUE:
+"[INSERT YOUR SPOKEN SCRIPT HERE]"
+
+AUDIO:
+Natural conversational speech with an engaging, authentic influencer voice. Match the language of the provided script. Deliver the dialogue with realistic pacing, emotional variation, subtle pauses and accurate lip synchronization.
+
+Finish speaking before the final product interaction. Include subtle environmental ambience and realistic product interaction sounds.
+
+STYLE:
+Authentic TikTok-style UGC content. Spontaneous, relatable and casually filmed. Natural skin texture, realistic hair movement, believable facial expressions and physically accurate hand-to-product interactions.
+
+CONSISTENCY:
+Keep the character and product identical to their reference images throughout the entire video, including close-ups. Adapt all product interactions to the actual product shown in Image 2.
+
+No cuts, camera transitions, background music, subtitles, overlays, watermarks, beauty filters, exaggerated acting, identity drift or product deformation.
+
+OUTPUT:
+15 seconds, 3:4 aspect ratio, 720p.
+```
+
+---
+
+<a id="s10"></a>
+## S10 · 360° 琥珀香水微距 + 磁吸盒卡扣音 + 模特英文口型三段式奢品广告
+
+- **来源**：APIModels Commercial & Product Prompt Benchmark (`10s`)
+- **核心看点**：单次生成同时搞定「商品玻璃折射烫金字零畸变 → 磁吸开盒清脆卡扣拟音 → 真人模特近景精准英文口型收尾」。
+
+### 完整可复制 Prompt
+```text
+10-second high-end luxury perfume commercial, 16:9 widescreen, crisp commercial studio cinematography, zero text overlays.
+[00:00-00:04] Smooth 360-degree macro orbit around an amber glass perfume bottle resting on a dark mirror water surface; gold-foil embossed lettering on the glass remains razor-sharp without distortion through warm rim-light refraction.
+[00:04-00:07] Hard cut to extreme close-up of a matte black magnetic velvet box snapping open and a fine backlit mist spray erupting in slow motion, paired with a crisp magnetic latch click and atomizer spritz sound.
+[00:07-00:10] Medium close-up of an elegant female model in soft studio key light turning toward the lens with a subtle confident smile, speaking clearly in English with exact lip-sync: "Pure elegance in every drop."
+Audio: Subtle luxury room tone, crisp magnetic box click, fine mist spray, warm female English voice, soft single piano chord tail.
+```
+
+---
+
+<a id="s11"></a>
+## S11 · 夕阳滑板广场帆布鞋街头纪录片风 10 秒三切运动广告
+
+- **来源**：Kling 4.5 / Runware Official Commercial Showcase (`10s`)
+
+### 完整可复制 Prompt
+```text
+Overall Settings: A 10-second sneaker ad at a concrete skate plaza in late afternoon sun, natural warm low light, 35mm documentary energy, 16:9. No on-screen text.
+0–3 s: Low-angle close-up of a skater's worn white canvas sneakers as he pops his board up off a concrete curb, dark grip tape scraping sharply under his rubber sole.
+3–7 s: Low handheld tracking camera runs fast alongside the young man in a loose gray t-shirt and black cargo pants as he rolls toward a three-stair ledge, urethane wheels rumbling over concrete expansion joints.
+7–10 s: Quick cut to a hero close-up of the white canvas shoe landing squarely on the board over concrete, kicking up a golden backlit puff of dust.
+Audio: Crisp skate-deck pop and grip-tape scrape at 1.5s, rolling wheel rumble on concrete, and a clean warm lo-fi hip-hop beat dropping right on the 7-second landing.
+```
+
+---
+
+<a id="s12"></a>
+## S12 · 极简水泥影棚磨砂精华液水珠第 4 秒滑落 360° 环绕护肤广告
+
+- **来源**：Runware Kling 4.5 Product Macro Benchmark (`10s`)
+
+### 完整可复制 Prompt
+```text
+Overall Settings: 10-second luxury skincare commercial in a minimalist raw-concrete studio, morning softbox diffusion lighting, clean editorial aesthetic, 16:9. No burned-in text.
+0–3 s: Macro extreme close-up of a frosted glass serum dropper bottle on wet slate. Locked camera. A single crystal-clear water droplet slides slowly down the frosted glass shoulder.
+3–7 s: The camera executes a silky-smooth 360-degree turntable orbit around the bottle, catching clean specular highlights across the silver collar.
+7–10 s: A soft warm golden light flare sweeps gently from left to right as the concrete background melts into creamy bokeh.
+Audio: Ultra-clean low ambient studio hum, a single crisp water droplet plink synced precisely at 4.0 seconds, no speech.
+```
+
+---
+
+<a id="s13"></a>
+## S13 · 黑石钴蓝棱角香水瓶单束窄白光扫掠微距（I2V 纯光影运动法）
+
+- **来源**：DomoAI / Kling 4.5 Reference-Locked Studio Benchmark (`6s`)
+- **技巧**：商品首帧完全静止不动，提示词**只驱动窄条柔光箱高光从左至右扫过切面**，可做到商品几何结构 100% 零变形。
+
+### 完整可复制 Prompt
+```text
+6-second macro studio product shot starting from the uploaded first frame. Stationary cobalt-blue beveled glass perfume bottle on wet black stone; camera locked.
+0–6 s: A narrow vertical strip of bright white studio softbox light sweeps slowly and continuously from left to right across the beveled glass facets. Reflections travel smoothly across the deep blue glass, catching a sharp white glint on the round silver cap at 3.0 seconds before settling into moody high-contrast navy shadow. No cuts, no text overlays.
+Audio: Subtle high-end studio room air tone and a faint crystalline glass resonance ping at 3.0 seconds. No music.
+```
+
+---
+
+<a id="s14"></a>
+## S14 · 黄昏雨窗手工陶艺坊拉坯微距治愈短片
+
+- **来源**：Higgsfield / Krea Kling 4.5 Narrative Texture Benchmark (`15s`)
+
+### 完整可复制 Prompt
+```text
+[Overall Settings] A cozy, rain-streaked artisan pottery workshop at dusk, glowing amber overhead pendant lamps, natural 35mm film grain, intimate narrative style, 16:9. No subtitles.
+0–5 s: Close-up of a middle-aged woman's clay-coated hands gracefully centering wet gray clay on a spinning pottery wheel, slip glistening under warm tungsten light.
+5–12 s: The camera slowly pulls back and tilts up to a medium shot as she lifts her gaze toward the rain-streaked studio window, breathing calmly and smiling softly.
+12–15 s: She leans back slightly and wipes a small smudge of clay from her cheek with the back of her clean wrist.
+[Audio] Soft patter of evening rain against windowpanes, low rhythmic hum of the pottery wheel motor, wet clay friction, and gentle fingerpicked acoustic guitar.
 ```

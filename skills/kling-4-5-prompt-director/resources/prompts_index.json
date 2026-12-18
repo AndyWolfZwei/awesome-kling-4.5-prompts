@@ -1,7 +1,8 @@
 {
   "repository": "awesome-kling-4.5-prompts",
   "model": "Kling 4.5 Preview",
-  "total_indexed_full_prompts": 101,
+  "total_indexed_full_prompts": 122,
+  "total_community_video_cases": 760,
   "community_catalog_csv": "index/community_cases_catalog.csv",
   "entries": [
     {
@@ -91,7 +92,7 @@
         "##",
         "##"
       ],
-      "char_length": 1310,
+      "char_length": 9500,
       "file": "prompts/01-action-combat/README.md",
       "prompt_preview": "{   \"meta\": {     \"format\": \"Theatrical high-budget 2D Japanese anime film sequence\",     \"duration_seconds\": 45,     \"aspect_ratio\": \"16:9\",     \"fps\": 24,     \"visual_style\": \"Crisp hand-drawn 2D character animation wi"
     },
@@ -106,9 +107,9 @@
         "拖影冲击帧",
         "##"
       ],
-      "char_length": 316,
+      "char_length": 3721,
       "file": "prompts/01-action-combat/README.md",
-      "prompt_preview": "2D Japanese TV anime sakuga hand-to-hand fight scene in 16:9 with clean thin black outlines, flat cel shading, fluid motion smears, and crisp impact frames. Opens on a slightly elevated wide standoff ( @Image1 ) inside a"
+      "prompt_preview": "2D Japanese TV anime sakuga hand-to-hand fight scene in 16:9 with clean thin black outlines, flat cel shading, fluid motion smears, and crisp impact frames. Opens on a slightly elevated wide standoff (@Image1) inside a p"
     },
     {
       "title": "A07 · 珠宝铜盔少女街头舞剑：30 秒冷兵器招式连贯演武",
@@ -121,9 +122,9 @@
         "写实物理",
         "##"
       ],
-      "char_length": 1367,
+      "char_length": 3191,
       "file": "prompts/01-action-combat/README.md",
-      "prompt_preview": "Cinematic 30-second sequence of a woman practising her sword skills in the middle of an empty suburban street intersection at dusk. She has freckled sun-kissed skin, pale blue-green eyes, full lips and voluminous wavy bl"
+      "prompt_preview": "Kling 4.5 Preview Prompt Share:  Cinematic 30-second sequence of a woman practising her sword skills in the middle of an empty suburban street intersection at dusk. She has freckled sun-kissed skin, pale blue-green eyes,"
     },
     {
       "title": "A08 · 城市天台文戏转高能超能力对战",
@@ -239,6 +240,91 @@
       "prompt_preview": "Start exactly on the first frame. ONE continuous take in ONE location: the same hand-drawn anime street with the smoking crater from the first frame for the whole video. The background, the buildings and the light never "
     },
     {
+      "title": "A18 · 《蚊子终极突袭战》：45 秒 32 分镜日本剧场版纯 2D 手绘微观史诗打戏",
+      "collection": "curated_prompts",
+      "category": "01-action-combat",
+      "tags": [
+        "#",
+        "极限2D手绘",
+        "原画铅笔草稿冲击帧",
+        "一拍三转一拍一",
+        "##",
+        "##"
+      ],
+      "char_length": 5907,
+      "file": "prompts/01-action-combat/README.md",
+      "prompt_preview": "Kling 4.5 创作 严格以提供的图片作为视频第一帧以及唯一角色造型、美术画风、光影色彩、线条质感与场景参考。创作一段45秒、32个分镜的高预算日本剧场版纯2D手绘动漫微观史诗喜剧动画短片——《蚊子终极突袭战》。  【全局画风与动漫作画总律】  100%继承首帧原有的角色设计与手绘动漫质感。画面中的微小蚊子主角与夏夜房间内熟睡/暴躁的年轻主人翁为全片唯一核心角色，严格保持首帧蚊子的纤细肢体、半透明振翅、锐利口器与极富戏谑张力的卡通化"
+    },
+    {
+      "title": "A19 · 荒漠大峡谷四幕 2D 热血忍战：单首帧一敌数十与火海对撞水墙",
+      "collection": "curated_prompts",
+      "category": "01-action-combat",
+      "tags": [
+        "#",
+        "四幕忍战",
+        "体术无双",
+        "忍术对轰",
+        "##",
+        "##"
+      ],
+      "char_length": 2338,
+      "file": "prompts/01-action-combat/README.md",
+      "prompt_preview": "Kling 4.5 Preview目前还不支持全能参考，但是支持首帧参考。    我们只需要添加首帧参考图，然后提示词里尽量规避版权人物信息，只参考动画风格，大概率就可以生成类似的AI视频。    这个视频的提示词和首帧参考图如下：  【核心风格与作画规格】 45秒，16:9横屏，1080P，顶尖剧场版纯2D日本热血动作动画作画风格（高帧率顶级作画回质感）。严格保持凌厉粗黑的漫画手绘轮廓线、极具爆发力的广角夸张透视、高速动态模糊、速度线"
+    },
+    {
+      "title": "A20 · 好莱坞废墟城市科幻动力装甲猎兽大战",
+      "collection": "curated_prompts",
+      "category": "01-action-combat",
+      "tags": [
+        "#",
+        "好莱坞科幻",
+        "动力机甲",
+        "怪兽群战",
+        "##"
+      ],
+      "char_length": 2652,
+      "file": "prompts/01-action-combat/README.md",
+      "prompt_preview": "Testing the power of Kling 4.5 Preview - pushing cinematic AI video generation to the next level. 🚀  Prompt: Create a 45-second ultra-realistic Hollywood sci-fi action sequence set in a destroyed futuristic city. Cracked"
+    },
+    {
+      "title": "A21 · 单首帧“2 秒 1 行”高密度动漫战：巨型乌贼喷墨转纯黑反白轮廓",
+      "collection": "curated_prompts",
+      "category": "01-action-combat",
+      "tags": [
+        "#",
+        "每2秒1切",
+        "黑白反色喷墨",
+        "##",
+        "KlingAI",
+        "KlingCPP"
+      ],
+      "char_length": 962,
+      "file": "prompts/01-action-combat/README.md",
+      "prompt_preview": "Kling 4.5 Preview 画像1枚だけスタートフレームに入れただけ。1080pはエラーになり生成速度が遅いため480pで試しました。  実写シリーズを、アニメにしてみました。  終了の画像なし、人物の参照なし、開始の画像1枚と文章だけで一発生成です。  文章は2秒ごとに1行。 墨を吐く大イカとのバトルで、さくらは走りながら結晶の鎧に変身して、1回やられて海の底へ。 綱で空まで飛び出して、イカの背中を駆け上がって、最後は相棒のシ"
+    },
+    {
+      "title": "模板 A：重型工业机甲重量感与液压物理（10s · `16:9`）",
+      "collection": "curated_prompts",
+      "category": "01-action-combat",
+      "tags": [
+        "##"
+      ],
+      "char_length": 675,
+      "file": "prompts/01-action-combat/README.md",
+      "prompt_preview": "Cinematic sci-fi epic, 16:9 widescreen, heavy mechanical realism. No text, no subtitles. 0–4 s: Low-angle medium shot of a massive, weathered industrial mecha robot standing motionless in a muddy industrial scrapyard und"
+    },
+    {
+      "title": "模板 B：京都雨夜青瓦剑客三节拍零 3D 漂移公式（10s · `16:9`）",
+      "collection": "curated_prompts",
+      "category": "01-action-combat",
+      "tags": [
+        "##"
+      ],
+      "char_length": 705,
+      "file": "prompts/01-action-combat/README.md",
+      "prompt_preview": "[2D hand-drawn Japanese theatrical anime sakuga, cel shading, crisp ink lineart, zero 3D CGI, no text, no subtitles] [00:00-00:03 Beat 1 Anticipation] Character stays screen-left on rain-slick Kyoto tiles, low crouch, ha"
+    },
+    {
       "title": "通用标准模板：5–45s 连续长镜头空间地标公式",
       "collection": "curated_prompts",
       "category": "02-camera-choreography",
@@ -261,7 +347,7 @@
         "##",
         "##"
       ],
-      "char_length": 1361,
+      "char_length": 5123,
       "file": "prompts/02-camera-choreography/README.md",
       "prompt_preview": "{   \"pacing\": \"45s unbroken single take; slow quiet tension, micro-hesitation, sudden raw rupture, ice-cold finish.\",   \"visual_physics\": {     \"medium\": \"35mm naturalistic cinema film, fine grain\",     \"color\": \"warm-li"
     },
@@ -292,7 +378,7 @@
         "##",
         "##"
       ],
-      "char_length": 1380,
+      "char_length": 8924,
       "file": "prompts/02-camera-choreography/README.md",
       "prompt_preview": "{     \"visual_style\": \"Loose sketchy hand-drawn black ink outlines with 100% flat solid color fills, zero shading gradients, extreme fisheye lens distortion, aggressive squash-and-stretch, and stark black-and-white sumi-"
     },
@@ -353,6 +439,71 @@
       "char_length": 6206,
       "file": "prompts/02-camera-choreography/README.md",
       "prompt_preview": "SCENE CONTEXT 45-second hype movie-trailer opening, bright, colourful and playful, like a big summer event-film trailer mixed with a music video. Story: an AI screenwriter-director writes a script in light and a camera f"
+    },
+    {
+      "title": "C08 · 海岸双节奶油列车弯道滑行一镜到底（附 480p / 1080p 成片对比）",
+      "collection": "curated_prompts",
+      "category": "02-camera-choreography",
+      "tags": [
+        "#",
+        "##"
+      ],
+      "char_length": 580,
+      "file": "prompts/02-camera-choreography/README.md",
+      "prompt_preview": "One continuous shot: 0–2 s: the two-car cream coastal train glides smoothly closer along the curved ocean railway track while the young traveler's red scarf and white linen shirt flutter in the sea breeze on the wooden p"
+    },
+    {
+      "title": "C09 · 高山悬崖垂直俯冲贴河穿古石桥：FPV 穿越机 12 秒高速一镜到底",
+      "collection": "curated_prompts",
+      "category": "02-camera-choreography",
+      "tags": [
+        "#",
+        "FPV穿越机",
+        "俯冲贴水",
+        "一镜到底",
+        "##"
+      ],
+      "char_length": 671,
+      "file": "prompts/02-camera-choreography/README.md",
+      "prompt_preview": "FPV drone shot, high-speed continuous motion, cinematic action pacing, single unbroken take. No text, no subtitles. 0–5 s: The camera dives steeply down a jagged, mist-shrouded mountain cliffside, skimming inches away fr"
+    },
+    {
+      "title": "C10 · 工业机库外骨骼装甲逐块气动锁扣穿戴：45 秒连续长镜头",
+      "collection": "curated_prompts",
+      "category": "02-camera-choreography",
+      "tags": [
+        "#",
+        "机甲穿戴",
+        "三段推进",
+        "##"
+      ],
+      "char_length": 843,
+      "file": "prompts/02-camera-choreography/README.md",
+      "prompt_preview": "45-second single-take sci-fi sequence, industrial hangar with blue neon floor grids. Commander Vance, a rugged man in his 40s wearing a matte-black undersuit. No titles, no on-screen text. Beat 1 (0–10s): Medium tracking"
+    },
+    {
+      "title": "C11 · 赛博朋克侦探雨夜擦窗越肩移焦：首帧微动作触发 I2V 范式",
+      "collection": "curated_prompts",
+      "category": "02-camera-choreography",
+      "tags": [
+        "#",
+        "##"
+      ],
+      "char_length": 612,
+      "file": "prompts/02-camera-choreography/README.md",
+      "prompt_preview": "Starting strictly from the first frame, single continuous shot, 10 seconds, 16:9. 0–5 s: The detective's expression shifts subtly from weary to sharply focused. He slowly raises his right hand and wipes a wide streak of "
+    },
+    {
+      "title": "C12 · 黎明山谷云海航拍切溪畔红狐跃木：30 秒自然纪录片多景别调度",
+      "collection": "curated_prompts",
+      "category": "02-camera-choreography",
+      "tags": [
+        "#",
+        "##"
+      ],
+      "char_length": 893,
+      "file": "prompts/02-camera-choreography/README.md",
+      "prompt_preview": "[Overall Settings] A 30-second cinematic nature documentary sequence. Misty mountain valley at dawn, shifting volumetric fog, photorealistic fur and wet moss textures, 16:9. No text, no watermarks. [Sequence of Events] 0"
     },
     {
       "title": "S01 · 中国传统水墨动画：留白意境与墨韵比剑",
@@ -476,6 +627,82 @@
       "prompt_preview": "Use Higgsfield plugin to draw a manga fight between a water mage and a light mage, then animate it with Kling"
     },
     {
+      "title": "S09 · 15 秒 iPhone 竖屏一镜到底 AI UGC 真实带货测评完整工作流",
+      "collection": "curated_prompts",
+      "category": "03-visual-styles",
+      "tags": [
+        "#",
+        "AI带货UGC",
+        "iPhone实拍感",
+        "一镜到底",
+        "##",
+        "##"
+      ],
+      "char_length": 3353,
+      "file": "prompts/03-visual-styles/README.md",
+      "prompt_preview": "f*ck it, i'm dropping the exact workflow behind this ai ugc ad for FREE  made with kling 4.5 preview. without any paid influencer.  save this workflow:  1. Grab a viral ugc ad that's already converting 2. Create a charac"
+    },
+    {
+      "title": "S10 · 360° 琥珀香水微距 + 磁吸盒卡扣音 + 模特英文口型三段式奢品广告",
+      "collection": "curated_prompts",
+      "category": "03-visual-styles",
+      "tags": [
+        "#",
+        "##"
+      ],
+      "char_length": 925,
+      "file": "prompts/03-visual-styles/README.md",
+      "prompt_preview": "10-second high-end luxury perfume commercial, 16:9 widescreen, crisp commercial studio cinematography, zero text overlays. [00:00-00:04] Smooth 360-degree macro orbit around an amber glass perfume bottle resting on a dar"
+    },
+    {
+      "title": "S11 · 夕阳滑板广场帆布鞋街头纪录片风 10 秒三切运动广告",
+      "collection": "curated_prompts",
+      "category": "03-visual-styles",
+      "tags": [
+        "#",
+        "##"
+      ],
+      "char_length": 860,
+      "file": "prompts/03-visual-styles/README.md",
+      "prompt_preview": "Overall Settings: A 10-second sneaker ad at a concrete skate plaza in late afternoon sun, natural warm low light, 35mm documentary energy, 16:9. No on-screen text. 0–3 s: Low-angle close-up of a skater's worn white canva"
+    },
+    {
+      "title": "S12 · 极简水泥影棚磨砂精华液水珠第 4 秒滑落 360° 环绕护肤广告",
+      "collection": "curated_prompts",
+      "category": "03-visual-styles",
+      "tags": [
+        "#",
+        "##"
+      ],
+      "char_length": 757,
+      "file": "prompts/03-visual-styles/README.md",
+      "prompt_preview": "Overall Settings: 10-second luxury skincare commercial in a minimalist raw-concrete studio, morning softbox diffusion lighting, clean editorial aesthetic, 16:9. No burned-in text. 0–3 s: Macro extreme close-up of a frost"
+    },
+    {
+      "title": "S13 · 黑石钴蓝棱角香水瓶单束窄白光扫掠微距（I2V 纯光影运动法）",
+      "collection": "curated_prompts",
+      "category": "03-visual-styles",
+      "tags": [
+        "#",
+        "##"
+      ],
+      "char_length": 632,
+      "file": "prompts/03-visual-styles/README.md",
+      "prompt_preview": "6-second macro studio product shot starting from the uploaded first frame. Stationary cobalt-blue beveled glass perfume bottle on wet black stone; camera locked. 0–6 s: A narrow vertical strip of bright white studio soft"
+    },
+    {
+      "title": "S14 · 黄昏雨窗手工陶艺坊拉坯微距治愈短片",
+      "collection": "curated_prompts",
+      "category": "03-visual-styles",
+      "tags": [
+        "#",
+        "##"
+      ],
+      "char_length": 792,
+      "file": "prompts/03-visual-styles/README.md",
+      "prompt_preview": "[Overall Settings] A cozy, rain-streaked artisan pottery workshop at dusk, glowing amber overhead pendant lamps, natural 35mm film grain, intimate narrative style, 16:9. No subtitles. 0–5 s: Close-up of a middle-aged wom"
+    },
+    {
       "title": "通用标准模板：不断切锁脸动漫口型对白公式",
       "collection": "curated_prompts",
       "category": "04-acting-dialogue-music",
@@ -512,7 +739,7 @@
         "JSON剧本",
         "##"
       ],
-      "char_length": 1378,
+      "char_length": 12924,
       "file": "prompts/04-acting-dialogue-music/README.md",
       "prompt_preview": "{      \"title\": \"Separate Honeymoons\",   \"format\": \"45 seconds, 16:9, 24 fps editorial target. Live-action period comedy in English. Two adult women seated opposite one another. Open mid-conversation. No title card.\",   "
     },
@@ -541,11 +768,65 @@
         "Beatbox",
         "街头说唱",
         "极限唇齿同步",
+        "##",
+        "KlingAI45Preview",
+        "KlingAICPP"
+      ],
+      "char_length": 4714,
+      "file": "prompts/04-acting-dialogue-music/README.md",
+      "prompt_preview": "Kling 4.5 FREESTYLING?  Here's a beatbox + freestyle 45-sec sample of TWO prompt versions:  Lyric prompted vs. Completely freestyle version (check the prompt - NO lyrics provided!)  #KlingAI45Preview #KlingAICPP   First "
+    },
+    {
+      "title": "D08 · 首尔豪宅午夜情侣争吵到转身离去：45 秒首尾双帧写实韩剧一镜到底",
+      "collection": "curated_prompts",
+      "category": "04-acting-dialogue-music",
+      "tags": [
+        "#",
+        "写实韩剧文戏",
+        "45秒一镜到底吵架",
+        "哭转笑微演技",
+        "##",
         "##"
       ],
-      "char_length": 1150,
+      "char_length": 9728,
       "file": "prompts/04-acting-dialogue-music/README.md",
-      "prompt_preview": "Raw, photorealistic underground street-performance footage in a graffiti-covered concrete pedestrian underpass, filmed like a real handheld music video on Sony FX3 cameras with fisheye and wide lenses. Available practica"
+      "prompt_preview": "{   \"pacing\": \"45s, 16:9, photoreal live-action Korean drama. One continuous take from First Frame to Last Frame. A tense breath before the first word at 1.0s. Clipped restraint turns defensive by 3.6s, then erupts at 7."
+    },
+    {
+      "title": "D09 · 黄昏露天天文台观星学者彗星口型对白（附实测 MP4 直链）",
+      "collection": "curated_prompts",
+      "category": "04-acting-dialogue-music",
+      "tags": [
+        "#",
+        "##"
+      ],
+      "char_length": 724,
+      "file": "prompts/04-acting-dialogue-music/README.md",
+      "prompt_preview": "One continuous 2D hand-painted anime medium close-up on an open-air rooftop observatory at indigo twilight, 5 seconds, 16:9, no subtitles: 0–1.5 s: A young astronomer in round spectacles and a navy wool coat leans beside"
+    },
+    {
+      "title": "D10 · 黎明烘焙店三硬切撒糖粉迎客口型短片（15s 多切一致性基准）",
+      "collection": "curated_prompts",
+      "category": "04-acting-dialogue-music",
+      "tags": [
+        "#",
+        "##"
+      ],
+      "char_length": 831,
+      "file": "prompts/04-acting-dialogue-music/README.md",
+      "prompt_preview": "15-second scene in three shots with clean hard cuts. A small artisan bakery at dawn, warm golden morning light, fine flour particles drifting in the air. Lena, a baker in her thirties with a red headscarf and white linen"
+    },
+    {
+      "title": "D11 · 深夜雨窗便利店女孩关东煮落泪到释怀抹泪（45s 中文微演技模板）",
+      "collection": "curated_prompts",
+      "category": "04-acting-dialogue-music",
+      "tags": [
+        "#",
+        "##"
+      ],
+      "char_length": 456,
+      "file": "prompts/04-acting-dialogue-music/README.md",
+      "prompt_preview": "21:9宽银幕电影感，写实胶片风格，细腻冷暖对比自然光影，45秒连续情绪叙事，无字幕、无屏幕文字、无水印。 0–12秒：深夜下着细雨的街角便利店窗边，窗外霓虹车灯在雨水玻璃上晕成模糊光斑。一名神情疲惫的24岁年轻女孩独自坐在靠窗吧台位，对着面前纸杯里冒着袅袅白气的关东煮出神，镜头从窗外隔着雨滴缓缓推入室内她的侧脸中景。 12–28秒：吧台木桌面上的手机屏幕突然亮起冷蓝微光并轻微震动一下，打破深夜死寂。女孩原本空洞失焦的眼神微微一颤，慢慢"
     },
     {
       "title": "IMG-01 · 片头预告 2 张 · 首帧和尾帧，A、B 两版共用（`trailer_start.webp`）",

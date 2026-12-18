@@ -6,8 +6,8 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Model: Kling 4.5 Preview](https://img.shields.io/badge/Model-Kling%204.5%20Preview-00c853.svg)](https://klingai.com)
-[![Curated Prompts](https://img.shields.io/badge/Verified%20Prompts-101%20Full%20Scripts-ff6f00.svg)](#matrix)
-[![Community Catalog](https://img.shields.io/badge/Indexed%20Cases-397%20Videos-7c4dff.svg)](./index/community_cases_catalog.csv)
+[![Curated Prompts](https://img.shields.io/badge/Verified%20Prompts-122%20Full%20Scripts-ff6f00.svg)](#matrix)
+[![Community Catalog](https://img.shields.io/badge/Indexed%20Cases-760%20Videos-7c4dff.svg)](./index/community_cases_catalog.csv)
 
 [![简体中文](https://img.shields.io/badge/🌐_语言-简体中文-2ea043?style=for-the-badge)](./README.md)
 [![English](https://img.shields.io/badge/🌐_Language-English_(Current)-1f6feb?style=for-the-badge)](./README.en.md)
@@ -42,7 +42,8 @@ This repository solves one concrete question for creators and AI engineers:
 | **1v1 Melee Weapon Clash (Swords / Spears)** | **4-Beat Anatomical Timeline** (Wind-up → Centerline clash → Sweep/evade → Sliding recovery) + `screen-left`/`right` anchors | [4-Beat Anime Fight Template](./prompts/01-action-combat/README.en.md#tpl-4beat) · [Rainy Stone-Bridge Wuxia Duel (`@zhouluobo`)](./prompts/01-action-combat/README.en.md#a03) · [30s Street Sword Form (`@aiIgnatius`)](./prompts/01-action-combat/README.en.md#a07) |
 | **Multi-Fighter Brawl (Zero Missing/Extra People)** | **Draw all fighters in Frame 0** with explicit spatial zones; timestamp exact hit moments | [6-Fighter Wuxia Inn Brawl 45s (`AI追光`)](./prompts/01-action-combat/README.en.md#a01) |
 | **2D Sakuga Impact Frames & Motion Smears** | Explicitly specify `0.25s stark black-and-white impact frames` (locked contact point) & `motion smears` | [Dark Washroom CQC (`@axultan`)](./prompts/01-action-combat/README.en.md#a06) · [Shrine Maiden vs Demon JSON (`@IamEmily2050`)](./prompts/01-action-combat/README.en.md#a05) · [Aerial X-Cross Impact Frames (`community/`)](./community/codex-action-experiments/README.en.md) |
-| **High-Speed Multi-Shot Martial Cuts (15+ Cuts)** | Subdivide a single 45s generation into crisp `2–3s` multi-angle action beats | [Twilight Exorcist Kunoichi · 18 Cuts in 45s (`@towya_aillust`)](./prompts/01-action-combat/README.en.md#a04) |
+| **High-Speed 18–32 Cut Sakuga & Genga Flashes** | Subdivide 45s into `1.5–2s` beats + 2-frame construction-pencil `genga` flashes | [Ultimate Mosquito Raid · 32 Cuts (`@nima2qisi2`)](./prompts/01-action-combat/README.en.md#a18) · [4-Act Canyon Ninja War (`@liyue_ai`)](./prompts/01-action-combat/README.en.md#a19) · [18-Cut Kunoichi (`@towya_aillust`)](./prompts/01-action-combat/README.en.md#a04) |
+| **Hollywood Sci-Fi Exo-Armor & Heavy Mecha** | Dual-image character/insignia lock + hydraulic steam & heavy footstep foley | [45s Destroyed-City Exo-Armor (`@Goodmanprotocol`)](./prompts/01-action-combat/README.en.md#a20) · [Rainy Scrapyard Heavy Mecha](./prompts/01-action-combat/README.en.md#a22) |
 | **Gunfight Escalation & Manga-to-Anime Smashes** | Start+End keyframes for exact crater landings; compare theatrical speed vs. `PACING: unhurried` TV anime timing | [Rust-Town Western Superpower Duel 45s](./prompts/01-action-combat/README.en.md#a02) · [9 Manga-to-Anime Dual-Pacing Experiments (`The Workflow Lab`)](./prompts/01-action-combat/README.en.md#a09-a17) · [Rooftop Dialogue-to-Superpower Clash (`@jerrod_lew`)](./prompts/01-action-combat/README.en.md#a08) |
 
 | Vague Adjectives vs. 4-Beat Formula (Same First Frame) | Single First Frame Locking 6 Fighters (`45s`) | Manga Keyframe Pair → Theatrical Window Crash (`K05`) |
@@ -57,7 +58,7 @@ This repository solves one concrete question for creators and AI engineers:
 | :--- | :--- | :--- |
 | **15–45s Unbroken Single Take** | Feed **1 concrete spatial landmark every `2.5–4s`** along a single camera trajectory; declare `no jump cuts` | [5–45s Continuous Long-Take Template](./prompts/02-camera-choreography/README.en.md#tpl-longtake) · [Tokyo Rainy Corridor 45s (`@IamEmily2050`)](./prompts/02-camera-choreography/README.en.md#c01) · [Exoskeleton Walk 45s (`@CurieuxExplorer`)](./prompts/02-camera-choreography/README.en.md#c02) |
 | **Extreme Fisheye + Squash-and-Stretch** | Pair geometric grid backgrounds (pool tiles / corridors) with `extreme fisheye` & mid-motion `squash-and-stretch` | [Poolside Sketchy Ink Weapon Morph (`@IamEmily2050`)](./prompts/02-camera-choreography/README.en.md#c03) |
-| **High-Speed Parkour with Locked Landing** | Use **Start + End Keyframes** to prevent late-clip camera drift after 35s | [Rooftop Courier Live-Action Parkour 45s (`AI追光`)](./prompts/02-camera-choreography/README.en.md#c04) |
+| **FPV Cliff Dive / Coastal Train / Parkour** | Continuous cliff-to-river FPV bank under bridge; Start+End landing locks | [12s Alpine FPV Drone Dive](./prompts/02-camera-choreography/README.en.md#c09) · [Coastal Train 1080p (`Blubiu`)](./prompts/02-camera-choreography/README.en.md#c08) · [Rooftop Parkour 45s](./prompts/02-camera-choreography/README.en.md#c04) · [45s Exo-Suit Gantry Suit-Up](./prompts/02-camera-choreography/README.en.md#c10) |
 | **Shaky Smash Cuts & Cross-Medium Morphing** | Declare `Multishot, fast smash cuts` or bridge 4 distinct rendering styles across continuous subject motion | [Rodeo Multishot (`@gillesguerraz`)](./prompts/02-camera-choreography/README.en.md#c05) · [Blockbuster Trailers A & B (`AI追光`)](./prompts/02-camera-choreography/README.en.md#c06) |
 | **Hitchcock Dolly-Zoom Pullback & 120° Bullet-Time Orbit** | Snap false-hope push-in into violent reverse dolly zoom; drain all color & music for a `120°` monochrome orbit | [Huangquan Road 2D Theatrical Seg03–04 (`community/`)](./community/global-exam-huangquan-98s/README.en.md) |
 
@@ -72,6 +73,7 @@ This repository solves one concrete question for creators and AI engineers:
 | **Exaggerated TV Anime Slapstick / Flat Ink** | Elastic facial expressions (clean brand logos off Frame 0 first!) or `100% flat solid color fills, zero gradients` | [Midnight Courier Comedy Chase 45s](./prompts/03-visual-styles/README.en.md#s03) · [Flat Sketchy Ink (`@IamEmily2050`)](./prompts/02-camera-choreography/README.en.md#c03) |
 | **16mm Found Footage / Cosmic Sci-Fi / Poetic** | `Found footage, 16mm grain, gate weave` / colossal subterranean scale anchors | [16mm Salem Witch (`@techhalla`)](./prompts/03-visual-styles/README.en.md#s04) · [Subterranean Alien Astronaut (`@Alin_Reaper05`)](./prompts/03-visual-styles/README.en.md#s05) · [Child Pruning & Giant Shadow (`@umesh_ai`)](./prompts/03-visual-styles/README.en.md#s06) |
 | **B&W Manga Strip → Full-Colour Anime Fight** | 3-panel B&W manga strip → colourise single panel into theatrical keyframe → animate in Kling 4.5 | [Mirror Dancer (`@madmadhere`)](./prompts/03-visual-styles/README.en.md#s07) · [Water vs Light Mage (`@axultan`)](./prompts/03-visual-styles/README.en.md#s08) · [11 Manga Keyframe Prompts](./prompts/05-keyframe-imagegen/README.en.md) |
+| **Luxury Product Commercials & iPhone AI UGC Ads** | Dual-reference face+label lock; sweeping light reflection on stationary glass | [15s iPhone AI UGC Ad (`@heyitskevinai`)](./prompts/03-visual-styles/README.en.md#s09) · [360° Amber Perfume + Box Click + Lip-Sync](./prompts/03-visual-styles/README.en.md#s10) · [Skate Sneaker Ad](./prompts/03-visual-styles/README.en.md#s11) · [Frosted Serum Droplet](./prompts/03-visual-styles/README.en.md#s12) |
 
 | Chinese `Shuimo` Ink-Wash Duel (`45s`) | TV Anime Slapstick Car Chase (`45s`) | 3×3 Storyboard Grid Pre-Production |
 | :---: | :---: | :---: |
@@ -84,7 +86,7 @@ This repository solves one concrete question for creators and AI engineers:
 | Audio & Performance Goal | Critical Pitfall Avoidance | Verified Copy-Ready Templates & Cases |
 | :--- | :--- | :--- |
 | **Face-Locked Speech (Zero Unwanted Cutaways)** | **Omit hand/prop sub-actions** during speech windows (prevents the Cutaway Trap); end with `Audio: ..., no background music` | [4s Face-Locked Anime Dialogue Template](./prompts/04-acting-dialogue-music/README.en.md#tpl-dialogue) |
-| **45s Dramatic Two-Hander / Period Comedy** | Anamorphic shallow-DOF rack focus + speaker-attributed quoted lines and micro-pauses | [Auto-Shop Brothers Drama 45s (`AI追光`)](./prompts/04-acting-dialogue-music/README.en.md#d01) · [1888 London Comedy JSON (`@IamEmily2050`)](./prompts/04-acting-dialogue-music/README.en.md#d02) |
+| **45s Unbroken K-Drama Argument / Period Comedy** | Start+End frame lock + timed emotional escalation (restraint → outburst → sob-to-laugh → exit) | [Seoul Penthouse 45s K-Drama JSON (`@IamEmily2050`)](./prompts/04-acting-dialogue-music/README.en.md#d08) · [Auto-Shop Brothers 45s](./prompts/04-acting-dialogue-music/README.en.md#d01) · [1888 London Comedy 13k-Char Full JSON](./prompts/04-acting-dialogue-music/README.en.md#d02) · [Twilight Astronomer Lip-Sync MP4](./prompts/04-acting-dialogue-music/README.en.md#d09) |
 | **Zero External Audio! Native Idol Singing & Beatbox** | Embed genre, BPM, and sectioned lyrics directly in the prompt—Kling 4.5 sings, raps, and dances natively | [Neon Idol Group Concert MV 45s](./prompts/04-acting-dialogue-music/README.en.md#d03) · [Subway Graffiti Beatbox Rap 45s (`@plasm0`)](./prompts/04-acting-dialogue-music/README.en.md#d04) |
 | **1:1 Stopwatch Lip-Sync for Multi-Character Drama** | Urgent shout `≤4.0 CJK chars/s`, choked recall `2.8–3.5/s`, dying whisper `1.45/s`; **NEVER quote SFX** | [1:1 Audio-Visual Timeline Playbook](./docs/02-audio-visual-1to1-timeline.en.md) |
 
@@ -148,8 +150,8 @@ mkdir -p ~/.agents/skills && cp -R skills/kling-4-5-prompt-director ~/.agents/sk
 - **[`scripts/validate_prompt_timing.py`](./scripts/validate_prompt_timing.py)**: Pre-flight validator auditing dialogue syllable speed (`chars/sec`), quoted SFX traps, standalone `POV` risks, and anti-subtitle clauses.
 - **[`scripts/seamless_cuts_j_l_cut.py`](./scripts/seamless_cuts_j_l_cut.py)**: Trims AI startup micro-freezes and bridges cuts with 4-frame micro-dissolves and J/L-Cut audio overlaps.
 - **[`scripts/mix_and_upscale_pipeline.py`](./scripts/mix_and_upscale_pipeline.py)**: Multi-stem BGM keyframe ducking mixer and resumable Real-ESRGAN (`realesr-animevideov3`) 1080p mastering pipeline.
-- **[`index/prompts_index.json`](./index/prompts_index.json)**: Machine-readable JSON index of **101** full scripts across curated galleries and community productions.
-- **[`index/community_cases_catalog.csv`](./index/community_cases_catalog.csv)**: Deduplicated catalog of **397** global community Kling 4.5 Preview test videos with creator attributions and source URLs.
+- **[`index/prompts_index.json`](./index/prompts_index.json)**: Machine-readable JSON index of **122** full scripts across curated galleries and community productions.
+- **[`index/community_cases_catalog.csv`](./index/community_cases_catalog.csv)**: Deduplicated catalog of **760** global community (with direct MP4 stream preview URLs) Kling 4.5 Preview test videos with creator attributions and source URLs.
 
 ---
 

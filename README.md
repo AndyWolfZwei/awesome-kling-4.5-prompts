@@ -6,8 +6,8 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Model: Kling 4.5 Preview](https://img.shields.io/badge/Model-Kling%204.5%20Preview-00c853.svg)](https://klingai.com)
-[![Curated Prompts](https://img.shields.io/badge/Verified%20Prompts-101%20Full%20Scripts-ff6f00.svg)](#matrix)
-[![Community Catalog](https://img.shields.io/badge/Indexed%20Cases-397%20Videos-7c4dff.svg)](./index/community_cases_catalog.csv)
+[![Curated Prompts](https://img.shields.io/badge/Verified%20Prompts-122%20Full%20Scripts-ff6f00.svg)](#matrix)
+[![Community Catalog](https://img.shields.io/badge/Indexed%20Cases-760%20Videos-7c4dff.svg)](./index/community_cases_catalog.csv)
 
 [![简体中文](https://img.shields.io/badge/🌐_语言-简体中文_(当前)-1f6feb?style=for-the-badge)](./README.md)
 [![English](https://img.shields.io/badge/🌐_Language-English-2ea043?style=for-the-badge)](./README.en.md)
@@ -42,7 +42,8 @@
 | **双人冷兵器近战交锋（刀剑 / 枪矛）** | **4-Beat 物理解剖节拍**（蓄力→突进碰撞→变招闪避→滑步收势）+ 左右屏幕锚定 | [通用 4-Beat 动漫打戏公式](./prompts/01-action-combat/README.md#tpl-4beat) · [暴雨古石桥武侠决战 (`@zhouluobo`)](./prompts/01-action-combat/README.md#a03) · [街头少女 30s 演武 (`@aiIgnatius`)](./prompts/01-action-combat/README.md#a07) |
 | **多人同场混战（不丢人、不串脸）** | **单首帧全员提前入画**，首帧明确每个人站位，写明秒级谁击中谁触发冲击帧 | [客栈六人武侠大乱斗 45s (`AI追光`)](./prompts/01-action-combat/README.md#a01) |
 | **日式 2D 作画（Sakuga）冲击帧与拖影** | 显式写出 `impact frames`（黑白反色 0.25s 交点不动）与 `motion smears` | [暗室盥洗间肉搏 (`@axultan`)](./prompts/01-action-combat/README.md#a06) · [神社巫女战恶鬼 JSON (`@IamEmily2050`)](./prompts/01-action-combat/README.md#a05) · [高空双人 X 交叉冲击帧 (`community/`)](./community/codex-action-experiments/01-zhangge-aerial-combat-30s/战歌起-6s试跑与30s分镜及MJ首尾帧.txt) |
-| **高频快切武打（15+ 镜凌厉分镜）** | 单条 45s 内按 `2–3s` 切分多机位动作段落 | [宵闇の祓い忍 · 45s 18 快切 (`@towya_aillust`)](./prompts/01-action-combat/README.md#a04) |
+| **高频快切武打 / 32 分镜极限手绘作画** | 单条 45s 内按 `1.5–2s` 切分多机位 + 原画铅笔草稿冲击帧 | [《蚊子终极突袭战》45s 32 分镜 (`@nima2qisi2`)](./prompts/01-action-combat/README.md#a18) · [荒漠四幕忍战 (`@liyue_ai`)](./prompts/01-action-combat/README.md#a19) · [忍者 18 快切 (`@towya_aillust`)](./prompts/01-action-combat/README.md#a04) |
+| **科幻动力机甲 / 重型机械猎兽大战** | 双图锁角色与胸甲徽章 + 液压蒸汽与沉重踏地物理声效 | [废墟城市装甲猎兽 45s (`@Goodmanprotocol`)](./prompts/01-action-combat/README.md#a20) · [暴雨废车场重型机甲](./prompts/01-action-combat/README.md#a22) |
 | **拔枪对峙升级超能爆破 / 破楼坠城** | 首尾双帧锁起点与弹坑终点；对比剧场版快节奏 vs `PACING: unhurried` 番剧节奏 | [锈火镇废土对决 45s](./prompts/01-action-combat/README.md#a02) · [漫画转打戏 9 组双节拍对照 (`The Workflow Lab`)](./prompts/01-action-combat/README.md#a09-a17) · [天台文戏转超能战 (`@jerrod_lew`)](./prompts/01-action-combat/README.md#a08) |
 
 | 空泛形容词 vs. 4-Beat 物理节拍同首帧对比 | 单首帧锁定 6 人客栈混战 (`45s`) | 漫画首尾帧转剧场版破窗坠城 (`K05`) |
@@ -57,7 +58,7 @@
 | :--- | :--- | :--- |
 | **15–45s 真·一镜到底（Single Continuous Take）** | 每 `2.5–4s` 给一个具象物理空间地标，全程单一连续摄影机轨迹，声明 `no jump cuts` | [5–45s 连续长镜头公式](./prompts/02-camera-choreography/README.md#tpl-longtake) · [东京雨夜走廊 45s (`@IamEmily2050`)](./prompts/02-camera-choreography/README.md#c01) · [外骨骼助行 45s (`@CurieuxExplorer`)](./prompts/02-camera-choreography/README.md#c02) |
 | **极限鱼眼透视畸变 + 挤压拉伸变形** | 选择带几何线条（如泳池/走廊）背景，搭配 `extreme fisheye` 与 `squash-and-stretch` | [泳池手绘墨线平涂变身 (`@IamEmily2050`)](./prompts/02-camera-choreography/README.md#c03) |
-| **高速跑酷 / 大跨度位移稳落点** | 使用 **Start + End 首尾双帧** 锁死收尾构图，防止 35 秒后镜头乱飘 | [屋顶快递写实跑酷 45s (`AI追光`)](./prompts/02-camera-choreography/README.md#c04) |
+| **高速跑酷 / FPV 穿越机俯冲 / 海岸列车滑行** | 首尾双帧锁跑酷落点；FPV 垂直俯冲转贴河穿桥单一连续轨迹 | [高山悬崖穿石桥 FPV 12s](./prompts/02-camera-choreography/README.md#c09) · [海岸列车 1080p 直链 (`Blubiu`)](./prompts/02-camera-choreography/README.md#c08) · [屋顶跑酷 45s](./prompts/02-camera-choreography/README.md#c04) · [45s 机甲锁扣穿戴](./prompts/02-camera-choreography/README.md#c10) |
 | **手持摇晃硬切（Smash Cuts）/ 跨画风无缝合流** | 显式声明 `Multishot, fast smash cuts` 或以运动主体承接四种媒介无缝过渡 | [斗牛多镜头快切 (`@gillesguerraz`)](./prompts/02-camera-choreography/README.md#c05) · [大片预告 A/B 跨风格合流 (`AI追光`)](./prompts/02-camera-choreography/README.md#c06) |
 | **希区柯克空间逆向急拉 / 120° 黑白慢动作环绕** | 伪曙光推进接逆向变焦抽离；高潮瞬间抽干色彩与配乐做 `120°` 空间环绕 | [黄泉路 2D 剧场版 Seg03–04 (`community/`)](./community/global-exam-huangquan-98s/prompts/2d-theatrical-95s/huangquan_2d_sakuga_5_prompts_95s.md) |
 
@@ -72,6 +73,7 @@
 | **日式 TV 夸张搞笑颜艺 / 纯平涂粗墨线** | 明确五官弹性崩坏变形（先去首帧车标 Logo）；或 `100% flat solid color fills, zero gradients` | [午夜快递搞笑颜艺 45s](./prompts/03-visual-styles/README.md#s03) · [粗墨线纯平涂 (`@IamEmily2050`)](./prompts/02-camera-choreography/README.md#c03) |
 | **16mm 复古伪纪录片 / 克苏鲁科幻 / 诗意光影** | `Found footage, 16mm grain, gate weave` / 地底巨物比例参照 | [16mm 塞勒姆女巫 (`@techhalla`)](./prompts/03-visual-styles/README.md#s04) · [异星巨物宇航员 (`@Alin_Reaper05`)](./prompts/03-visual-styles/README.md#s05) · [孩童剪枝与巨树影 (`@umesh_ai`)](./prompts/03-visual-styles/README.md#s06) |
 | **黑白漫画分格直接转彩色打戏动画** | 三格黑白日漫条漫 → 提取单格上色为剧场版首帧 → Kling 4.5 动画化 | [镜中舞者 (`@madmadhere`)](./prompts/03-visual-styles/README.md#s07) · [水光法师 (`@axultan`)](./prompts/03-visual-styles/README.md#s08) · [11 条漫画转彩帧生图词](./prompts/05-keyframe-imagegen/README.md) |
+| **商业奢品微距广告 / iPhone 竖屏 AI UGC 带货** | 双图锁网红与商品包装字样不畸变；静止商品纯扫光反射控制 | [15s iPhone AI UGC 带货 (`@heyitskevinai`)](./prompts/03-visual-styles/README.md#s09) · [360° 琥珀香水+开盒卡扣音+模特口型](./prompts/03-visual-styles/README.md#s10) · [滑板帆布鞋广告](./prompts/03-visual-styles/README.md#s11) · [磨砂精华水珠滑落](./prompts/03-visual-styles/README.md#s12) |
 
 | 中国传统水墨比剑 (`45s`) | 日式搞笑颜艺追车 (`45s`) | 3×3 九宫格故事板前置生图 |
 | :---: | :---: | :---: |
@@ -84,7 +86,7 @@
 | 声音与表演需求 | 核心避坑要点 | 可直接复制的实测模板 / 完整案例 |
 | :--- | :--- | :--- |
 | **单镜头锁脸说话（严防乱切手部特写）** | 说话窗口内**省去手部/道具操作描写**（防 Cutaway Trap），末尾加 `Audio: ..., no background music` | [4s 锁脸动漫口型对白公式](./prompts/04-acting-dialogue-music/README.md#tpl-dialogue) |
-| **45s 写实电影双人感情戏 / 年代戏剧交锋** | 变形宽银幕浅景深焦点转移 + 精确到角色的引号台词与停顿微表情 | [修车铺兄弟 45s (`AI追光`)](./prompts/04-acting-dialogue-music/README.md#d01) · [1888 伦敦客厅喜剧 JSON (`@IamEmily2050`)](./prompts/04-acting-dialogue-music/README.md#d02) |
+| **45s 写实韩剧情侣争吵一镜到底 / 电影感情戏** | 首尾帧锁走位 + 秒级情绪转折（克制→爆发→哭转笑→平静离场） | [首尔豪宅午夜情侣吵架 45s JSON (`@IamEmily2050`)](./prompts/04-acting-dialogue-music/README.md#d08) · [修车铺兄弟 45s](./prompts/04-acting-dialogue-music/README.md#d01) · [1888 伦敦客厅喜剧 1.3万字完整 JSON](./prompts/04-acting-dialogue-music/README.md#d02) · [深夜便利店女孩落泪 45s](./prompts/04-acting-dialogue-music/README.md#d11) |
 | **不喂音频！纯提示词驱动女团唱跳 / 说唱 Beatbox** | 在 Prompt 中直接写入曲风、BPM 与分段歌词，模型自动自唱自跳并对准唇齿口型 | [霓虹舞团动漫偶像 MV 45s](./prompts/04-acting-dialogue-music/README.md#d03) · [地下隧道 45s 口技说唱 (`@plasm0`)](./prompts/04-acting-dialogue-music/README.md#d04) |
 | **多角色中文漫剧配音秒表 1:1 咬合** | 急吼 `≤4.0字/秒`、慢叙 `2.9–3.7字/秒`、濒死 `1.45字/秒`；**拟声词严禁加引号** | [声画 1:1 秒表工程手册](./docs/02-audio-visual-1to1-timeline.md) |
 
@@ -151,7 +153,7 @@ mkdir -p ~/.agents/skills && cp -R skills/kling-4-5-prompt-director ~/.agents/sk
 - **[`scripts/seamless_cuts_j_l_cut.py`](./scripts/seamless_cuts_j_l_cut.py)**：多段 AI 视频首尾微冻结帧裁切、4 帧微叠化与 J/L-Cut 跨镜声音搭桥参考实现。
 - **[`scripts/mix_and_upscale_pipeline.py`](./scripts/mix_and_upscale_pipeline.py)**：多轨配乐毫秒包络闪避混音与 Real-ESRGAN (`realesr-animevideov3`) 断点续跑 1080p 超分管线。
 - **[`index/prompts_index.json`](./index/prompts_index.json)**：全仓结构化机器可读 Prompt 索引（方便 Claude Code / Codex / Antigravity 等 AI Agent 按动作、运镜、画风标签检索调用）。
-- **[`index/community_cases_catalog.csv`](./index/community_cases_catalog.csv)**：去重汇总的 **397 条**全球社区 Kling 4.5 Preview 实测视频目录与原帖链接。
+- **[`index/community_cases_catalog.csv`](./index/community_cases_catalog.csv)**：去重汇总的 **760 条**全球社区（附原帖与原片 MP4 预览直链） Kling 4.5 Preview 实测视频目录与原帖链接。
 
 ---
 

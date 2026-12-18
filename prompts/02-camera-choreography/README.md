@@ -16,6 +16,11 @@
 6. [C05 · 斗牛场手持多镜头硬切：Smash Cuts 动感实验（@gillesguerraz）](#c05)
 7. [C06 · 大片预告 A：暗黑史诗四种视觉风格无缝合流转场（AI 追光 · 45s 首尾帧）](#c06)
 8. [C07 · 大片预告 B：高饱和狂欢节奏与背景空间大字视差（AI 追光 · 45s 首尾帧）](#c07)
+9. [C08 · 海岸双节奶油列车弯道滑行一镜到底（Blubiu 实测 · 附 480p 与 1080p 双 MP4 直链）](#c08)
+10. [C09 · 高山悬崖垂直俯冲贴河穿古石桥：FPV 穿越机 12 秒高速一镜到底（Runware 实测）](#c09)
+11. [C10 · 工业机库外骨骼装甲逐块气动锁扣穿戴：45 秒连续长镜头（OrcaRouter / X 范式）](#c10)
+12. [C11 · 赛博朋克侦探雨夜擦窗越肩移焦：首帧微动作触发 I2V 范式（Runware / DomoAI）](#c11)
+13. [C12 · 黎明山谷云海航拍切溪畔红狐跃木：30 秒自然纪录片多景别调度（Fal / Higgsfield）](#c12)
 
 ---
 
@@ -65,7 +70,45 @@ Audio: brisk footsteps on ceramic tiles, cloth flapping in coastal wind, distant
       "posture_and_tells": "seated sideways on the wooden chair in half-shadow, spine straight, hands resting calmly on her thighs, watching him with eerie unblinking stillness"
     },
     "man": {
-      "appearance": "Japanese man, 33, lean build, slightly damp sh
+      "appearance": "Japanese man, 33, lean build, slightly damp short black hair falling across his forehead, light jaw stubble, dark expressive eyes, tired lines at the corners",
+      "wardrobe": "rumpled white cotton dress shirt with top two buttons undone and collar slightly damp from rain, dark charcoal trousers, heavy navy wool overcoat draped over his left forearm",
+      "posture_and_tells": "relaxed shoulders entering from the foyer, fingers casually unbuttoning his right cuff; eyes flick involuntarily left for half a beat when lying"
+    }
+  },
+  "camera_direction": {
+    "lens_and_rig": "40mm prime on handheld-stabilized dolly, eye-level height, shallow depth of field",
+    "opening_frame": "medium two-shot across the dim hallway—woman seated in sharp profile screen-left, man stepping from dark foyer screen-right",
+    "movement_by_beat": [
+      { "window": "0-8s", "move": "slow, almost imperceptible forward dolly glide toward the center of the corridor as he freezes mid-step" },
+      { "window": "8-17s", "move": "smooth push-in narrowing onto a tighter over-the-shoulder two-shot favoring his face to catch his half-second eye flick" },
+      { "window": "17-27s", "move": "subtle 30-degree lateral arc right as she rises and closes the distance to inches apart, keeping both profiles locked in tight frame" },
+      { "window": "27-38s", "move": "handheld breathing urgency kicks in—camera floats inches closer between their faces as she erupts and he grabs her wrist" },
+      { "window": "38-45s", "move": "smooth slow glide past her right shoulder as she exits foreground into soft blur, stopping dead-still on a tight close-up of his hollowed-out face alone" }
+    ],
+    "focus_pulls": "starts split across hallway, pulls sharp onto his eyes at 12s, shifts smoothly to her reddening eyes at 28s, locks onto his wet eyes alone from 40-45s"
+  },
+  "acting_progression": [
+    { "window": "0-8s", "beat": "Complete silence. He enters casually, stops short seeing her awake. She studies him without frowning." },
+    { "window": "8-17s", "beat": "She asks softly. He hesitates half a beat—eyes flicking left—then forces a smooth smile and lies." },
+    { "window": "17-27s", "beat": "She lets out a short, amused laugh, stands, and steps inches from him with a quiet tell. His smile dies; he snaps coldly." },
+    { "window": "27-38s", "beat": "Two seconds of dead stunned silence, throat locking. Then a hoarse, ugly gasp tears into a trembling shout. His armor collapses; he grabs her wrist in panic, she rips free, and his voice breaks." },
+    { "window": "38-45s", "beat": "Her anger vanishes instantly. She wipes her wet cheek, speaks one flat word, and walks past camera. He stands hollowed out, eyes wide and glistening." }
+  ],
+  "audio_and_dialogue": {
+    "language": "Japanese",
+    "acoustics": "quiet nocturnal room tone, rain on tall glass, close breath, no music, no subtitles",
+    "lines": [
+      { "speaker": "woman", "time": "9s", "delivery": "soft, casual", "text": "「誰といたの？」" },
+      { "speaker": "man", "time": "13s", "delivery": "half-beat pause, overly smooth", "text": "「仕事の先輩だよ。」" },
+      { "speaker": "woman", "time": "19s", "delivery": "after dry laugh, eerily tender", "text": "「嘘つく時、いつも左見るね。」" },
+      { "speaker": "man", "time": "23s", "delivery": "cold, clipped snap", "text": "「監視してるのかよ。息が詰まるんだ。」" },
+      { "speaker": "woman", "time": "30s", "delivery": "after 2s silence, raw hoarse shout", "text": "「息が詰まる！？ ……ふざけんなよ！」" },
+      { "speaker": "man", "time": "35s", "delivery": "panicked, broken whisper", "text": "「……待って。今の、違う。」" },
+      { "speaker": "woman", "time": "40s", "delivery": "flat, final, barely audible", "text": "「知ってる。」" }
+    ]
+  },
+  "negative_constraints": ["no cuts", "no prop throwing", "no glossy skin", "no score", "no subtitles"]
+}
 ```
 
 ---
@@ -119,7 +162,119 @@ Reference image roles:
     "jiro": {
       "role": "Rival (original Japanese character)",
       "appearance": "Tall, lanky Japanese rival with messy jet-black hair and round wire glasses, wearing a simple flat slate-violet tracksuit with white side stripes and plain black sneakers",
-      "fighting_style": "Bare-handed with flat white boxing ta
+      "fighting_style": "Bare-handed with flat white boxing tape wrapped around his forearms, ripping chunky flat geometric concrete blocks and raw magenta-and-black ink shockwaves straight out of the pool floor"
+    }
+  },
+  "world": {
+    "location": "Sun-baked, completely drained Japanese rooftop swimming pool in bright flat summer daylight",
+    "elements": "Flat turquoise-blue painted pool floor with crisp white lane lines, flat pale-grey concrete walls, a simple red iron pool ladder, a chain-link fence around the rim, and a flat chalk-white sky crossed by thin black power lines",
+    "lighting": "Bright flat daylight with zero rain, zero dark shadows, zero 3D reflections, and zero visual clutter"
+  },
+  "shots": [
+    {
+      "time": "0-3s",
+      "scale": "Tight medium close-up",
+      "framing_and_motion": "Locked still on Mina crouched inside the drained pool",
+      "action": "Mina grips the dented aluminum bat across her knuckles with rough black ink hatching under her eyes; completely still except hair trembling in a hot summer breeze."
+    },
+    {
+      "time": "3-4s",
+      "scale": "Extreme close-up impact cut",
+      "framing_and_motion": "1-second stark pure black-and-white high-contrast hand-drawn ink flash",
+      "action": "Mina's eye snaps wide open with a tiny white pupil."
+    },
+    {
+      "time": "4-6s",
+      "scale": "Extreme circular fisheye bird's-eye view",
+      "framing_and_motion": "Looking straight down, warping the drained turquoise swimming pool and white lane lines into a circle",
+      "action": "Mina (mustard yellow, left) and Jiro (slate violet, right) face off across the center lane."
+    },
+    {
+      "time": "6-8s",
+      "scale": "Extreme worm's-eye fisheye",
+      "framing_and_motion": "Camera right under Mina's giant foreground red-and-white sneaker",
+      "action": "Mina stomps hard onto the painted turquoise pool floor while her small torso twists violently overhead into a coiled batter's stance."
+    },
+    {
+      "time": "8-13s",
+      "scale": "Impact burst to extreme macro squash-and-stretch",
+      "framing_and_motion": "Pure black-and-white sumi-e ink static burst cutting into rapid macro transformation",
+      "action": "Jagged black ink lightning spirals around Mina; extreme macro squash-and-stretch on her grip as the dented aluminum bat stretches and snaps into an oversized flat white-and-yellow kinetic bat, her jacket whipping into the stark-white and yellow flowing coat."
+    },
+    {
+      "time": "13-18s",
+      "scale": "Locked-off deadpan flat side-view wide shot",
+      "framing_and_motion": "Static flat side profile across the drained pool",
+      "action": "Jiro (right) punches the floor to launch three chunky flat concrete blocks straight at Mina (left); on the third block Mina's bat multiplies into six overlapping multi-frame smear arcs as she blasts the blocks into flying flat geometric shards while Jiro leans impossibly far backward like rubber to dodge."
+    },
+    {
+      "time": "18-23s",
+      "scale": "Ultra-macro to upside-down tumbling camera",
+      "framing_and_motion": "Macro weapon clash, 1-second B&W ink-splatter frame, then wild upside-down tumbling chase",
+      "action": "The aluminum bat bends like rubber against Jiro's taped fist, explodes into a pure black-and-white ink-splatter frame, then the upside-down camera chases Mina vaulting head-first off the curved fisheye chain-link fence."
+    },
+    {
+      "time": "23-28s",
+      "scale": "Fisheye top-down view to macro impact squash",
+      "framing_and_motion": "Top-down circular fisheye cutting into extreme ground-level macro",
+      "action": "Both fighters zip across the turquoise lane lines leaving rough hand-drawn yellow and magenta ink trails with tiny white cartoon dust puffs at every footstep; quick cut to a macro close-up of Jiro's taped fist slamming the pool floor, squashing the concrete slab and shockwave ring flat like rubber before snapping back."
+    },
+    {
+      "time": "28-34s",
+      "scale": "Continuous 360-degree tight fisheye wrap",
+      "framing_and_motion": "Starts behind Mina's giant foreground sneaker and whips continuously around her twisting torso and swinging arms",
+      "action": "Mina coils her entire body into one monstrous full-power home-run swing as rough black speed lines tear across the edges of the frame."
+    },
+    {
+      "time": "34-39s",
+      "scale": "Macro flex to B&W ink slash to warped fisheye follow-through",
+      "framing_and_motion": "Extreme macro on bat flexing, 1-second diagonal B&W sumi-e ink slash, then wide warped fisheye impact",
+      "action": "Mina's swing connects cleanly in warped fisheye perspective, blasting Jiro sliding backward across the entire turquoise pool floor as flat yellow and magenta ink drops burst outward."
+    },
+    {
+      "time": "39-41s",
+      "scale": "Quiet low-angle shot",
+      "framing_and_motion": "Locked low shot along the painted white lane line",
+      "action": "A small dented empty soda can rolls slowly across the white lane line and tips over with a tiny hollow metallic clink."
+    },
+    {
+      "time": "41-45s",
+      "scale": "Deadpan ultra-wide static shot to upside-down close-up",
+      "framing_and_motion": "Static wide shot of the empty drained rooftop pool (41-43s), then deadpan upside-down close-up (43-45s)",
+      "action": "Jiro sits slumped against the red iron pool ladder on the right adjusting his crooked glasses while Mina lies sprawled flat on her back in the center lane with one sneaker stuck awkwardly up in the air; final 2-second upside-down close-up on Mina's exhausted, panting face with wild messy hair and a tiny relieved smirk."
+    }
+  ],
+  "camera": {
+    "style": "Loose, raw hand-drawn indie Japanese sakuga look with wobbly expressive black ink lines, 100% flat solid color fills, zero soft shading, and zero 3D CGI polish",
+    "lens_and_motion": "Circular fisheye bird's-eye shots warping the pool lanes, giant-sneaker worm's-eye views, macro rubbery squash-and-stretch, upside-down tumbling fence chases, one tight 360-degree body-wrap windup, contrasted against deadpan locked-off flat wide shots"
+  },
+  "audio": {
+    "dialogue": "Zero spoken dialogue; pure rhythmic physical foley and Japanese math-rock groove music",
+    "timeline": [
+      {
+        "time": "0-3s",
+        "sound": "Hot summer silence and faint distant cicadas, with one sharp inhale at 3s on the B&W eye flash"
+      },
+      {
+        "time": "4-8s",
+        "sound": "Sharp rubber sneaker squeak on dry concrete and heavy foot stomp"
+      },
+      {
+        "time": "8-39s",
+        "sound": "Tight, funky, high-tempo Japanese math-rock slap-bass, choppy electric guitar, and crisp dry snare groove kicking in on the ink transformation and driving every cut, layered with hollow metallic aluminum-bat PINGS, cracking concrete chunks, sneaker squeaks, and snappy ink-lightning crackles"
+      },
+      {
+        "time": "39-45s",
+        "sound": "Music cuts dead silent the instant the soda can stops rolling with a hollow clink; only loud Japanese summer cicadas, a light rooftop breeze, and Mina's quiet exhausted panting until the end"
+      }
+    ]
+  },
+  "constraints": [
+    "Completely original characters and designs; zero samurai, zero swords, zero medieval armor, zero glossy shading, zero airbrushing, zero gradients, zero 3D lighting, and zero glowing particles.",
+    "Keep Mina in flat mustard-yellow and white and Jiro in flat slate-violet and black throughout.",
+    "No text, no subtitles, no logos, and no watermarks anywhere."
+  ]
+}
 ```
 
 ---
@@ -305,4 +460,86 @@ High-energy EDM / big-beat trailer track with a huge drop at 0:04, punchy drums,
 
 STYLE AND QUALITY
 Bright premium event-trailer, each character in its own style (photoreal, ink wash, anime, 3D CG) and consistent from first appearance to the end frame. Five-finger hands. Only the listed words and the end-frame title as text; no other text, no subtitles, no logos.
+```
+---
+
+<a id="c08"></a>
+## C08 · 海岸双节奶油列车弯道滑行一镜到底（附 480p / 1080p 成片对比）
+
+- **来源**：Blubiu Official Model Showcase
+- **模式与规格**：`Text/Image-to-Video` · `One Continuous Shot` · `16:9`
+- **实测原片直链**：[480p 样片 MP4](https://blubiu.ai/examples/models/kling-4-5-preview-station-480p.mp4) ｜ [一键升清 1080p MP4](https://blubiu.ai/examples/models/kling-4-5-preview-station-1080p.mp4)
+
+### 完整可复制 Prompt
+```text
+One continuous shot:
+0–2 s: the two-car cream coastal train glides smoothly closer along the curved ocean railway track while the young traveler's red scarf and white linen shirt flutter in the sea breeze on the wooden platform.
+2–5 s: camera tracks laterally right alongside the slowing train doors as warm afternoon sunlight reflects off the brass handrails and turquoise waves break gently against the cliff below. No text, no subtitles.
+Audio: rhythmic steel train wheels slowing on rails, gentle ocean surf, crisp coastal wind, brief pneumatic door hiss, no background music.
+```
+
+---
+
+<a id="c09"></a>
+## C09 · 高山悬崖垂直俯冲贴河穿古石桥：FPV 穿越机 12 秒高速一镜到底
+
+- **来源**：Runware Kling 4.5 Prompt Engineering Guide
+- **模式与规格**：`Text-to-Video` · `12s` · `16:9` · `#FPV穿越机` `#俯冲贴水` `#一镜到底`
+
+### 完整可复制 Prompt
+```text
+FPV drone shot, high-speed continuous motion, cinematic action pacing, single unbroken take. No text, no subtitles.
+0–5 s: The camera dives steeply down a jagged, mist-shrouded mountain cliffside, skimming inches away from damp pine tree tops through volumetric morning fog.
+5–12 s: Pulling smoothly out of the vertical dive, the FPV drone accelerates horizontally, racing right over the surface of a wide, rushing alpine river, banking sharply under a historic stone arch bridge as water spray catches the golden morning sun.
+Audio: Whirring high-RPM drone brushless motors, rushing wind resistance, roaring river rapids echoing briefly under the stone bridge. No music.
+```
+
+---
+
+<a id="c10"></a>
+## C10 · 工业机库外骨骼装甲逐块气动锁扣穿戴：45 秒连续长镜头
+
+- **来源**：OrcaRouter / X Community Long-Take Benchmark (`@Tech_Harry1` workflow)
+- **模式与规格**：`45s` · `Single Continuous Take` · `16:9` · `#机甲穿戴` `#三段推进`
+
+### 完整可复制 Prompt
+```text
+45-second single-take sci-fi sequence, industrial hangar with blue neon floor grids. Commander Vance, a rugged man in his 40s wearing a matte-black undersuit. No titles, no on-screen text.
+Beat 1 (0–10s): Medium tracking shot as Vance walks purposefully up to a vertical exo-suit gantry bay, floor lights reflecting on brushed steel.
+Beat 2 (10–25s): Tight orbiting close-up action shot as articulated mechanical clamps descend and lock glowing titanium armor plates onto his shoulders, chest, and forearms with heavy pneumatic hisses and sparks.
+Beat 3 (25–45s): Low-angle heroic push-in as the segmented helmet visor snaps shut, optical strip glowing amber. Vance speaks clearly: "System online. Let's move."
+Sound: Heavy metallic thuds, servo motors, pressurized steam releases, deep male voice, subtle dark ambient synth drone building up.
+```
+
+---
+
+<a id="c11"></a>
+## C11 · 赛博朋克侦探雨夜擦窗越肩移焦：首帧微动作触发 I2V 范式
+
+- **来源**：Runware / DomoAI First-Frame Workflow Benchmark
+- **首帧输入要求**：上传一张赛博朋克侦探站在新东京雨夜霓虹窗前的电影感半身静帧。
+
+### 完整可复制 Prompt
+```text
+Starting strictly from the first frame, single continuous shot, 10 seconds, 16:9.
+0–5 s: The detective's expression shifts subtly from weary to sharply focused. He slowly raises his right hand and wipes a wide streak of condensation away from the rain-streaked glass pane.
+5–10 s: The camera pushes in smoothly past his shoulder, racking focus from his profile to the chaotic neon street traffic and holographic reflections shimmering in the wet window glass below. No text overlays.
+Audio: Heavy city rainfall pattering against window glass, finger squeak on damp glass, distant muffled police sirens. No music.
+```
+
+---
+
+<a id="c12"></a>
+## C12 · 黎明山谷云海航拍切溪畔红狐跃木：30 秒自然纪录片多景别调度
+
+- **来源**：Fal.ai / Higgsfield Long-Form Multi-Shot Benchmark (`30s`)
+
+### 完整可复制 Prompt
+```text
+[Overall Settings] A 30-second cinematic nature documentary sequence. Misty mountain valley at dawn, shifting volumetric fog, photorealistic fur and wet moss textures, 16:9. No text, no watermarks.
+[Sequence of Events]
+0–8 s: Wide establishing shot. A slow, forward-gliding aerial camera moving just above a dense canopy of pine trees as the first golden rays of sunlight pierce the morning fog.
+8–20 s: Clean cut to a rocky riverbank below. A red fox cautiously steps out of the damp ferns, sniffing the cool air with visible breath mist, and glances toward the lens.
+20–30 s: The fox turns and leaps gracefully across a moss-covered fallen log as the camera pans smoothly right to follow its landing, holding on the sun clearing the mountain ridge.
+[Audio] Stereo wind rushing through pine branches, gentle stream water over stones, crisp paw steps on wet leaves, distant morning bird calls.
 ```
